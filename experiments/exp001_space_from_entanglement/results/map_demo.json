@@ -1,0 +1,16 @@
+{
+ "lattice": "32x32 open boundaries, staggered mass 1.0",
+ "gap": 1.9999999999999971,
+ "gap_rule_mean_degree": 3.875,
+ "edge_recall": 1.0,
+ "edge_precision": 1.0,
+ "mds_top6_eigenvalue_fractions": [
+  0.3837676504715661,
+  0.3837676504715657,
+  0.05616368310116456,
+  0.03464968142884003,
+  0.02108060219853294,
+  0.02108060219853294
+ ],
+ "rms_position_error_in_lattice_spacings_after_procrustes": 1.382862278050739
+}

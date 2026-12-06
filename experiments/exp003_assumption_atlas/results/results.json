@@ -1,0 +1,446 @@
+{
+ "n_results": 14,
+ "n_families": 17,
+ "frequency": [
+  {
+   "family": "LOC",
+   "kind": "principle",
+   "appears_in": 7,
+   "domains": [
+    "foundations",
+    "gravity"
+   ],
+   "results": [
+    "bell",
+    "firewall",
+    "local_friendliness",
+    "marolf",
+    "must_quantise",
+    "pbr",
+    "weinberg_witten"
+   ]
+  },
+  {
+   "family": "ABS",
+   "kind": "principle",
+   "appears_in": 4,
+   "domains": [
+    "foundations",
+    "gravity"
+   ],
+   "results": [
+    "bell",
+    "firewall",
+    "frauchiger_renner",
+    "local_friendliness"
+   ]
+  },
+  {
+   "family": "UNI",
+   "kind": "principle",
+   "appears_in": 4,
+   "domains": [
+    "foundations",
+    "gravity"
+   ],
+   "results": [
+    "firewall",
+    "frauchiger_renner",
+    "local_friendliness",
+    "must_quantise"
+   ]
+  },
+  {
+   "family": "EFT",
+   "kind": "principle",
+   "appears_in": 4,
+   "domains": [
+    "gravity"
+   ],
+   "results": [
+    "cc_problem",
+    "discreteness_lorentz",
+    "entropy_bounds",
+    "firewall"
+   ]
+  },
+  {
+   "family": "REAL",
+   "kind": "principle",
+   "appears_in": 3,
+   "domains": [
+    "foundations"
+   ],
+   "results": [
+    "colbeck_renner",
+    "ks",
+    "pbr"
+   ]
+  },
+  {
+   "family": "FREE",
+   "kind": "principle",
+   "appears_in": 3,
+   "domains": [
+    "foundations"
+   ],
+   "results": [
+    "bell",
+    "colbeck_renner",
+    "local_friendliness"
+   ]
+  },
+  {
+   "family": "GEOM",
+   "kind": "principle",
+   "appears_in": 2,
+   "domains": [
+    "gravity"
+   ],
+   "results": [
+    "firewall",
+    "problem_of_time"
+   ]
+  },
+  {
+   "family": "LOR",
+   "kind": "principle",
+   "appears_in": 2,
+   "domains": [
+    "gravity"
+   ],
+   "results": [
+    "discreteness_lorentz",
+    "weinberg_witten"
+   ]
+  },
+  {
+   "family": "BHS",
+   "kind": "principle",
+   "appears_in": 2,
+   "domains": [
+    "gravity"
+   ],
+   "results": [
+    "entropy_bounds",
+    "firewall"
+   ]
+  },
+  {
+   "family": "SAMEDIM",
+   "kind": "proposal",
+   "appears_in": 2,
+   "domains": [
+    "gravity"
+   ],
+   "results": [
+    "marolf",
+    "weinberg_witten"
+   ]
+  },
+  {
+   "family": "NC",
+   "kind": "principle",
+   "appears_in": 1,
+   "domains": [
+    "foundations"
+   ],
+   "results": [
+    "ks"
+   ]
+  },
+  {
+   "family": "GRIR",
+   "kind": "principle",
+   "appears_in": 1,
+   "domains": [
+    "gravity"
+   ],
+   "results": [
+    "cc_problem"
+   ]
+  },
+  {
+   "family": "BGI",
+   "kind": "principle",
+   "appears_in": 1,
+   "domains": [
+    "gravity"
+   ],
+   "results": [
+    "problem_of_time"
+   ]
+  },
+  {
+   "family": "UNIQUE",
+   "kind": "principle",
+   "appears_in": 1,
+   "domains": [
+    "gravity"
+   ],
+   "results": [
+    "cc_problem"
+   ]
+  },
+  {
+   "family": "EPI",
+   "kind": "proposal",
+   "appears_in": 1,
+   "domains": [
+    "foundations"
+   ],
+   "results": [
+    "pbr"
+   ]
+  },
+  {
+   "family": "CLASSG",
+   "kind": "proposal",
+   "appears_in": 1,
+   "domains": [
+    "gravity"
+   ],
+   "results": [
+    "must_quantise"
+   ]
+  },
+  {
+   "family": "DISCRETE",
+   "kind": "proposal",
+   "appears_in": 1,
+   "domains": [
+    "gravity"
+   ],
+   "results": [
+    "discreteness_lorentz"
+   ]
+  }
+ ],
+ "minimal_hitting_sets_all": {
+  "size": 5,
+  "sets": [
+   [
+    "ABS",
+    "BGI",
+    "EFT",
+    "LOC",
+    "REAL"
+   ],
+   [
+    "ABS",
+    "EFT",
+    "GEOM",
+    "LOC",
+    "REAL"
+   ],
+   [
+    "BGI",
+    "EFT",
+    "LOC",
+    "REAL",
+    "UNI"
+   ],
+   [
+    "EFT",
+    "GEOM",
+    "LOC",
+    "REAL",
+    "UNI"
+   ]
+  ]
+ },
+ "minimal_hitting_sets_principles_only": {
+  "size": 5,
+  "sets": [
+   [
+    "ABS",
+    "BGI",
+    "EFT",
+    "LOC",
+    "REAL"
+   ],
+   [
+    "ABS",
+    "EFT",
+    "GEOM",
+    "LOC",
+    "REAL"
+   ],
+   [
+    "BGI",
+    "EFT",
+    "LOC",
+    "REAL",
+    "UNI"
+   ],
+   [
+    "EFT",
+    "GEOM",
+    "LOC",
+    "REAL",
+    "UNI"
+   ]
+  ]
+ },
+ "price_of_keeping": {
+  "LOC": {
+   "size_without_dropping_it": 6,
+   "n_solutions": 6
+  },
+  "ABS": {
+   "size_without_dropping_it": 5,
+   "n_solutions": 2
+  },
+  "UNI": {
+   "size_without_dropping_it": 5,
+   "n_solutions": 2
+  },
+  "REAL": {
+   "size_without_dropping_it": 6,
+   "n_solutions": 4
+  },
+  "FREE": {
+   "size_without_dropping_it": 5,
+   "n_solutions": 4
+  },
+  "NC": {
+   "size_without_dropping_it": 5,
+   "n_solutions": 4
+  },
+  "GEOM": {
+   "size_without_dropping_it": 5,
+   "n_solutions": 2
+  },
+  "EFT": {
+   "size_without_dropping_it": 7,
+   "n_solutions": 16
+  },
+  "LOR": {
+   "size_without_dropping_it": 5,
+   "n_solutions": 4
+  },
+  "GRIR": {
+   "size_without_dropping_it": 5,
+   "n_solutions": 4
+  },
+  "BGI": {
+   "size_without_dropping_it": 5,
+   "n_solutions": 2
+  },
+  "BHS": {
+   "size_without_dropping_it": 5,
+   "n_solutions": 4
+  },
+  "UNIQUE": {
+   "size_without_dropping_it": 5,
+   "n_solutions": 4
+  },
+  "EPI": {
+   "size_without_dropping_it": 5,
+   "n_solutions": 4
+  },
+  "CLASSG": {
+   "size_without_dropping_it": 5,
+   "n_solutions": 4
+  },
+  "SAMEDIM": {
+   "size_without_dropping_it": 5,
+   "n_solutions": 4
+  },
+  "DISCRETE": {
+   "size_without_dropping_it": 5,
+   "n_solutions": 4
+  }
+ },
+ "single_family_coverage": {
+  "LOC": 7,
+  "ABS": 4,
+  "UNI": 4,
+  "EFT": 4,
+  "REAL": 3,
+  "FREE": 3,
+  "GEOM": 2,
+  "LOR": 2,
+  "BHS": 2,
+  "SAMEDIM": 2,
+  "NC": 1,
+  "GRIR": 1,
+  "BGI": 1,
+  "UNIQUE": 1,
+  "EPI": 1,
+  "CLASSG": 1,
+  "DISCRETE": 1
+ },
+ "best_pairs": [
+  {
+   "pair": [
+    "EFT",
+    "LOC"
+   ],
+   "dissolves": 10
+  },
+  {
+   "pair": [
+    "LOC",
+    "REAL"
+   ],
+   "dissolves": 9
+  },
+  {
+   "pair": [
+    "ABS",
+    "LOC"
+   ],
+   "dissolves": 8
+  },
+  {
+   "pair": [
+    "BGI",
+    "LOC"
+   ],
+   "dissolves": 8
+  },
+  {
+   "pair": [
+    "BHS",
+    "LOC"
+   ],
+   "dissolves": 8
+  }
+ ],
+ "sensitivity": {
+  "firewall without the implicit ABS assumption": 5,
+  "PBR preparation-independence not counted as LOC": 5,
+  "Bell with REAL allowed as an escape": 5,
+  "LOC and EFT merged into one family 'the world is made of independent local parts'": {
+   "size": 4,
+   "sets": [
+    [
+     "ABS",
+     "BGI",
+     "LOCAL_PARTS",
+     "REAL"
+    ],
+    [
+     "ABS",
+     "GEOM",
+     "LOCAL_PARTS",
+     "REAL"
+    ],
+    [
+     "BGI",
+     "LOCAL_PARTS",
+     "REAL",
+     "UNI"
+    ],
+    [
+     "GEOM",
+     "LOCAL_PARTS",
+     "REAL",
+     "UNI"
+    ]
+   ],
+   "merged_family_appears_in": 10
+  }
+ }
+}
