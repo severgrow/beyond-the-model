@@ -2,13 +2,14 @@
 
 Computational experiments, with assumptions, methods, parameters, results and limitations. Negative and null results are kept. Nothing here has been independently reviewed yet.
 
-**To reproduce everything:** `pip install -r requirements.txt`, then run the `run.py` / `analyse.py` and `figures.py` scripts named below from the repository root. Random seeds are fixed in the scripts. Software used: Python 3.13, numpy 2.5.3, scipy 1.18.1, matplotlib 3.11.2. Total run time is about 10 minutes on a 4-core machine.
+**To reproduce everything:** `pip install -r requirements.txt`, then run the `run.py` / `analyse.py` and `figures.py` scripts named below from the repository root. Random seeds are fixed in the scripts. Software used: Python 3.13, numpy 2.5.3, scipy 1.18.1, matplotlib 3.11.2. Total run time is about 15 minutes on a 4-core machine.
 
 | ID | Question | Outcome | Status |
 |---|---|---|---|
 | EXP-001 | Can the layout and dimension of space be recovered from entanglement alone? | Yes for low-energy and thermal states of local systems; no for random states. | Done (pilot). Reproduces known ideas at larger scale. |
 | EXP-002 | Does that "entanglement space" react to a disturbance the way gravity would? | No. The reaction dies away far faster than gravity's 1/r. | Done (pilot). Negative result, as theory expected. |
 | EXP-003 | Which assumptions lie under the famous contradictions of physics? | Locality-type assumptions are involved in 10 of 14. | v0.1; encoding not yet expert-reviewed. |
+| EXP-004 | If a long-range (1/r) field is imposed from outside, do entanglement distances follow it? | Yes in gapless matter at generic density; only its slope registers in gapped matter; nothing at a special symmetric density. | Done (pilot). Two predictions held, one failed as a late refinement anticipated. |
 
 ---
 
@@ -151,3 +152,61 @@ Many of the deepest results in physics are "no-go" results: they show that a han
 ### Why it matters for the project
 
 It gives a transparent, checkable reason for the choice of first research direction: the assumption most entangled with physics' contradictions is that the world is made of independent parts located in space, so we test directly what you get when space is *derived from* entanglement instead of assumed.
+
+---
+
+## EXP-004. Imprinting a long-range field
+
+**Code:** `experiments/exp004_imprinting_a_long_range_field/`. **Date:** 2026-12-06.
+
+### The idea in plain words
+
+EXP-002 found that a point disturbance leaves only a local dent in entanglement space. There are two possible reasons. Either entanglement distances are simply unable to register anything long-range, or they could, but plain matter never *produces* a long-range influence. This experiment separates the two.
+
+We impose, from outside, a potential (an energy landscape felt by every particle) of exactly the shape a point source produces under Newton's law of gravity or Coulomb's law of electricity: the solution of the "Poisson equation", which falls off as 1/r. Then we ask whether the entanglement length of each link changes in step with that potential.
+
+This is the easy half of the gravity question. Nothing here makes the matter generate the field; we hand it over ready-made.
+
+### Predictions recorded before the run
+
+In `HYPOTHESES.md` and `NEXT_STEPS.md` as committed before the code existed (commit `c922765`):
+
+- **P1.** In matter with an energy gap, the response follows the *slope* of the potential (how fast it changes from site to site), not the potential itself.
+- **P2.** In gapless matter, the response follows the potential itself.
+
+Added in the script header after that commit but before the first run:
+
+- **P2'.** At exactly half filling (as many particles as empty places) a symmetry between particles and holes may cancel the leading response, so P2 may fail there. A second gapless case near quarter filling was therefore added.
+
+### Method
+
+- 20x20x20 torus, same fermion model. Potential: the exact solution of the lattice Poisson equation for a unit point source on the torus, multiplied by a strength q (q = 1.0 and 0.2).
+- Three kinds of matter: gapped (m = 1.0) at half filling; gapless at half filling; gapless at 26.2% filling (the closed shell nearest one quarter, so the state is unambiguous).
+- For every link at least 2 sites from the source, compare the change in entanglement distance with (a) the potential at the link, (b) the step in potential across the link. "R-squared" is the fraction of the link-to-link variation explained (1 = perfect, 0 = none).
+- Because the box is periodic, the potential in it is not a clean 1/r (it flattens and changes sign near the far side). So we test the link-by-link relationship with the potential, which does not depend on the box, instead of fitting a power law.
+
+### Results
+
+| Matter | Response grows in proportion to field strength? | Explained by the potential itself | Explained by the step in potential | Prediction |
+|---|---|---|---|---|
+| Gapped, half filled | Yes (5.0x for 5x field) | 0.5% | **97.9%** | P1 held |
+| Gapless, half filled | **No**: grows as the square (24.8x for 5x field) and is about 25 times weaker | 0.0% | 28% | P2 failed, as P2' anticipated |
+| Gapless, quarter filled | Yes (5.0x for 5x field) | **79%** | 1% | P2 held |
+
+For the quarter-filled case, averaging over all links at each distance, the change in entanglement distance equals 0.17 times the potential at every distance from 2.5 to 9.5 sites, including the place where the potential changes sign (correlation 0.9998; figure `results/fig1_follows_potential.png`). The proportionality factor drifts from 0.17 to 0.15 over most of that range.
+
+**Reading the results.**
+
+1. **Entanglement distances can carry a long-range, single-signed, 1/r-type profile.** When the field is there, compressible matter (gapless, generic density) registers it faithfully: each link stretches in proportion to the local potential.
+2. So the short-range result of EXP-002 was not a limitation of entanglement as a carrier of geometry. It was that plain matter does not *generate* a long-range field. The open problem is now confined to the generating side.
+3. Matter with an energy gap is "stiff": it ignores the potential itself and feels only its slope, and the effect has opposite signs on different links, averaging to nearly zero.
+4. At the special symmetric density the first-order effect cancels exactly (response proportional to the square of the field), confirming the symmetry argument.
+
+### Limitations
+
+- **The field was imposed, not emergent.** This is the central caveat. Nothing here shows gravity arising from entanglement.
+- To a condensed-matter physicist the positive result is unsurprising: it says local entanglement depends on local particle density, which a potential shifts. We claim no new physics, only a measured link in an argument.
+- In real matter with both signs of charge, mobile particles rearrange to cancel ("screen") an imposed potential. That feedback is switched off here. EXP-005 will switch it on.
+- 21% of link-to-link variation in the quarter-filled case is not explained by the local potential (short-wavelength ripples are the likely cause; not yet analysed).
+- A single box size; the clean 1/r range is limited by the periodic box.
+- "The response follows the potential" in the relativity analogy corresponds to a simplified, scalar version of gravity (distances rescaled equally in all directions by a potential), not to the full structure of Einstein's theory.

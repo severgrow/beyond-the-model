@@ -8,7 +8,7 @@ Original ideas of this project and where each stands. A hypothesis is only liste
 |---|---|---|
 | H-001 | The layout and dimension of space can be read from the entanglement pattern of low-energy or thermal states, and from nothing else. | Supported (pilot). Not original. |
 | H-002a | In ordinary local matter, entanglement-defined space does **not** respond to a disturbance like gravity. | Supported (pilot). Expected by theory. |
-| H-002b | A gravity-like (slow, 1/r, non-oscillating) response appears only when the system contains a long-range constraint of the kind found in gauge theories. | Untested. **Top priority.** |
+| H-002b | A gravity-like (slow, 1/r, non-oscillating) response appears only when the system contains a long-range constraint of the kind found in gauge theories. | First step supported (EXP-004): an *imposed* long-range field is registered. Whether a system can *generate* one is untested. **Top priority.** |
 | H-003 | Most of the standing contradictions of fundamental physics share one root: the assumption of independent local parts. | Suggestive only; depends on our encoding. |
 | H-004 | A randomly fluctuating cosmological constant fits the 2025 dark-energy measurements at least as well as a constant one. | Untested. |
 | H-005 | The famous numerical coincidences among particle masses are not statistically surprising once every comparable formula is counted. | Untested. |
@@ -46,6 +46,8 @@ Original ideas of this project and where each stands. A hypothesis is only liste
 2. When matter is allowed to react back on the field, mobile matter of both charges screens it and the response becomes short-range again. A lasting 1/r response therefore needs "charge" of a single sign, which is exactly what distinguishes gravity from electricity.
 
 These are quick analytic expectations by the lead AI, not established results. They may be wrong; that is the point of testing them.
+
+*Scorecard after EXP-004 (2026-12-06).* Prediction 1: the gapped half held (97.9% of the response explained by the slope of the potential); the gapless half held at generic density (79% explained by the potential itself; shell averages proportional to it with correlation 0.9998) and **failed at exactly half filling**, where a particle-hole symmetry cancels the leading effect. The lead AI had not thought of that symmetry when the prediction was first written; it was noticed and recorded after the prediction was committed but before the experiment ran. Prediction 2 is untested (EXP-005).
 
 *Counts against it.* Pretko (2017) found that a lattice model with gravity-like constraints gives attraction that is generically short-range. Cao et al. (2024) argue a different ingredient (a specific non-classical resource in error-correcting codes) is what gravitational response needs. Sahay, Lukin & Cotler (2024) obtained gravity-like forces from an extra emergent dimension, with no explicit constraint.
 

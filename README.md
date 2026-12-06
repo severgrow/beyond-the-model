@@ -20,8 +20,9 @@ Physics' two great theories disagree about time, about how much information spac
 | EXP-001 | The neighbour structure and dimension of space can be recovered from a shuffled table of quantum entanglement alone. Random states contain no space at all. |
 | EXP-002 | That entanglement-defined space does **not** respond to a disturbance the way gravity would: the effect dies off as r^-3 or faster, not r^-1. |
 | EXP-003 | A machine-readable map of 14 no-go results points to locality as the most frequently shared assumption. |
+| EXP-004 | If a long-range field is supplied from outside, entanglement distances *do* follow it faithfully. So entanglement can carry a gravity-like profile; what plain matter lacks is a way to generate one. |
 
-None of these is a discovery. The first reproduces known ideas at larger scale, the second confirms a theoretical expectation with a measurement, and the third formalises a common suspicion. Together they are the foundation and the baseline for the question we think is genuinely open.
+None of these is a discovery. The first reproduces known ideas at larger scale, the second confirms a theoretical expectation with a measurement, the third formalises a common suspicion, and the fourth is unsurprising to specialists in materials physics. Together they are the foundation and the baseline for the question we think is genuinely open.
 
 **The question we are pursuing:** *which specific ingredient makes an entanglement-built space gravitate?*
 
@@ -49,6 +50,8 @@ python experiments/exp001_space_from_entanglement/figures.py
 python experiments/exp002_does_entanglement_space_gravitate/run.py   # about 6 minutes
 python experiments/exp002_does_entanglement_space_gravitate/figures.py
 python experiments/exp003_assumption_atlas/analyse.py           # instant
+python experiments/exp004_imprinting_a_long_range_field/run.py  # about 4 minutes
+python experiments/exp004_imprinting_a_long_range_field/figures.py
 ```
 
 Random seeds are fixed. Results are written to each experiment's `results/` folder.

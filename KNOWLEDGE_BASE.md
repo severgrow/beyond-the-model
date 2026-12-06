@@ -129,4 +129,5 @@ See `EXPERIMENTS.md`. In brief (all on simplified model systems, none yet indepe
 
 - The connectivity and dimension of space can be recovered from the entanglement pattern of a low-energy quantum state with no other information (reproduces and scales up known results).
 - That "entanglement space" does **not** respond to a disturbance the way gravity would in the simple matter models tested.
+- When a long-range field is imposed from outside, entanglement distances in gapless matter follow it faithfully; so the missing piece is generating such a field, not registering it.
 - A first machine-readable map of 14 famous contradictions shows that 10 of them involve the assumption that the world is built from independent parts located in space.

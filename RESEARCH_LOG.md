@@ -38,3 +38,30 @@ See "Open questions raised by our own results" in `NEXT_STEPS.md`.
 ### Decision
 
 Proceed with Direction 1 (the gravitating ingredient), beginning with EXP-004. Rationale and ranking in `reports/001_landscape_assessment.md`, section E.
+
+---
+
+## 2026-12-06. Session 1, continued: EXP-004
+
+### What was investigated
+
+Whether a long-range, 1/r-type potential imposed from outside leaves its imprint on entanglement distances. Predictions were committed to the repository (commit `c922765`) before the code was written.
+
+### What was found
+
+- Gapless matter at generic density: yes. Each link stretches in proportion to the local potential; shell averages track the potential with correlation 0.9998, including through its change of sign.
+- Gapped matter: only the slope of the potential registers, with mixed signs that average out.
+- Gapless matter at exactly half filling: the first-order effect vanishes (response grows as the square of the field strength).
+
+### Why it matters
+
+It splits the gravity question in two. *Carrying* a long-range, single-signed geometric response is something entanglement can do. *Generating* the long-range field is what plain matter fails at. The search for "the gravitating ingredient" is now a search for what generates an unscreened, single-signed, long-range field tied to energy.
+
+### Mistakes and surprises
+
+- The original prediction for gapless matter ignored a symmetry and was wrong at half filling. The omission was caught by further reasoning before the run and recorded in the script header, so the experiment included a case that could distinguish the two. Recorded as a partial prediction failure.
+- The first summary statistic chosen (a power-law slope of the potential's profile) turned out to be meaningless in a periodic box, because the potential there changes sign. The analysis was switched to a link-by-link comparison, which does not depend on the box. The original slope numbers remain in `results.json`.
+
+### Decision
+
+Next: EXP-005 (let matter react back on the field; test screening and the role of single-signed charge).
