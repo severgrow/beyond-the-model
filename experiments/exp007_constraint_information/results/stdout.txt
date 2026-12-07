@@ -1,0 +1,23 @@
+checks: {
+ "maxwell_m0": {
+  "max_gauss_violation": 2.220446049250313e-16,
+  "flux_through_sphere": 0.999999999999998,
+  "vacuum_variance_of_flux": 1.3062150983783084e-14,
+  "vacuum_variance_single_link": 0.7958588527704433,
+  "n_surface_links": 222,
+  "scalar_cov_symmetric": true
+ },
+ "proca_m0.5": {
+  "max_gauss_violation": 2.220446049250313e-16,
+  "flux_through_sphere": 0.999999999999998,
+  "vacuum_variance_of_flux": 17.538724183613045,
+  "vacuum_variance_single_link": 0.8326315807710426,
+  "n_surface_links": 222,
+  "scalar_cov_symmetric": true
+ }
+}
+L=32 G  m=0      R= 2 n=  684 D_finite=1.3932e-02 null_modes=123 delta_in_null=9.17e-01 INFINITE=True
+L=32 G  m=0      R= 3 n= 1164 D_finite=4.7917e-03 null_modes=219 delta_in_null=9.44e-01 INFINITE=True
+L=32 G  m=0      R= 4 n= 1884 D_finite=1.4261e-03 null_modes=399 delta_in_null=9.56e-01 INFINITE=True
+L=32 G  m=0      R= 5 n= 2772 D_finite=1.3988e-03 null_modes=571 delta_in_null=9.48e-01 INFINITE=True
+L=32 G  m=0      R= 6 n= 3660 D_finite=1.3297e-03 null_modes=723 delta_in_null=9.52e-01 INFINITE=True

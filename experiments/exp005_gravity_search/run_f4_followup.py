@@ -34,7 +34,9 @@ def follow(args):
     out = {"seed": seed, "g": g, "n_orb": meta["n"]}
     P = {}
     for L in (32, 48, 64, 96):
-        P[L] = pieces(model, filling, Q, Q, L)
+        # For a Poisson-mediated field the instability, if any, appears first at the LONGEST
+        # wavelengths (U ~ 1/q^2), so q = 2 pi m / L with m = 1..4 is enough here.
+        P[L] = pieces(model, filling, Q, Q, L, mstab=list(S.M_LIST))
         out[f"chi0_L{L}"] = float(-P[L]["RQQ_all"][0])
     chi0 = out["chi0_L96"]
     out["q_s"] = float(np.sqrt(abs(g) * max(chi0, 0)))
@@ -57,7 +59,7 @@ def main():
     for r in res:
         print(f"seed {r['seed']:4d} g={r['g']:+.1f} chi0={r['chi0_L96']:.3f} box needed~{r['box_needed']:6.1f} "
               f"alpha 32/48/64/96 = " + " ".join(f"{r['alpha'][L]:6.2f}" for L in (32, 48, 64, 96))
-              + f" stable64/96={r['stable'][64]},{r['stable'][96]} pass(32,48)={r['newtonian_32_48']} pass(64,96)={r['newtonian_64_96']}",
+              + f" stable(4 longest wavelengths) 64/96={r['stable'][64]},{r['stable'][96]} pass(32,48)={r['newtonian_32_48']} pass(64,96)={r['newtonian_64_96']}",
               flush=True)
     summ = {"n": len(res), "pass_32_48": sum(r["newtonian_32_48"] for r in res),
             "pass_64_96": sum(r["newtonian_64_96"] for r in res),

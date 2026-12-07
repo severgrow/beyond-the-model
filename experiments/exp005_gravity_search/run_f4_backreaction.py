@@ -34,9 +34,10 @@ import models as Mo                    # noqa: E402
 I1 = np.ones((1, 1), dtype=complex); I2 = np.eye(2, dtype=complex)
 
 
-def pieces(model, filling, V, Q, L, exact=False):
+def pieces(model, filling, V, Q, L, exact=False, mstab=None):
     st = b.solve(model, L, filling, window_frac=0.0 if exact else 0.03)
-    mstab = list(range(1, L // 2 + 1))                              # every q along x, for stability
+    if mstab is None:
+        mstab = list(range(1, L // 2 + 1))                          # every q along x, for stability
     rV, geos = b.transverse_response(st, V, S.M_LIST)
     rQ, _ = b.transverse_response(st, Q, S.M_LIST, geos=geos)
     RQQ_all = b.density_response(st, Q, Q, mstab)
