@@ -10,6 +10,9 @@ Computational experiments, with assumptions, methods, parameters, results and li
 | EXP-002 | Does that "entanglement space" react to a disturbance the way gravity would? | No. The reaction dies away far faster than gravity's 1/r. | Done (pilot). Negative result, as theory expected. |
 | EXP-003 | Which assumptions lie under the famous contradictions of physics? | Locality-type assumptions are involved in 10 of 14. | v0.1; encoding not yet expert-reviewed. |
 | EXP-004 | If a long-range (1/r) field is imposed from outside, do entanglement distances follow it? | Yes in gapless matter at generic density; only its slope registers in gapped matter; nothing at a special symmetric density. | Done (pilot). Two predictions held, one failed as a late refinement anticipated. |
+| EXP-005 | Can any lattice material produce a gravity-like 1/r entanglement response on its own? | Only a fine-tuned band touching of order n = 5 (= D + 2). It screens or destabilises itself once the material feels its own response. 41 random-material "passes" were shown to be box-size artefacts (39 fail in larger boxes). | Done. Mostly negative; one specific positive (z = D + 2). |
+| EXP-006 | Which combinations of dropped assumptions could resolve all the contradictions at once? | 14 minimal routes; no existing programme covers all; the 8 "unoccupied" routes are fragile to re-encoding. | Done (v0.1). Exploratory; depends on the encoding. |
+| EXP-007 | Is "readable from far away" made by a field's 1/r shape or by a constraint (Gauss's law)? | The constraint. Maxwell: perfectly readable at every distance; massless scalar (same 1/r shape): fades as a power of distance. | Done. All substantive predictions held; core idea known since 1994. |
 
 ---
 
@@ -210,3 +213,233 @@ For the quarter-filled case, averaging over all links at each distance, the chan
 - 21% of link-to-link variation in the quarter-filled case is not explained by the local potential (short-wavelength ripples are the likely cause; not yet analysed).
 - A single box size; the clean 1/r range is limited by the periodic box.
 - "The response follows the potential" in the relativity analogy corresponds to a simplified, scalar version of gravity (distances rescaled equally in all directions by a potential), not to the full structure of Einstein's theory.
+
+---
+
+## EXP-005. The search for a gravitating material
+
+**Code:** `experiments/exp005_gravity_search/`. **Date:** 2026-12-07. **Pre-registration:** `PREREGISTRATION.md`, committed in `b0ca4f3` before any search run.
+
+### The idea in plain words
+
+EXP-002 showed ordinary matter does not make its entanglement space gravitate. EXP-004 showed entanglement space *can* carry a gravity-shaped (1/r) profile if one is supplied. So the question became: **is there any local quantum material that generates the 1/r profile by itself, and what do such materials have in common?** Rather than guess one candidate, we built an automatic pass/fail test and searched four families of materials, including deliberately strange ones.
+
+Analogy: instead of designing a key for a lock, we built a machine that tries thousands of keys and records which ones turn, then we study what the turning keys share.
+
+### The test (fixed in advance)
+
+We shake the material with a gentle ripple and measure how the entanglement lengths of links running *across* the ripple change. For Newtonian gravity, doubling the ripple's wavelength must make the response four times larger. The number **alpha** measures this: alpha = 2 is Newtonian; ordinary metals and insulators give alpha ≈ 0. A material passes only if alpha is within 0.3 of 2 at two box sizes (32 and 48 cells per side), with one sign, and with a converged "mass". Details: `MATHEMATICAL_FRAMEWORKS.md` section 2.4. The test correctly classified 14 controls before the search started.
+
+### Families and outcomes
+
+| Family | What | Prediction (confidence) | Outcome |
+|---|---|---|---|
+| F1 | 3000 random materials | none pass (95%) | **None passed.** Held. |
+| F2 | band touchings of order n | n = 5 passes; alpha ≈ n − 3 (60%) | **n = 5 passes, robustly.** Held, with caveats below. |
+| F2b | n = 5 plus a small spoiling term | 1/r destroyed at long wavelength (85%) | **Destroyed.** Held qualitatively; the exponent fell towards 0, not −2 as predicted. |
+| F3 | blind optimiser, 4 runs | best run reaches alpha ≥ 1.5 by flattening a touching (50%) | **No run passed.** All four winners are metals tuned to the small boxes. Prediction failed. |
+| F4 | let the medium push back on the field | no stable Newtonian response (70%) | Repulsion: screened. Attraction: unstable. Conserved charge in an insulator: insensitive. Weak couplings pass at small sizes only; see the follow-up below. |
+
+### F1: random materials
+
+3000 materials (1-4 orbitals per cell, random hoppings up to two cells, complex or real, random filling, one random disturbance each).
+- Screened at L = 24: 88% had alpha ≤ 0.5; the median was −0.02.
+- 75 came within 0.6 of 2 at the screening size and were re-measured at L = 32 and 48. None stayed within 0.3 of 2 at both sizes. Median re-measured alpha: 0.44 at L = 32, 0.16 at L = 48. These were finite-size flukes of metals.
+- Figure: `results/fig2_random_materials.png`.
+- *Limitation:* at a random filling almost all random materials are metals (only 1 of 3000 had a gap above 0.05). So F1 tests "random metals" far more than "random insulators". Insulators are covered by the controls and F3.
+- *Deviation from the pre-registration:* it listed two disturbances per material (a plain potential and a random one); we ran only the random one.
+
+### F2: band touchings, the positive result
+
+A **band touching** is a point where a material's filled and empty energy levels just meet. Near the point, the energy needed to excite the material grows as (distance from the point)^n. Ordinary "Dirac/Weyl" materials have n = 1. Larger n means the levels meet more gently, so long-wavelength disturbances are cheap.
+
+**Result.** With the Fermi level exactly at a single touching point:
+
+| n | alpha at L = 32 / 48 / 64 | Passes? |
+|---|---|---|
+| 1 | 0.07 / 0.04 / 0.02 | no |
+| 3 | 0.57 / 0.47 / 0.42 | no |
+| **5** | **2.13 / 2.12 / 2.11** (and 2.10 at L = 96) | **yes** |
+| 7 | 4.10 / 4.12 / 4.13 | no ("mass" grows with box size) |
+
+(random disturbance, particle-hole-asymmetric "tilted" model; the symmetric model and the disturbance on the band-splitting term give the same exponents to two decimals.)
+
+- **Converged.** The n = 5 "mass" changes by less than 1% from L = 32 to L = 96 (0.2555 → 0.2579). The exponent drifts slowly towards 2 (2.133, 2.116, 2.108, 2.101). The out-of-phase part is below 0.3% of the signal.
+- **Matches the scaling argument** alpha = n − 3 for n ≥ 5 (section 2.5 of `MATHEMATICAL_FRAMEWORKS.md`). For n ≤ 3 the measured values sit near 0 instead, because the ordinary short-distance response dominates. The pre-registered prediction said "alpha ≈ n − 3" without stating this limit; for n = 1 it is wrong as written.
+- **The same along x, y and z.** This is guaranteed by the model's cubic symmetry, so it is a consistency check, not a test of full rotational symmetry.
+- **What the disturbance couples to matters.** A disturbance on the band-splitting term, or a random one, gives the 1/r response. A *plain potential*, which couples to particle number (a conserved quantity), does not: alpha ≈ −0.2 and about 1000 times weaker. Two other disturbances give exactly zero by symmetry.
+  - Our tentative reading: a conserved charge cannot be moved between the touching bands at long wavelength, which costs two extra powers of q.
+  - A curious echo of EXP-004: there, gapped matter felt only the slope of a conserved-charge potential.
+- Figure: `results/fig1_exponent_vs_touching_order.png`.
+
+**F2b: it needs fine tuning.** Adding a small linear term ε·(sin k) spoils the n = 5 touching below a crossover wavenumber of roughly ε^(1/4). At longer wavelengths the exponent falls away from 2, exactly at the predicted scale (figure `results/fig3_fine_tuning.png`):
+
+| ε | longest-wavelength exponent |
+|---|---|
+| 0 | 2.11 |
+| 10⁻⁴ | 1.37 |
+| 10⁻³ | 0.79 |
+| 10⁻² | 0.36 |
+| 10⁻¹ | 0.14 |
+
+The prediction that it falls towards −2 was wrong: it falls towards 0, the regular response, for the same reason as the n ≤ 3 cases.
+
+**Why fine tuning is fatal for a theory of gravity, and known physics.** Touchings with n > 3 are not protected by any crystal symmetry (Fang et al. 2012). Nothing stops a real material from having the spoiling term. The higher-order touchings that do exist are known to be destabilised by interactions (Zhang, Jian & Yao 2017; Moon et al. 2013).
+
+### Mistakes made during EXP-005 (kept on record)
+
+1. **Wrong Fermi level (first F2 run invalid).** The routine that chooses the Fermi level searched ±3% around the requested filling for the largest energy gap. For touching materials that moved the Fermi level into a band and turned every model into a metal. The run gave alpha ≈ 0 for every n and seemed to refute the prediction. Spotted by checking the reported fillings (0.47-0.53 instead of 0.5). Fixed by an exact-filling mode that never splits a degenerate level. The invalid output is kept as `results/f2_touchings_INVALID_wrong_filling.json`.
+2. **Hidden extra touching points.** The first, two-band touching models (`models.touching`) had extra linear touching points that I had not noticed. One sits at k = (0, 0, −π/2) for odd n; others where cos k_i ≈ 0.41 for even n. This is unavoidable in a two-band lattice model (the Nielsen-Ninomiya theorem: touching points carry a charge, and the charges must cancel). Untilted, the extra points sit at the Fermi level and barely matter: n = 5 gave alpha = 1.96-1.97 there, in agreement with the clean model. Tilted, they become metallic pockets, so every tilted two-band result, and the isotropy and fine-tuning checks built on them, are invalid. Rebuilt with a four-band model whose only touching point is k = 0 (`models.touching4`, `run_f2b_clean_touchings.py`). The two-band results remain in `results/f2_touchings.json` with this warning.
+3. **A misleading "stable" verdict in F4** is discussed below.
+
+### F3: a blind optimiser (4 runs × 50 generations × 16 materials)
+
+An evolution strategy adjusted 40 parameters of a cubic-symmetric 4-band material. It was told only the score, measured at L = 24 and 32 for speed. The winners were then judged with the full rule at L = 32, 48 and 64, and their band structure was examined.
+
+| Run | alpha at L = 32 / 48 / 64 | Band touching at the Fermi level? |
+|---|---|---|
+| 0 | 1.87 / 0.35 / 0.11 | no (smallest band separation 1.1, overlapping bands: a metal) |
+| 1 | 1.49 / 2.01 / 0.15 | no (1.7; metal) |
+| 2 | 1.19 / 0.47 / −0.02 | no (1.0; metal) |
+| 3 | 1.46 / −0.07 / 0.60 | no (0.7; metal) |
+
+- **None passes.** The optimiser never found the n = 5 touching that F2 shows exists in principle. Instead it repeatedly found metals whose response happened to look Newtonian at one or two box sizes: Fermi-surface features tuned to the box. Its best-per-generation alpha jumps around without converging (`results/fig4_optimiser.png`).
+- **Prediction P3 failed.** It said the best run would reach alpha ≥ 1.5 *by flattening a band touching* (50%), with alternatives "stalls below about 1" (30%) and "a different mechanism" (20%). The letter of the first half was met only at the training size (1.87 at L = 32), as an artefact. The mechanism half failed: no touching was found. The honest classification is "stalled", and the search was gamed. It optimised a finite-size artefact, the failure the two-size acceptance rule was built to catch.
+- **Lesson for method.** A fitness measured at small sizes rewards finite-size coincidences. A repeat should measure fitness at three sizes and penalise a non-converging "mass". Even then, the F2 result says the target is a measure-zero, fine-tuned point in parameter space, which a 40-parameter random search is unlikely to hit.
+
+
+### F4: let the medium push back (linear back-reaction)
+
+Two kinds of feedback were added (formulas in `MATHEMATICAL_FRAMEWORKS.md` section 2.6):
+- **(a) A Gauss-law field.** The disturbance is a mass that sources a 1/r field. The medium feels the field and its own induced charge adds to it. Repulsive (g > 0, like electricity) or attractive (g < 0, like gravity).
+- **(b) A short-range (contact) interaction.** The medium interacts with itself, and the disturbance is local.
+
+| System | Repulsive | Attractive |
+|---|---|---|
+| Metal, field couples to particle number | Screened: alpha 0.79 at L = 48 for g = 1. At g = 0.1 the screening length (about 2π/0.12 ≈ 53 sites) exceeds the box, so alpha looks Newtonian at L = 32 and drifts at L = 48 | Unstable (g = −1). At g = −0.1, stable only because the box (48) is shorter than the collapse length (about 53) |
+| Insulator, conserved charge | Insensitive: alpha ≈ 0.1 at every g | Insensitive |
+| Insulator, non-conserved charge (σ_z) | Screened (0.44 at g = 1) | Unstable |
+| n = 5 touching, field couples to particle number | No 1/r (alpha −0.7 to −1.6) | Unstable |
+| n = 5 touching, field couples to the band-splitting term | Screened (0.14 at g = 1; 0.91 at g = 0.1) | Unstable |
+| n = 5 touching, **contact** interaction on particle number | **Survives** (alpha 2.12 for \|g\| ≤ 0.1) | Survives until the medium becomes unstable (g = −1) |
+| n = 5 touching, **contact** interaction on the band-splitting term | Survives only for g = 0.01 and drifts with box size; screened by g = 0.1 | Unstable by g = −0.1 |
+
+**The central lesson: self-screening.** The n = 5 material makes a 1/r response because its susceptibility diverges as 1/q². The same divergence makes the medium screen (if repulsive) or collapse (if attractive) the moment its own response feeds back on it, through the channel that carries the 1/r. Mathematically, A = R/(1 − U·χ) with R and χ both ~ 1/q² gives A → R/(Uχ) ~ constant (alpha → 0). The result survives only if the feedback runs through a channel the 1/r does not use: the contact interaction on particle number.
+
+**A correction to the pre-registration's logic (found while analysing F4).** P4 treated "attractive coupling makes the medium unstable" as a failure of the Newtonian response. But real Newtonian gravity in a uniform medium *is* unstable: the Jeans instability, which is how galaxies form. So the stability filter would also reject Newton's gravity. Instability under attraction is not evidence against gravity-like behaviour. What remains decisive is the repulsive side (screening) and the fine tuning.
+
+**Random materials with a Gauss-law field (200 F1 materials, charge = particle number).**
+
+| g | stable | passing the Newtonian rule | median alpha (L = 48, stable ones) |
+|---|---|---|---|
+| +1 | 200 | 0 | 0.72 |
+| +0.1 | 200 | **25** | 1.60 |
+| −0.1 | 172 | **16** | 2.58 |
+| −1 | 2 | 0 | 3.57 |
+
+By the letter of the pre-registered rule, **41 cases passed, so P4 failed as written.** This is the loophole the pre-registration itself flagged: when the medium's screening or collapse length is longer than the box, the 1/r field passes through untouched, as in EXP-004 where it was imposed from outside.
+
+**Follow-up: testing the loophole (run_f4_followup.py, results/f4_followup.json).** All 41 passing cases were recomputed in larger boxes (L = 64 and 96). For each, the expected screening/collapse length was estimated beforehand from the material's own susceptibility (box needed ≈ 2π/√(|g|·χ₀), median about 80 sites).
+
+| | passes at L = 32/48 | passes at L = 64/96 |
+|---|---|---|
+| All 41 cases | 41 | **2** |
+
+- In 39 of 41 cases alpha drifts away from 2 as the box grows: downward (screening) for repulsive feedback, upward for attractive feedback. Example: seed 147, g = +0.1, alpha = 1.84 → 1.77 → 1.41 → 1.05 for L = 32 → 96.
+- The 2 survivors are one material (seed 66, both signs of g). It has the *weakest* susceptibility of the set, so its predicted screening length (about 159 sites) is still longer than our largest box (96). Its attractive version already drifts (2.30 at L = 96).
+- **Conclusion: the loophole explains the passes.** There is no evidence for a random material whose Newtonian response survives its own feedback. Strictly, P4 "failed as written" on the pre-registered box sizes, but the failure is a finite-size artefact, now demonstrated rather than argued.
+
+
+### What EXP-005 does and does not show
+
+- **Shows:** a local, non-interacting lattice material can produce an entanglement-geometry response with the Newtonian long-distance law, if its bands touch with order n = D + 2 = 5 exactly at the Fermi level. As far as our literature search found, this specific observation (z = D + 2 giving a 1/r entanglement response) has not been presented before (search confidence about 70%). Its ingredients are standard condensed-matter scaling.
+- **Does not show gravity.** The response is not universal (it depends on what the disturbance couples to). It does not follow from a conserved energy. It needs fine tuning. And when the medium is allowed to react to itself, it screens or destabilises its own 1/r field (F4). There is no equivalence principle and no dynamics.
+- In terms of the Weinberg-Witten and Marolf theorems: nothing here contradicts them. The 1/r is a property of one fine-tuned response function, not a massless spin-2 field or a gravitational Gauss law.
+
+---
+
+## EXP-006. The Assumption Atlas as a generator
+
+**Code:** `experiments/exp006_atlas_generator/` (`programmes.json`, `generate.py`, `results/`). **Date:** 2026-12-07.
+
+### The idea in plain words
+
+EXP-003 listed 14 famous contradictions, each a small set of assumptions that cannot all be true. To make *all* of them go away you must give up at least one assumption from each set. Call a choice of assumptions that does this an **escape route**. Here we (1) list every smallest escape route, (2) write down which assumptions 25 existing research programmes give up, and (3) ask which escape routes nobody is exploring.
+
+Analogy: the contradictions are locked doors, each with several keys that open it. An escape route is a small keyring that opens every door. We list the smallest keyrings, then check which ones some research community is already carrying.
+
+### Method
+
+- Escape routes: all *minimal* hitting sets (no member can be removed) of size at most one more than the smallest possible. Exhaustive search.
+- Programmes: 25, from quantum foundations (Copenhagen, many-worlds, Bohm, collapse models, QBism, relational, consistent histories, superdeterminism, retrocausal) and quantum gravity (string theory with holography, entanglement-built spacetime, loop gravity, causal sets, dynamical triangulations, asymptotic safety, Horava-Lifshitz, deformed relativity, Verlinde, Oppenheim, analogue gravity, unimodular gravity, MOND, the landscape, shape dynamics) plus Penrose's gravitational collapse. For each: the assumptions it gives up, its scope (foundations, gravity, or both), and my confidence in the encoding.
+- A route counts as **occupied** if one programme, or a pair (one foundations programme plus one gravity programme), gives up everything in it.
+- **Robustness test:** redo everything 2000 times with each programme's encoding randomly corrupted (every drop/keep entry flipped with 10% probability), and count how often each conclusion survives.
+
+### Results
+
+1. **The smallest escape routes have 5 assumptions; there are 4 of them, plus 10 of size 6.** Every one of the 14 contains *local counting* (each region of space has its own independent degrees of freedom). Locality itself is in 8, hidden definite reality (REAL) in 10.
+2. **Six assumption families appear in no minimal escape route at all:** exact Lorentz invariance, "GR is right at all scales", uniqueness of the constants (i.e. the multiverse), black-hole entropy being real, the epistemic view of the quantum state, and regular discreteness. Giving these up is never part of a *cheapest* way out of the 14 contradictions. Several popular programmes are built mainly on dropping them (MOND, unimodular gravity, the landscape, deformed relativity).
+3. **No single programme escapes all 14.** The cheapest routes are occupied only by *pairs*, such as many-worlds + holography or QBism + causal sets. The two programmes that speak to both halves of physics (Penrose's collapse, Oppenheim's classical gravity) leave the most contradictions standing in their own scope (4 and 10). Robustness: a single programme escaping everything appears in only 10% of corrupted encodings.
+4. **8 of the 14 routes are unoccupied, all of size 6.** They fall into three groups:
+   - *Realist and contextual, without free choice:* give up free choice, locality and non-contextuality, plus absolute facts or unitarity. Superdeterminist and retrocausal programmes come closest but keep both absolute facts and unitarity.
+   - *Keep locality: relative facts plus non-unitary dynamics:* give up absolute facts **and** unitarity together (plus definite reality, same-dimension emergence of gravity, local counting, and the fixed stage). The foundations programmes that abandon unitarity (collapse models) keep absolute facts; those that abandon absolute facts (relational, QBism, many-worlds) keep unitarity.
+   - *Keep locality: no free choice plus non-unitary dynamics.*
+5. **But the "unoccupied" verdicts are fragile.** Each sits one or two encoding decisions away from being occupied; under random 10% corruption they stay unoccupied only 29-57% of the time. The occupied cheapest routes, by contrast, stay occupied in 95-99% of trials.
+
+### What this does and does not show
+
+- The robust finding is structural. Every cheapest escape from these 14 contradictions gives up local counting, and needs a stance in *both* quantum foundations and gravity. No current programme takes both stances by itself. The famous "beyond GR" moves (Lorentz violation, modified gravity, the multiverse) are never part of a cheapest route.
+- The "unexplored combinations" are **leads, not findings.** A programme combining relative facts with genuinely non-unitary dynamics may well exist in the literature under a name we did not encode; no literature search has yet been done specifically for it. Until one is, we claim no gap.
+- Everything inherits EXP-003's limitations: our selection of 14 contradictions, our grouping of assumptions, no expert review. The programme encodings are a first pass from general knowledge, not from re-reading each programme's literature; confidence labels are in the file.
+
+---
+
+## EXP-007. Is "readable from far away" made by a field's shape or by a constraint?
+
+**Code:** `experiments/exp007_constraint_information/`. **Date:** 2026-12-07. **Pre-registration:** `PREREGISTRATION.md`, committed in `7432c69` before any code ran, plus a dated addendum after the literature search.
+
+### The idea in plain words
+
+Gravity and electricity let you "weigh" what is inside a region from arbitrarily far away. We think of this as strings: every charge must be tied by field lines to any wall around it (Gauss's law). Is it the *shape* of the field (falling as 1/r) that makes this possible, or the *rule* (the constraint)?
+
+We put one source in a quantum superposition of two places: a, at the centre of a sphere, and b, far outside it. We then ask how well a distant spherical shell of radius R can tell the two branches apart. We compare four exactly solvable fields:
+- **Maxwell:** has the constraint.
+- **Massless scalar:** the same 1/r shape, no constraint.
+- **Massive vector (Proca)** and **massive scalar:** short-range fields.
+
+### Method
+
+- 3D periodic lattices, L = 32 and 48.
+- Shells of width 2 at R = 2-12 (vector fields up to R = 8).
+- For each shell: the classical difference δ between the two branches' static fields, the vacuum noise V of the field on the shell, and the distinguishability D = δᵀ V⁻¹ δ. This is the signal-to-noise ratio squared of the best measurement, and equal to the quantum Fisher information here (see the code header).
+- Built-in checks:
+  - the static field obeys Gauss's law to 2×10⁻¹⁶;
+  - the flux through a closed lattice sphere is exactly 1;
+  - its vacuum noise is 1.3×10⁻¹⁴ for Maxwell, against 17.5 for Proca.
+
+### Results
+
+| Field | D at R = 2 → 8 (L = 48) | Behaviour | Prediction |
+|---|---|---|---|
+| **Maxwell** (Gauss's law) | **infinite at every R** | perfect distinguishability; about 95% of δ lies in noise-free directions | Q1 held |
+| Massless scalar | 0.080 → 0.0080 (0.0027 at R = 12) | power law, D ~ R^(−1.9) | Q2 held (power law, exponent in [1, 3]) |
+| Proca (m = 0.5) | 0.064 → 6.7×10⁻⁵ | exponential: falls by a factor of about 3 per lattice step | Q3 held |
+| Massive scalar (m = 0.5) | 0.021 → 4.8×10⁻⁵ (9×10⁻⁷ at R = 12) | exponential | Q3 held |
+| Maxwell, information *outside* the noise-free (boundary-flux) directions | 0.014 → 0.0008 | small and finite | Q4 held |
+
+L = 32 and L = 48 agree to three digits for Maxwell, Proca and the massive scalar. Figure: `results/fig1_distinguishability.png`.
+
+**Robustness of the scalar exponent (pre-registration addendum).** The decay is a power law in every variant, but its exponent is **not universal**. It depends on the shell width (−2.03, −1.91, −1.73, −1.55 for w = 1-4) and on the tiny regulator mass that tames the box's uniform mode (−1.4 to −1.9 for m₀ = 10⁻² to 10⁻⁴). The robust statement is: it decays as a power of R, and stays finite.
+
+**Q5 (the mutual-information diagnostic) was a weak test.** Within either branch, a static source only shifts a free field, and a shift is a product of local operations. Pairwise mutual information is therefore exactly unchanged, for Maxwell and the scalar alike. Q5 "held" trivially. Seeing the constraint requires including the boundary flux (the "electric centre"), which is what EXP-007b will do.
+
+### What this does and does not show
+
+- **Shows, in one controlled comparison:** a 1/r field *shape* is not enough to make a source readable from far away. The massless scalar's information fades as a power of distance. Only Gauss's law gives perfect readability at every distance, and essentially all of that information sits in the boundary flux through the shell. The constraint, not the shape, does the work.
+- **Not new in its qualitative core.** Giulini, Kiefer & Zeh (1994) stated it. What we add is the matched, exact comparison with an unconstrained 1/r field and with short-range fields, and the link to this project's earlier negative results.
+- **Connection to EXP-002/004/005.** Those experiments measured ordinary mutual information. EXP-007 shows that this measure is structurally blind to exactly the information that distinguishes gravity-like (constrained) fields. That is consistent with why matter-only models never produced robust gravity-like behaviour.
+- **Limitations:**
+  - free fields only;
+  - a static, classical source in superposition;
+  - lattice and box effects;
+  - Maxwell rather than gravity: gravity's charge is energy, which has one sign and also gravitates itself.

@@ -13,8 +13,8 @@ Prioritised roadmap. Updated at the end of every work session. Last update: 2026
 |---|---|---|---|
 | ~~EXP-004~~ done | Imposed 1/r field | Can entanglement carry the shape? | Yes |
 | ~~EXP-005~~ done | Search for a gravitating material (4 families, pre-registered) | Can matter generate it? | Only fine-tuned and self-screening |
-| **EXP-007** (running) | Superposed source; Maxwell versus scalar versus Proca; how well a distant shell tells the branches apart | Constraint versus shape | Pre-registered Q1-Q5 |
-| **EXP-007b** (next; pre-register first) | Mutual-information geometry (Cao-Carroll-Michalakis style) with and without the electric centre (boundary flux) | No prior work found. Would show concretely how ignoring gauge constraints distorts "space from entanglement" | Does a charged region become "adjacent" to every enclosing shell once the centre is included? |
+| **EXP-007** (done: Q1-Q4 held, Q5 trivially) | Superposed source; Maxwell versus scalar versus Proca; how well a distant shell tells the branches apart | Constraint versus shape | Pre-registered Q1-Q5 |
+| **EXP-007b** (in progress) | Mutual-information geometry (Cao-Carroll-Michalakis style) with and without the electric centre (boundary flux) | No prior work found. Would show concretely how ignoring gauge constraints distorts "space from entanglement" | Does a charged region become "adjacent" to every enclosing shell once the centre is included? |
 | EXP-007c | Same with linearised gravity on a lattice (energy as the charge) | Gravity's constraint couples to energy, of one sign | Same as EXP-007 |
 | Theory | Try to prove H-008 (self-screening no-go) | Would turn EXP-005's negative pattern into a theorem | A proof, or a counterexample |
 | Write-up | Short note: z = D + 2 entanglement response plus self-screening, with the validated score | Modest but real | Internal review first |

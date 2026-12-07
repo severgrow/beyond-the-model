@@ -15,7 +15,7 @@ Original ideas of this project and where each stands. A hypothesis is only liste
 | H-006 | No regular-lattice computational model gives exact relativity for several particle types without fine-tuning. | Untested (expected true from existing theory). |
 | H-007 | In D space dimensions, a band touching with energy ~ k^z at the Fermi level gives an entanglement response with exponent alpha = z − D (for z > D); z = D + 2 is Newtonian. | **Supported (pilot)** for D = 3, z = 5 and 7 (EXP-005). Not robust: needs fine tuning. |
 | H-008 | (Conjecture) No stable, local medium can sustain its *own* Newtonian entanglement response under linear back-reaction through the channel that carries it: whatever makes the 1/r also screens it (repulsion) or collapses (attraction). | Supported by every case in EXP-005 F4; not proven. |
-| H-009 | "Readable from arbitrarily far away" is created by a constraint (Gauss's law), not by a field's 1/r shape. An unconstrained field with the same 1/r profile carries decaying information about the source. | Qualitative half published (Giulini, Kiefer & Zeh 1994). Quantitative comparison: EXP-007, running. |
+| H-009 | "Readable from arbitrarily far away" is created by a constraint (Gauss's law), not by a field's 1/r shape. An unconstrained field with the same 1/r profile carries decaying information about the source. | **Held** in EXP-007: Maxwell infinite at every R; massless scalar decays as a power law (exponent about −1.5 to −2, not universal); short-range fields decay exponentially. Qualitative half published (Giulini, Kiefer & Zeh 1994). |
 
 ---
 
