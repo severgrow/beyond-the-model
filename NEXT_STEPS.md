@@ -7,19 +7,24 @@ Prioritised roadmap. Updated at the end of every work session. Last update: 2026
 **Where we are (2026-12-07).**
 - EXP-005 showed that a gravity-shaped 1/r entanglement response *can* come from plain local matter, but only fine-tuned, and the medium then screens or destabilises it.
 - The property of gravity that ordinary matter lacks is that a source is readable from arbitrarily far away. That comes from a constraint (Gauss's law).
-- EXP-007 tests this directly.
+- EXP-007 confirmed this; EXP-007b showed the information is global (closed surfaces only), so pairwise entanglement geometry is blind to it.
 
 | Step | What | Why | Pass / fail |
 |---|---|---|---|
 | ~~EXP-004~~ done | Imposed 1/r field | Can entanglement carry the shape? | Yes |
 | ~~EXP-005~~ done | Search for a gravitating material (4 families, pre-registered) | Can matter generate it? | Only fine-tuned and self-screening |
 | **EXP-007** (done: Q1-Q4 held, Q5 trivially) | Superposed source; Maxwell versus scalar versus Proca; how well a distant shell tells the branches apart | Constraint versus shape | Pre-registered Q1-Q5 |
-| **EXP-007b** (in progress) | Mutual-information geometry (Cao-Carroll-Michalakis style) with and without the electric centre (boundary flux) | No prior work found. Would show concretely how ignoring gauge constraints distorts "space from entanglement" | Does a charged region become "adjacent" to every enclosing shell once the centre is included? |
+| ~~EXP-007b~~ done | Where Gauss's law stores information; pairwise geometry with and without the electric centre | Constraint information is global: 1 bit on a closed wall, 0.3 bit with one link missing, weaker than a scalar in any small region | 4 held, 3 partly, 1 failed |
 | EXP-007c | Same with linearised gravity on a lattice (energy as the charge) | Gravity's constraint couples to energy, of one sign | Same as EXP-007 |
 | Theory | Try to prove H-008 (self-screening no-go) | Would turn EXP-005's negative pattern into a theorem | A proof, or a counterexample |
 | Write-up | Short note: z = D + 2 entanglement response plus self-screening, with the validated score | Modest but real | Internal review first |
 
-**Review point.** After EXP-007b, report to the creative director. Continue if the centre-inclusive geometry shows a qualitatively new effect; otherwise open Direction 2.
+**Review point reached (2026-12-07).** EXP-007b found a clear, quantitative picture, but its mechanism is known (perimeter-law flux noise; gauge charge as an error-correcting code). It does not show a qualitatively new effect. Per the rule set in advance: open Direction 2, and first write up what is most likely to be genuinely ours.
+
+**Recommended order.**
+1. **Write-up (1 session):** a short note on the z = D + 2 band touching that gives a Newtonian entanglement response, its self-screening (H-008), and the box-size loophole demonstrated in the F4 follow-up. This is the result with the best chance of being new (our search confidence about 70%). Before writing: a second, deeper literature search.
+2. **Direction 2 (DESI):** the first thread that meets real data.
+3. EXP-007c (linearised gravity) only if a sharper question appears. Its expected answer follows from EXP-007/007b.
 
 ## Next: Direction 2, random cosmological constant versus DESI
 

@@ -1,0 +1,78 @@
+Part 2: where the charge information lives, L=32
+  cell axis     r= 3.00 D_EC=9.003e-03 D_NC=5.0e-34 (loop signal 9.2e-18) D_scalar=1.784e-02 D_proca=2.674e-03
+  cell axis     r= 4.00 D_EC=2.364e-03 D_NC=1.6e-34 (loop signal 5.2e-18) D_scalar=8.153e-03 D_proca=3.801e-04
+  cell axis     r= 5.00 D_EC=8.622e-04 D_NC=6.4e-35 (loop signal 3.4e-18) D_scalar=4.234e-03 D_proca=7.061e-05
+  cell axis     r= 6.00 D_EC=3.843e-04 D_NC=3.0e-35 (loop signal 2.2e-18) D_scalar=2.376e-03 D_proca=1.536e-05
+  cell axis     r= 8.00 D_EC=1.075e-04 D_NC=9.7e-36 (loop signal 1.3e-18) D_scalar=8.488e-04 D_proca=9.603e-07
+  cell axis     r=10.00 D_EC=3.697e-05 D_NC=3.1e-36 (loop signal 7.5e-19) D_scalar=3.282e-04 D_proca=7.458e-08
+  cell axis     r=12.00 D_EC=1.244e-05 D_NC=1.0e-36 (loop signal 4.6e-19) D_scalar=1.337e-04 D_proca=6.489e-09
+  cell diagonal r= 3.46 D_EC=3.721e-03 D_NC=1.8e-34 (loop signal 6.0e-18) D_scalar=1.315e-02 D_proca=8.800e-04
+  cell diagonal r= 3.46 D_EC=3.721e-03 D_NC=1.8e-34 (loop signal 6.0e-18) D_scalar=1.315e-02 D_proca=8.800e-04
+  cell diagonal r= 5.20 D_EC=7.000e-04 D_NC=4.6e-35 (loop signal 3.5e-18) D_scalar=3.735e-03 D_proca=4.478e-05
+  cell diagonal r= 5.20 D_EC=7.000e-04 D_NC=4.6e-35 (loop signal 3.5e-18) D_scalar=3.735e-03 D_proca=4.478e-05
+  cell diagonal r= 8.66 D_EC=9.807e-05 D_NC=9.4e-36 (loop signal 1.4e-18) D_scalar=5.670e-04 D_proca=3.742e-07
+  cell diagonal r=10.39 D_EC=5.357e-05 D_NC=5.3e-36 (loop signal 1.0e-18) D_scalar=2.145e-04 D_proca=4.383e-08
+  cell diagonal r=12.12 D_EC=3.675e-05 D_NC=3.7e-36 (loop signal 8.4e-19) D_scalar=6.553e-05 D_proca=6.551e-09
+  surface rho=4.5 n=414 hole=   0 f=1.000 D_contig=inf chi=1.0000 | random chi=1.0000 (D median inf)
+  surface rho=4.5 n=414 hole=   1 f=0.998 D_contig=1.8849e+00 chi=0.2768 | random chi=0.3117 (D median 2.192e+00)
+  surface rho=4.5 n=414 hole=   2 f=0.995 D_contig=1.3139e+00 chi=0.2043 | random chi=0.1671 (D median 1.031e+00)
+  surface rho=4.5 n=414 hole=   3 f=0.993 D_contig=1.0750e+00 chi=0.1714 | random chi=0.1113 (D median 6.707e-01)
+  surface rho=4.5 n=414 hole=   4 f=0.990 D_contig=9.2605e-01 chi=0.1500 | random chi=0.0891 (D median 5.066e-01)
+  surface rho=4.5 n=414 hole=   6 f=0.986 D_contig=7.9159e-01 chi=0.1302 | random chi=0.0580 (D median 3.291e-01)
+  surface rho=4.5 n=414 hole=   8 f=0.981 D_contig=7.1881e-01 chi=0.1191 | random chi=0.0428 (D median 2.419e-01)
+  surface rho=4.5 n=414 hole=  12 f=0.971 D_contig=5.8880e-01 chi=0.0990 | random chi=0.0299 (D median 1.648e-01)
+  surface rho=4.5 n=414 hole=  16 f=0.961 D_contig=5.2519e-01 chi=0.0890 | random chi=0.0216 (D median 1.190e-01)
+  surface rho=4.5 n=414 hole=  20 f=0.952 D_contig=4.8690e-01 chi=0.0828 | random chi=0.0169 (D median 9.116e-02)
+  surface rho=4.5 n=414 hole=  24 f=0.942 D_contig=4.6822e-01 chi=0.0798 | random chi=0.0134 (D median 7.486e-02)
+  surface rho=4.5 n=414 hole=  32 f=0.923 D_contig=4.3737e-01 chi=0.0748 | random chi=0.0099 (D median 5.350e-02)
+  surface rho=4.5 n=414 hole=  41 f=0.901 D_contig=3.4863e-01 chi=0.0603 | random chi=0.0073 (D median 4.136e-02)
+  surface rho=4.5 n=414 hole=  48 f=0.884 D_contig=2.9113e-01 chi=0.0507 | random chi=0.0059 (D median 3.187e-02)
+  surface rho=4.5 n=414 hole=  64 f=0.845 D_contig=2.2775e-01 chi=0.0399 | random chi=0.0043 (D median 2.433e-02)
+  surface rho=4.5 n=414 hole=  82 f=0.802 D_contig=1.9344e-01 chi=0.0341 | random chi=0.0031 (D median 1.760e-02)
+  surface rho=4.5 n=414 hole= 124 f=0.700 D_contig=1.1648e-01 chi=0.0207 | random chi=0.0017 (D median 9.293e-03)
+  surface rho=4.5 n=414 hole= 207 f=0.500 D_contig=4.5973e-02 chi=0.0082 | random chi=0.0007 (D median 3.644e-03)
+  surface rho=4.5 n=414 hole= 289 f=0.302 D_contig=1.6101e-02 chi=0.0029 | random chi=0.0003 (D median 1.547e-03)
+  scalar shell rho=4.5 n=350: f=1.00:D=7.966e-03 f=0.99:D=7.960e-03 f=0.98:D=7.954e-03 f=0.95:D=7.944e-03 f=0.90:D=7.739e-03 f=0.80:D=7.564e-03 f=0.70:D=7.211e-03 f=0.50:D=6.818e-03 f=0.30:D=6.305e-03
+  surface rho=4.5: flux=1.000000000000 vacuum flux var=2.47e-14 D_infinite=True
+  surface rho=6.5 n=822 hole=   0 f=1.000 D_contig=inf chi=1.0000 | random chi=1.0000 (D median inf)
+  surface rho=6.5 n=822 hole=   1 f=0.999 D_contig=1.9748e+00 chi=0.2875 | random chi=0.3116 (D median 2.194e+00)
+  surface rho=6.5 n=822 hole=   2 f=0.998 D_contig=1.3969e+00 chi=0.2154 | random chi=0.1687 (D median 1.064e+00)
+  surface rho=6.5 n=822 hole=   3 f=0.996 D_contig=1.1578e+00 chi=0.1830 | random chi=0.1208 (D median 7.174e-01)
+  surface rho=6.5 n=822 hole=   4 f=0.995 D_contig=1.0103e+00 chi=0.1622 | random chi=0.0947 (D median 5.543e-01)
+  surface rho=6.5 n=822 hole=   6 f=0.993 D_contig=8.7125e-01 chi=0.1420 | random chi=0.0610 (D median 3.562e-01)
+  surface rho=6.5 n=822 hole=   8 f=0.990 D_contig=7.9242e-01 chi=0.1303 | random chi=0.0457 (D median 2.574e-01)
+  surface rho=6.5 n=822 hole=  12 f=0.985 D_contig=6.6646e-01 chi=0.1111 | random chi=0.0296 (D median 1.590e-01)
+  surface rho=6.5 n=822 hole=  16 f=0.981 D_contig=6.0213e-01 chi=0.1011 | random chi=0.0209 (D median 1.200e-01)
+  surface rho=6.5 n=822 hole=  24 f=0.971 D_contig=5.2309e-01 chi=0.0886 | random chi=0.0150 (D median 8.232e-02)
+  surface rho=6.5 n=822 hole=  32 f=0.961 D_contig=4.7351e-01 chi=0.0807 | random chi=0.0109 (D median 5.485e-02)
+  surface rho=6.5 n=822 hole=  41 f=0.950 D_contig=4.5067e-01 chi=0.0770 | random chi=0.0082 (D median 4.456e-02)
+  surface rho=6.5 n=822 hole=  48 f=0.942 D_contig=3.8499e-01 chi=0.0663 | random chi=0.0068 (D median 3.874e-02)
+  surface rho=6.5 n=822 hole=  64 f=0.922 D_contig=3.1552e-01 chi=0.0548 | random chi=0.0048 (D median 2.628e-02)
+  surface rho=6.5 n=822 hole=  82 f=0.900 D_contig=2.6495e-01 chi=0.0463 | random chi=0.0036 (D median 2.031e-02)
+  surface rho=6.5 n=822 hole= 164 f=0.800 D_contig=1.5633e-01 chi=0.0277 | random chi=0.0015 (D median 8.378e-03)
+  surface rho=6.5 n=822 hole= 246 f=0.701 D_contig=1.0277e-01 chi=0.0183 | random chi=0.0008 (D median 4.615e-03)
+  surface rho=6.5 n=822 hole= 411 f=0.500 D_contig=3.7428e-02 chi=0.0067 | random chi=0.0003 (D median 1.866e-03)
+  surface rho=6.5 n=822 hole= 575 f=0.300 D_contig=1.3959e-02 chi=0.0025 | random chi=0.0001 (D median 7.899e-04)
+  scalar shell rho=6.5 n=602: f=1.00:D=2.900e-03 f=0.99:D=2.898e-03 f=0.98:D=2.898e-03 f=0.95:D=2.871e-03 f=0.90:D=2.847e-03 f=0.80:D=2.763e-03 f=0.70:D=2.676e-03 f=0.50:D=2.540e-03 f=0.30:D=2.342e-03
+  surface rho=6.5: flux=1.000000000000 vacuum flux var=5.03e-14 D_infinite=True
+  surface rho=8.5 n=1350 hole=   0 f=1.000 D_contig=inf chi=1.0000 | random chi=1.0000 (D median inf)
+  surface rho=8.5 n=1350 hole=   1 f=0.999 D_contig=2.0442e+00 chi=0.2956 | random chi=0.3171 (D median 2.209e+00)
+  surface rho=8.5 n=1350 hole=   2 f=0.999 D_contig=1.4647e+00 chi=0.2243 | random chi=0.1728 (D median 1.094e+00)
+  surface rho=8.5 n=1350 hole=   3 f=0.998 D_contig=1.1979e+00 chi=0.1886 | random chi=0.1239 (D median 7.462e-01)
+  surface rho=8.5 n=1350 hole=   4 f=0.997 D_contig=1.0782e+00 chi=0.1719 | random chi=0.0947 (D median 5.772e-01)
+  surface rho=8.5 n=1350 hole=   6 f=0.996 D_contig=9.3885e-01 chi=0.1519 | random chi=0.0627 (D median 3.629e-01)
+  surface rho=8.5 n=1350 hole=   8 f=0.994 D_contig=8.5955e-01 chi=0.1403 | random chi=0.0460 (D median 2.607e-01)
+  surface rho=8.5 n=1350 hole=  12 f=0.991 D_contig=7.3158e-01 chi=0.1211 | random chi=0.0312 (D median 1.774e-01)
+  surface rho=8.5 n=1350 hole=  16 f=0.988 D_contig=6.6474e-01 chi=0.1108 | random chi=0.0242 (D median 1.369e-01)
+  surface rho=8.5 n=1350 hole=  24 f=0.982 D_contig=5.7790e-01 chi=0.0973 | random chi=0.0150 (D median 8.357e-02)
+  surface rho=8.5 n=1350 hole=  32 f=0.976 D_contig=5.2934e-01 chi=0.0896 | random chi=0.0108 (D median 5.884e-02)
+  surface rho=8.5 n=1350 hole=  48 f=0.964 D_contig=4.5017e-01 chi=0.0769 | random chi=0.0074 (D median 4.043e-02)
+  surface rho=8.5 n=1350 hole=  64 f=0.953 D_contig=3.8328e-01 chi=0.0660 | random chi=0.0051 (D median 2.816e-02)
+  surface rho=8.5 n=1350 hole=  67 f=0.950 D_contig=3.7021e-01 chi=0.0638 | random chi=0.0049 (D median 2.710e-02)
+  surface rho=8.5 n=1350 hole= 135 f=0.900 D_contig=2.4941e-01 chi=0.0436 | random chi=0.0022 (D median 1.216e-02)
+  surface rho=8.5 n=1350 hole= 270 f=0.800 D_contig=1.4192e-01 chi=0.0252 | random chi=0.0009 (D median 5.028e-03)
+  surface rho=8.5 n=1350 hole= 405 f=0.700 D_contig=9.1403e-02 chi=0.0163 | random chi=0.0005 (D median 2.890e-03)
+  surface rho=8.5 n=1350 hole= 675 f=0.500 D_contig=3.4168e-02 chi=0.0061 | random chi=0.0002 (D median 1.130e-03)
+  surface rho=8.5 n=1350 hole= 944 f=0.301 D_contig=1.2095e-02 chi=0.0022 | random chi=0.0001 (D median 4.681e-04)
+  scalar shell rho=8.5 n=1142: f=1.00:D=1.387e-03 f=0.99:D=1.386e-03 f=0.98:D=1.386e-03 f=0.95:D=1.361e-03 f=0.90:D=1.329e-03 f=0.80:D=1.279e-03 f=0.70:D=1.229e-03 f=0.50:D=1.114e-03 f=0.30:D=9.674e-04
+  surface rho=8.5: flux=1.000000000000 vacuum flux var=9.69e-14 D_infinite=True

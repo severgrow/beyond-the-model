@@ -1,0 +1,58 @@
+L=48 b=2 dist=  4 I_EC=4.425e-04 I_NC=6.010e-05 ratio=7.363 classical share=0.797 I_shift_NC=3.517e-04
+L=48 b=2 dist=  6 I_EC=6.810e-06 I_NC=1.077e-06 ratio=6.321 classical share=0.764 I_shift_NC=9.437e-06
+L=48 b=2 dist=  8 I_EC=4.967e-07 I_NC=8.433e-08 ratio=5.891 classical share=0.748 I_shift_NC=8.494e-07
+L=48 b=2 dist= 10 I_EC=7.336e-08 I_NC=1.303e-08 ratio=5.630 classical share=0.737 I_shift_NC=1.378e-07
+L=48 b=2 dist= 12 I_EC=1.619e-08 I_NC=2.953e-09 ratio=5.483 classical share=0.731 I_shift_NC=3.186e-08
+L=48 b=2 dist= 14 I_EC=4.695e-09 I_NC=8.706e-10 ratio=5.393 classical share=0.726 I_shift_NC=9.451e-09
+L=48 b=2 dist= 16 I_EC=1.688e-09 I_NC=3.165e-10 ratio=5.332 classical share=0.723 I_shift_NC=3.426e-09
+L=48 b=2 dist= 18 I_EC=7.379e-10 I_NC=1.396e-10 ratio=5.287 classical share=0.721 I_shift_NC=1.495e-09
+L=48 b=2 dist= 20 I_EC=3.958e-10 I_NC=7.534e-11 ratio=5.253 classical share=0.720 I_shift_NC=7.956e-10
+L=48 b=2 dist= 22 I_EC=2.672e-10 I_NC=5.109e-11 ratio=5.231 classical share=0.718 I_shift_NC=5.322e-10
+L=48 b=2 dist= 24 I_EC=2.335e-10 I_NC=4.471e-11 ratio=5.222 classical share=0.718 I_shift_NC=4.632e-10
+  L=48 b=2 exponents (dist in [5, 16]): {'I_EC': -8.463010696888487, 'I_NC': -8.289612761624698, 'I_scalar_shift_NC': -8.083294121224675}
+L=48 b=3 dist=  6 I_EC=2.980e-04 I_NC=8.301e-05 ratio=3.590 classical share=0.602 I_shift_NC=3.615e-04
+L=48 b=3 dist=  9 I_EC=5.902e-06 I_NC=1.840e-06 ratio=3.207 classical share=0.546 I_shift_NC=1.053e-05
+L=48 b=3 dist= 12 I_EC=4.831e-07 I_NC=1.568e-07 ratio=3.081 classical share=0.524 I_shift_NC=9.794e-07
+L=48 b=3 dist= 15 I_EC=7.812e-08 I_NC=2.588e-08 ratio=3.018 classical share=0.514 I_shift_NC=1.664e-07
+L=48 b=3 dist= 18 I_EC=2.037e-08 I_NC=6.834e-09 ratio=2.980 classical share=0.507 I_shift_NC=4.400e-08
+L=48 b=3 dist= 21 I_EC=8.514e-09 I_NC=2.883e-09 ratio=2.954 classical share=0.503 I_shift_NC=1.832e-08
+L=48 b=3 dist= 24 I_EC=6.245e-09 I_NC=2.122e-09 ratio=2.943 classical share=0.502 I_shift_NC=1.337e-08
+  L=48 b=3 exponents (dist in [7, 16]): {'I_EC': -8.477233995086024, 'I_NC': -8.357491634304349, 'I_scalar_shift_NC': -8.124992716852285}
+L=48 b=4 dist=  8 I_EC=2.616e-04 I_NC=9.306e-05 ratio=2.811 classical share=0.483 I_shift_NC=3.557e-04
+L=48 b=4 dist= 12 I_EC=5.817e-06 I_NC=2.179e-06 ratio=2.669 classical share=0.430 I_shift_NC=1.059e-05
+L=48 b=4 dist= 16 I_EC=5.263e-07 I_NC=2.010e-07 ratio=2.618 classical share=0.411 I_shift_NC=1.052e-06
+L=48 b=4 dist= 20 I_EC=1.135e-07 I_NC=4.391e-08 ratio=2.586 classical share=0.402 I_shift_NC=2.330e-07
+L=48 b=4 dist= 24 I_EC=6.452e-08 I_NC=2.510e-08 ratio=2.571 classical share=0.398 I_shift_NC=1.326e-07
+  L=48 b=4 exponents (dist in [9, 16]): {'I_EC': None, 'I_NC': None, 'I_scalar_shift_NC': None}
+L=60 b=2 dist=  4 I_EC=4.425e-04 I_NC=6.010e-05 ratio=7.363 classical share=0.797 I_shift_NC=3.517e-04
+L=60 b=2 dist=  6 I_EC=6.808e-06 I_NC=1.077e-06 ratio=6.321 classical share=0.764 I_shift_NC=9.435e-06
+L=60 b=2 dist=  8 I_EC=4.959e-07 I_NC=8.417e-08 ratio=5.892 classical share=0.748 I_shift_NC=8.484e-07
+L=60 b=2 dist= 10 I_EC=7.291e-08 I_NC=1.294e-08 ratio=5.633 classical share=0.737 I_shift_NC=1.372e-07
+L=60 b=2 dist= 12 I_EC=1.591e-08 I_NC=2.900e-09 ratio=5.487 classical share=0.731 I_shift_NC=3.145e-08
+L=60 b=2 dist= 14 I_EC=4.502e-09 I_NC=8.337e-10 ratio=5.400 classical share=0.727 I_shift_NC=9.136e-09
+L=60 b=2 dist= 16 I_EC=1.538e-09 I_NC=2.879e-10 ratio=5.343 classical share=0.724 I_shift_NC=3.166e-09
+L=60 b=2 dist= 18 I_EC=6.107e-10 I_NC=1.151e-10 ratio=5.304 classical share=0.722 I_shift_NC=1.264e-09
+L=60 b=2 dist= 20 I_EC=2.760e-10 I_NC=5.232e-11 ratio=5.276 classical share=0.721 I_shift_NC=5.712e-10
+L=60 b=2 dist= 22 I_EC=1.411e-10 I_NC=2.686e-11 ratio=5.254 classical share=0.719 I_shift_NC=2.903e-10
+L=60 b=2 dist= 24 I_EC=8.189e-11 I_NC=1.564e-11 ratio=5.235 classical share=0.719 I_shift_NC=1.669e-10
+L=60 b=2 dist= 26 I_EC=5.459e-11 I_NC=1.044e-11 ratio=5.227 classical share=0.718 I_shift_NC=1.101e-10
+L=60 b=2 dist= 28 I_EC=4.243e-11 I_NC=8.130e-12 ratio=5.219 classical share=0.717 I_shift_NC=8.483e-11
+L=60 b=2 dist= 30 I_EC=3.895e-11 I_NC=7.473e-12 ratio=5.212 classical share=0.717 I_shift_NC=7.760e-11
+  L=60 b=2 exponents (dist in [5, 20]): {'I_EC': -8.379299725195043, 'I_NC': -8.233053559926566, 'I_scalar_shift_NC': -8.068954756653124}
+L=60 b=3 dist=  6 I_EC=2.979e-04 I_NC=8.300e-05 ratio=3.590 classical share=0.602 I_shift_NC=3.614e-04
+L=60 b=3 dist=  9 I_EC=5.887e-06 I_NC=1.835e-06 ratio=3.208 classical share=0.546 I_shift_NC=1.051e-05
+L=60 b=3 dist= 12 I_EC=4.761e-07 I_NC=1.544e-07 ratio=3.083 classical share=0.524 I_shift_NC=9.680e-07
+L=60 b=3 dist= 15 I_EC=7.380e-08 I_NC=2.441e-08 ratio=3.024 classical share=0.514 I_shift_NC=1.585e-07
+L=60 b=3 dist= 18 I_EC=1.705e-08 I_NC=5.702e-09 ratio=2.991 classical share=0.509 I_shift_NC=3.747e-08
+L=60 b=3 dist= 21 I_EC=5.335e-09 I_NC=1.797e-09 ratio=2.969 classical share=0.505 I_shift_NC=1.178e-08
+L=60 b=3 dist= 24 I_EC=2.218e-09 I_NC=7.512e-10 ratio=2.953 classical share=0.502 I_shift_NC=4.863e-09
+L=60 b=3 dist= 27 I_EC=1.265e-09 I_NC=4.300e-10 ratio=2.942 classical share=0.501 I_shift_NC=2.741e-09
+L=60 b=3 dist= 30 I_EC=1.041e-09 I_NC=3.542e-10 ratio=2.937 classical share=0.500 I_shift_NC=2.242e-09
+  L=60 b=3 exponents (dist in [7, 20]): {'I_EC': -8.439931179236476, 'I_NC': -8.338407771927738, 'I_scalar_shift_NC': -8.137781799257693}
+L=60 b=4 dist=  8 I_EC=2.614e-04 I_NC=9.299e-05 ratio=2.811 classical share=0.483 I_shift_NC=3.555e-04
+L=60 b=4 dist= 12 I_EC=5.749e-06 I_NC=2.153e-06 ratio=2.670 classical share=0.430 I_shift_NC=1.048e-05
+L=60 b=4 dist= 16 I_EC=4.882e-07 I_NC=1.861e-07 ratio=2.624 classical share=0.412 I_shift_NC=9.825e-07
+L=60 b=4 dist= 20 I_EC=8.209e-08 I_NC=3.158e-08 ratio=2.599 classical share=0.403 I_shift_NC=1.711e-07
+L=60 b=4 dist= 24 I_EC=2.331e-08 I_NC=9.026e-09 ratio=2.582 classical share=0.398 I_shift_NC=4.878e-08
+L=60 b=4 dist= 28 I_EC=1.174e-08 I_NC=4.565e-09 ratio=2.571 classical share=0.396 I_shift_NC=2.437e-08
+  L=60 b=4 exponents (dist in [9, 20]): {'I_EC': -8.329842365243719, 'I_NC': -8.276733632591442, 'I_scalar_shift_NC': -8.065085220921652}

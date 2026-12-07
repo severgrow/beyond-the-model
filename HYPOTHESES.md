@@ -16,6 +16,7 @@ Original ideas of this project and where each stands. A hypothesis is only liste
 | H-007 | In D space dimensions, a band touching with energy ~ k^z at the Fermi level gives an entanglement response with exponent alpha = z − D (for z > D); z = D + 2 is Newtonian. | **Supported (pilot)** for D = 3, z = 5 and 7 (EXP-005). Not robust: needs fine tuning. |
 | H-008 | (Conjecture) No stable, local medium can sustain its *own* Newtonian entanglement response under linear back-reaction through the channel that carries it: whatever makes the 1/r also screens it (repulsion) or collapses (attraction). | Supported by every case in EXP-005 F4; not proven. |
 | H-009 | "Readable from arbitrarily far away" is created by a constraint (Gauss's law), not by a field's 1/r shape. An unconstrained field with the same 1/r profile carries decaying information about the source. | **Held** in EXP-007: Maxwell infinite at every R; massless scalar decays as a power law (exponent about −1.5 to −2, not universal); short-range fields decay exponentially. Qualitative half published (Giulini, Kiefer & Zeh 1994). |
+| H-010 | Constraint-carried information is global: it is perfect only on complete closed surfaces, and *weaker* than for unconstrained fields in any small region. So any geometry built from pairwise correlations of small regions cannot see it. | **Supported** (EXP-007b), for free Maxwell on a lattice. The mechanism is known (perimeter-law flux noise); the formulation for emergent geometry appears to be ours. |
 
 ---
 
@@ -91,6 +92,8 @@ These are quick analytic expectations by the lead AI, not established results. T
 **Statement.** See the table. Tested by EXP-007: Maxwell (Gauss's law), Proca (constraint plus bulk term) and scalars, with matched 1/r or Yukawa profiles.
 
 **Prior art.** Giulini, Kiefer & Zeh (1994) state the qualitative point. The matched quantitative comparison, and its consequence for building geometry from mutual information (EXP-007b), were not found.
+
+**Result.** Held (EXP-007). EXP-007b refines it into H-010: the information is global, perfect only on closed surfaces.
 
 ## H-003. One root under many contradictions
 

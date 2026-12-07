@@ -13,6 +13,7 @@ Computational experiments, with assumptions, methods, parameters, results and li
 | EXP-005 | Can any lattice material produce a gravity-like 1/r entanglement response on its own? | Only a fine-tuned band touching of order n = 5 (= D + 2). It screens or destabilises itself once the material feels its own response. 41 random-material "passes" were shown to be box-size artefacts (39 fail in larger boxes). | Done. Mostly negative; one specific positive (z = D + 2). |
 | EXP-006 | Which combinations of dropped assumptions could resolve all the contradictions at once? | 14 minimal routes; no existing programme covers all; the 8 "unoccupied" routes are fragile to re-encoding. | Done (v0.1). Exploratory; depends on the encoding. |
 | EXP-007 | Is "readable from far away" made by a field's 1/r shape or by a constraint (Gauss's law)? | The constraint. Maxwell: perfectly readable at every distance; massless scalar (same 1/r shape): fades as a power of distance. | Done. All substantive predictions held; core idea known since 1994. |
+| EXP-007b | How does Gauss's law store that information, and can pairwise entanglement geometry see it? | As a global quantity: a closed wall knows exactly 1 bit, one missing link drops it to 0.3 bit, and any small region knows less than in an unconstrained field. Pairwise methods are blind to it. | Done. 4 predictions held, 3 partly, 1 failed; mechanism known, quantitative curve new to us. |
 
 ---
 
@@ -443,3 +444,90 @@ L = 32 and L = 48 agree to three digits for Maxwell, Proca and the massive scala
   - a static, classical source in superposition;
   - lattice and box effects;
   - Maxwell rather than gravity: gravity's charge is energy, which has one sign and also gravitates itself.
+
+---
+
+## EXP-007b. Where does Gauss's law keep its information, and can "space from entanglement" see it?
+
+**Code:** `experiments/exp007b_centre_geometry/` (`run.py`, `followup.py`, `figures.py`). **Date:** 2026-12-07. **Pre-registration:** `PREREGISTRATION.md`, committed in `bfde905` before any code existed. Total run time under 2 minutes.
+
+### The idea in plain words
+
+EXP-007 showed that a complete closed wall around a charge always knows the charge perfectly. Here we ask *how* that knowledge is stored. Is it spread evenly, so that half the wall knows half? Or is it like a secret split among many people, where only the whole group knows it? And can the method of EXP-001, which builds space by comparing small pieces two at a time, see it at all?
+
+### Method
+
+- Exact ground states on 3D periodic lattices: Maxwell (L = 30-60), plus scalar and Proca controls.
+- **Two ways to define "what a region of a gauge field holds":**
+  - **EC (with the electric centre):** all electric fields in the region, including the flux through its boundary. The boundary fluxes behave as classical variables.
+  - **NC (no centre):** only loop variables (magnetic loops and their electric partners). No boundary flux.
+- **Part 1:** vacuum mutual information between cubic cells (3×3×3 sites).
+- **Part 2:** a static charge at a or at b (far corner).
+  - (a) one small cell far away;
+  - (b) a closed lattice wall around a;
+  - (c) the same wall with links removed, either as one connected hole or at random.
+- Knowledge is measured by D = δᵀV⁻¹δ (EXP-007) and, for walls, by the exact mutual information with the branch in bits (exact because the wall's electric fields commute with one another).
+- Checks:
+  - gauge invariance: a pure-gauge change alters the loop variables by at most 2×10⁻¹⁵;
+  - all symplectic eigenvalues ≥ 1/2;
+  - flux through each closed wall = 1.000000000000;
+  - vacuum noise of that flux ≈ 10⁻¹³.
+
+### Results
+
+**1. The perfect knowledge has a cliff (Figure `results/fig1_cliff.png`).**
+
+| Wall (radius, links) | Complete | 1 link missing | 16 missing | half missing (contiguous / random) |
+|---|---|---|---|---|
+| 4.5, 414 links | 1 bit | 0.28 bit | 0.089 bit | 0.0082 / 0.0007 bit |
+| 6.5, 822 links | 1 bit | 0.29 bit | 0.101 bit | 0.0067 / 0.0003 bit |
+| 8.5, 1350 links | 1 bit | 0.30 bit | 0.111 bit | 0.0061 / 0.0002 bit |
+
+- Removing a *single* link out of 1350 drops the wall's knowledge from exactly 1 bit to about 0.3 bit.
+- The value after one missing link (D ≈ 1.9-2.0) is almost **independent of the wall's size**. The missing link's own vacuum noise sets it; the remaining links partly "fill in" for it, giving about 1.6 times better than the naive flux estimate.
+- After the first link, knowledge falls slowly: D ∝ n_hole^(−0.4).
+- A connected hole costs far less than the same number of links removed at random: at half the wall, about 10-30 times more knowledge is left.
+- Explanation: the flux through an *open* patch fluctuates with a noise that grows with the patch's edge (a perimeter law, known from Casini, Huerta, Magán & Pontello 2019). Only a closed surface has no edge, hence no noise.
+- **Scalar control (same 1/r field, no constraint):** the full shell knows very little (D = 0.0014 at radius 8.5) and losing 5% of it changes nothing (ratio 1.003). No cliff.
+
+**2. Locally, the constraint makes the charge *harder* to read (Figure `results/fig2_single_cell.png`).**
+
+| One 3×3×3 cell at distance r | r = 3 | r = 6 | r = 12 | decay (r ≤ 8) |
+|---|---|---|---|---|
+| Massless scalar | 0.018 | 0.0024 | 1.3×10⁻⁴ | r^(−3.1) |
+| Maxwell, with boundary flux (EC) | 0.0090 | 3.8×10⁻⁴ | 1.2×10⁻⁵ | r^(−4.5) |
+| Proca | 0.0027 | 1.5×10⁻⁵ | 6.5×10⁻⁹ | faster than any power |
+| Maxwell, without boundary flux (NC) | 0 (10⁻³⁴) | 0 | 0 | — |
+
+- Without the boundary flux, a static charge is **completely invisible** in every region, at any distance. A Coulomb field has no circulation, and loops are all NC holds. This is exact.
+- With the boundary flux, one small Maxwell cell knows 2 to 11 times *less* than a scalar cell at the same distance.
+- Gauss's law therefore does not make a charge more visible to any small piece of space. It moves the information into one collective variable that only a complete closed surface holds.
+
+**3. Empty space: the boundary flux changes the amount of correlation, not its law (Figure `results/fig3_vacuum.png`, `followup.py`).**
+
+- Cells sharing a face: with the boundary flux, the mutual information is **infinite**, because a partial flux of one cell equals (minus) a partial flux of the other exactly. Without it, the "mutual information" of touching cells is not well defined (the union contains new loops).
+- Far apart, both decay as r^(−8.3 to −8.5), close to the r^(−8) expected for the electric and magnetic fields (scaling dimension 2). The correctly defined massless scalar gives r^(−8.1).
+- The ratio of the two definitions is **not universal**: 5.2, 2.9 and 2.6 for cells of 2, 3 and 4 sites. The classical boundary part carries 72%, 50% and 40% of the total. It is a boundary effect that shrinks as the cells grow.
+
+### Pre-registered predictions: scorecard
+
+| ID | Prediction | Outcome |
+|---|---|---|
+| P1 | NC sees nothing of a static charge | **Held** (D ~ 10⁻³⁴; exact) |
+| P2 | Closed wall: exactly 1 bit; any proper subset less | **Held** |
+| P3 | D diverges as the hole closes, D ∝ n_hole^(−γ), γ ∈ [0.5, 1.5] | **Failed as written.** It is a jump (1 bit at no hole, 0.3 bit at one missing link), followed by a slow decay with γ ≈ 0.4. |
+| P3b | Connected hole beats random removal at f ∈ [0.5, 0.98] | **Held** at every point |
+| P4 | Scalar: no cliff, D(1)/D(0.95) < 1.3 | **Held** (1.003) |
+| P5 | Single cell: Maxwell r^(−3…−5); scalar r^(−1.5…−2.5); local reversal | **Partly held:** Maxwell −4.5 ✓, reversal ✓; scalar −3.1 ✗ (its uniform part is buried in long-wavelength noise, so only the 1/r² gradient registers) |
+| P6 | EC infinite for face neighbours, finite otherwise; NC and scalar finite | **Held for EC.** For NC the face-neighbour case is not a valid mutual information, so it could not be tested. |
+| P7 | Far vacuum: EC, NC exponents in [−10, −6]; scalar in [−5, −3] | **Maxwell held** (−8.4, −8.3). **Scalar failed.** As pre-registered (field values, tiny mass) it is dominated by the box's uniform mode, a constant floor of 0.24 nats. Correctly defined (differences only), it decays as r^(−8.1). Our prediction wrongly used the field's own scaling (r^(−4)) instead of that of its observable gradients. |
+| P8 | Exploratory: EC/NC ratio | Not universal (5.2 → 2.6 as cells grow) |
+
+**Deviation from the pre-registration (recorded honestly):** the shift-symmetric scalar (differences of φ only) was added after the first test run showed the zero-mode floor. The pre-registered version is kept in the results (`I_scalar` in `part1.json`).
+
+### What this does and does not show
+
+- **Shows, in one controlled set of exact computations:** Gauss's law stores a charge's information as a *global* quantity: perfect on a closed surface, sharply degraded by one missing link, and *weaker* than an unconstrained field in any small region. Information "readable from infinity" (EXP-007) is therefore invisible to any method that builds geometry from pairs of small regions (EXP-001, Cao-Carroll-Michalakis), with or without the boundary flux. It would need multi-region (closed-surface) quantities.
+- **Connection to the project:** this explains structurally why EXP-002/004/005, all built on pairwise mutual information, could never have seen the feature that distinguishes gravity-like fields.
+- **Not new in mechanism.** The perimeter-law noise of open-surface flux, the electric centre, and the idea that gauge charge is recoverable only from complete boundaries (a quantum-error-correction picture) are all in the literature (SOURCES §4c). New, as far as our quick search found: the quantitative "cliff" curve with matched unconstrained and random-removal controls, and the explicit local-versus-global reversal. These are illustrations, not discoveries.
+- **Limitations:** free fields; noncompact U(1) (continuous fluxes; in compact theories the cliff would be softened by discreteness of flux); static sources; lattice-scale holes dominate the cliff, so its height (0.3 bit) is not universal and depends on the cutoff.

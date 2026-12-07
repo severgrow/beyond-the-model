@@ -179,6 +179,16 @@ Found by a literature-search subagent on 2026-12-07. Items marked [A] had their 
 - [A] Cao, Carroll & Michalakis, arXiv:1606.08444; [A] Pollack & Singh, arXiv:1801.10168 (2018). The latter notes the tension between "space from Hilbert space" and gauge symmetry.
 - [A] Casini, Grillo & Pontello, arXiv:1903.00109 (2019); [S] Longo, arXiv:1901.02366 (2019). Exact relative entropy of coherent states.
 
+## 4c. Gauss's law as a code; flux noise through open surfaces (added 2026-12-07 for EXP-007b)
+
+Found by the lead AI in two quick web searches on 2026-12-07; only search metadata seen [S]. None read in full.
+
+- [S] Casini, Huerta, Magán & Pontello, "On the logarithmic coefficient of the entanglement entropy of a Maxwell field", arXiv:1911.00529 (2019). Per its search summary: vacuum fluctuations of the flux through a patch obey a perimeter law because of Gauss's law. **This is the mechanism behind EXP-007b's cliff.**
+- [S] Donnelly, Michel, Marolf & Wien, "Living on the edge: a toy model for holographic reconstruction of algebras with centers", arXiv:1611.05841 (2017). Lattice gauge theory as a holographic error-correcting code with an electric centre.
+- [S] Mintun, Polchinski & Rosenhaus, "Bulk-boundary duality, gauge invariance, and quantum error correction", arXiv:1501.06577 (2015).
+- [S] Harlow & Ooguri, "Symmetries in quantum field theory and quantum gravity", arXiv:1810.05338 (2018).
+- [S] Buividovich & Polikarpov, "Entanglement entropy in lattice gauge theories", arXiv:0811.3824 (2008): flux through the boundary as a classical Shannon term.
+
 ## 5. Cosmology, particles, observations (status as of December 2026)
 
 - [V] Weinberg, "The cosmological constant problem", Rev. Mod. Phys. 61, 1 (1989).

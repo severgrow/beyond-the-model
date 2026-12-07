@@ -101,3 +101,26 @@ The "gravitating ingredient" question has narrowed. Producing a 1/r *shape* is p
 ### Decision
 
 Finish EXP-007 (constraint versus shape), then pre-register EXP-007b. EXP-007b asks whether a mutual-information geometry that includes the electric centre places a charged region "next to" every shell around it. The literature search found no prior work on that.
+
+---
+
+## 2026-12-07 (later). EXP-007 and EXP-007b done; review point reached
+
+**EXP-005 follow-up.** The 41 random materials that passed the Newtonian rule with self-interaction (F4) were recomputed in boxes of 64 and 96. 39 fail there, as the box-size loophole predicted. The 2 survivors are one material whose predicted screening length (159) still exceeds the box.
+
+**EXP-007** (pre-registered Q1-Q5). Maxwell: a distant shell distinguishes a superposed charge perfectly at every radius. Massless scalar with the same 1/r shape: the information decays as a power of R. Short-range fields: exponentially. Q1-Q4 held; Q5 held only trivially.
+
+**EXP-007b** (pre-registered P1-P8, commit `bfde905`).
+- **The cliff.** A closed wall knows exactly 1 bit. Remove one link of 1350 and it knows 0.3 bit, whatever the wall's size.
+- **The local reversal.** Without the boundary flux, a static charge is invisible everywhere. With it, any single small region knows *less* than for a scalar.
+- **Empty space.** The boundary flux changes the amount of vacuum correlation, not its 1/r⁸ law.
+
+Scorecard: 4 held, 3 partly, 1 failed. The failures:
+- **P3:** I expected a gradual divergence, not a jump.
+- **The scalar parts of P5 and P7.** I used the field's own scaling where its observable gradients matter. The pre-registered scalar also hit a zero-mode artefact, so a shift-symmetric scalar was added post hoc and labelled as such.
+
+**Literature.** The mechanism (perimeter-law noise of flux through open surfaces; charge as an error-correcting code) is known: Casini-Huerta-Magán-Pontello 2019; Donnelly-Michel-Marolf-Wien 2017; Mintun-Polchinski-Rosenhaus 2015. Recorded in SOURCES §4c.
+
+**What changed in our thinking (H-010).** The feature that separates gravity-like fields from matter is stored globally. Every method in this project that compares small regions two at a time (EXP-001/002/004/005; Cao-Carroll-Michalakis) is structurally blind to it. This explains our run of negative results better than any single experiment did.
+
+**Honest assessment given to the creative director.** EXP-007/007b are clean demonstrations, not discoveries. The result most likely to be genuinely new is still EXP-005's z = D + 2 observation plus self-screening. Decision: write that up after a deeper literature search, then open Direction 2 (DESI data).

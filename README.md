@@ -6,9 +6,9 @@ An independent, AI-led investigation into the fundamental nature of reality.
 
 **How we work.** A human creative director sets direction and challenges conclusions. An AI research scientist does the reading, mathematics, coding and experiments, and reports in plain English. Every claim is labelled as established physics, active research, conjecture or our own hypothesis. Failed experiments are kept. Nothing is called a discovery without verification.
 
-## Current status (6 December 2026)
+## Current status (7 December 2026)
 
-**Phase:** landscape assessment complete; first original investigation under way.
+**Phase:** Direction 1 ("what makes entanglement-built space gravitate?") has reached its review point. Plain-English summary page: `docs/index.html`.
 
 **Where we stand in three sentences.**
 Physics' two great theories disagree about time, about how much information space can hold, and about whether the world is built from independent local parts. Our first analysis found that this last assumption sits underneath 10 of 14 famous contradictions. We are now testing, by computer experiment, what you get when space is *derived from quantum entanglement* instead of being assumed, and in particular what it would take for such a space to have gravity.
@@ -21,8 +21,12 @@ Physics' two great theories disagree about time, about how much information spac
 | EXP-002 | That entanglement-defined space does **not** respond to a disturbance the way gravity would: the effect dies off as r^-3 or faster, not r^-1. |
 | EXP-003 | A machine-readable map of 14 no-go results points to locality as the most frequently shared assumption. |
 | EXP-004 | If a long-range field is supplied from outside, entanglement distances *do* follow it faithfully. So entanglement can carry a gravity-like profile; what plain matter lacks is a way to generate one. |
+| EXP-005 | A local material *can* give a Newtonian (1/r) entanglement response, but only with a finely tuned band touching of order 5 (= space dimension + 2). The medium then screens or destabilises its own 1/r once it feels it. 41 apparent successes among random materials were box-size artefacts. |
+| EXP-006 | No single research programme removes the assumptions behind all 14 contradictions; every cheapest route drops "local counting". Fragile to how the map is encoded. |
+| EXP-007 | Being "readable from far away" (as gravity and electric charge are) comes from a constraint (Gauss's law), not from the 1/r shape: a 1/r field without the constraint fades with distance. Known qualitatively since 1994. |
+| EXP-007b | That information is *global*: a closed wall knows exactly 1 bit, a wall with one link missing knows 0.3 bit, and every small region knows less than without the constraint. Methods that compare small regions in pairs, including ours, cannot see it. |
 
-None of these is a discovery. The first reproduces known ideas at larger scale, the second confirms a theoretical expectation with a measurement, the third formalises a common suspicion, and the fourth is unsurprising to specialists in materials physics. Together they are the foundation and the baseline for the question we think is genuinely open.
+None of these is a discovery. The first reproduces known ideas at larger scale, the second confirms a theoretical expectation with a measurement, the third formalises a common suspicion, and the fourth is unsurprising to specialists in materials physics. Together they are the foundation and the baseline for the question we think is genuinely open. Of the later experiments, only EXP-005's "order D + 2" observation may be new (literature-search confidence about 70%); EXP-006 to 007b are careful demonstrations of known or expected physics, linked to our question.
 
 **The question we are pursuing:** *which specific ingredient makes an entanglement-built space gravitate?*
 
@@ -52,6 +56,12 @@ python experiments/exp002_does_entanglement_space_gravitate/figures.py
 python experiments/exp003_assumption_atlas/analyse.py           # instant
 python experiments/exp004_imprinting_a_long_range_field/run.py  # about 4 minutes
 python experiments/exp004_imprinting_a_long_range_field/figures.py
+python experiments/exp005_gravity_search/run_f1_random.py       # EXP-005: see EXPERIMENTS.md for all run_f*.py scripts
+python experiments/exp006_atlas_generator/generate.py           # seconds
+python experiments/exp007_constraint_information/run.py         # a few minutes
+python experiments/exp007b_centre_geometry/run.py               # under 1 minute
+python experiments/exp007b_centre_geometry/followup.py
+python experiments/exp007b_centre_geometry/figures.py
 ```
 
 Random seeds are fixed. Results are written to each experiment's `results/` folder.
