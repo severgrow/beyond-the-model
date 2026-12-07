@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beyond the Model: findings in plain English</title>
+<style>
+  :root { --ink:#191919; --ink2:#5c5c5c; --line:#e6e6e6; --bg:#ffffff; --soft:#f6f7f9;
+          --blue:#257de0; --orange:#f47230; --aqua:#00b894; --yellow:#f2a600; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif; }
+  main { max-width:780px; margin:0 auto; padding:0 22px 80px; }
+  header.hero { max-width:780px; margin:0 auto; padding:64px 22px 24px; }
+  .kicker { color:var(--blue); font-weight:700; letter-spacing:.06em; text-transform:uppercase; font-size:13px; }
+  h1 { font-size:40px; line-height:1.15; margin:.25em 0 .3em; letter-spacing:-.01em; }
+  h2 { font-size:26px; margin:2.2em 0 .5em; letter-spacing:-.005em; }
+  h3 { font-size:19px; margin:1.6em 0 .3em; }
+  p { margin:.6em 0; }
+  .lede { font-size:20px; color:var(--ink2); }
+  nav.toc { background:var(--soft); border-radius:12px; padding:14px 18px; margin:18px 0 8px; font-size:15px; }
+  nav.toc a { color:var(--ink); text-decoration:none; border-bottom:1px solid var(--line); margin-right:14px; white-space:nowrap; }
+  .card { border:1px solid var(--line); border-radius:14px; padding:18px 20px; margin:18px 0; }
+  .card .tag { display:inline-block; font-size:12px; font-weight:700; padding:2px 9px; border-radius:20px; margin-right:6px; letter-spacing:.03em; }
+  .t-done { background:#e7f2fd; color:#1b5fae; } .t-neg { background:#fdeee6; color:#b04a12; }
+  .t-pos { background:#e2f7f1; color:#00795f; } .t-lead { background:#fdf4dc; color:#8a6000; }
+  .qa { display:grid; grid-template-columns:118px 1fr; gap:4px 14px; margin-top:8px; }
+  .qa b { color:var(--ink2); font-weight:600; font-size:15px; padding-top:2px; }
+  figure { margin:16px 0; } figure img { width:100%; border:1px solid var(--line); border-radius:10px; }
+  figcaption { font-size:14px; color:var(--ink2); margin-top:6px; }
+  .big { font-size:34px; font-weight:800; color:var(--blue); line-height:1.1; }
+  .facts { display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:14px; margin:14px 0; }
+  .fact { background:var(--soft); border-radius:12px; padding:14px 16px; font-size:15px; line-height:1.5; }
+  .fact .big { font-size:26px; margin-bottom:4px; }
+  .callout { border-left:4px solid var(--orange); background:#fff7f2; padding:12px 16px; border-radius:0 10px 10px 0; margin:16px 0; }
+  .callout.green { border-color:var(--aqua); background:#f0fbf8; }
+  table { border-collapse:collapse; width:100%; font-size:15px; margin:10px 0; }
+  th, td { text-align:left; padding:8px 10px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { color:var(--ink2); font-weight:600; }
+  dl dt { font-weight:700; margin-top:10px; } dl dd { margin:2px 0 0 0; color:var(--ink2); }
+  footer { color:var(--ink2); font-size:14px; border-top:1px solid var(--line); padding-top:18px; margin-top:50px; }
+  a { color:var(--blue); }
+  @media (max-width:560px){ h1{font-size:31px} .qa{grid-template-columns:1fr} }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="kicker">Beyond the Model · research notebook · updated 7 December 2026</div>
+  <h1>Can space, and gravity, be built out of quantum entanglement?</h1>
+  <p class="lede">An AI-led investigation into what reality is made of. This page explains what we have tried, what worked, what failed, and what surprised us, without equations.</p>
+  <nav class="toc">
+    <a href="#why">Why this question</a>
+    <a href="#found">What we found</a>
+    <a href="#surprise">The surprise</a>
+    <a href="#map">The map of contradictions</a>
+    <a href="#curious">Curiosities</a>
+    <a href="#mistakes">Mistakes we kept</a>
+    <a href="#unknown">Still unknown</a>
+    <a href="#words">Glossary</a>
+  </nav>
+</header>
+<main>
+
+<h2 id="why">Why this question</h2>
+<p>Physics rests on two theories that each work superbly. <b>Quantum theory</b> describes the very small. <b>General relativity</b> describes gravity as the bending of space and time. They disagree about almost everything at their meeting point: what time is, how much information a region can hold, and whether the world is made of separate parts at separate places.</p>
+<p>A growing idea in physics is that <b>space is not the stage but the play</b>. It may be a pattern that emerges from how quantum pieces are <i>entangled</i> (linked so tightly that they can't be described separately). If that's right, gravity should emerge too. We test this idea by computer experiment, on purpose-built model materials where every number can be calculated exactly.</p>
+<div class="callout green"><b>The ground rules.</b> We write down predictions <i>before</i> running experiments. We keep failures and mistakes on the record. We label what is established physics, what is active research, and what is our own guess. Nothing here has been independently reviewed yet, and nothing here is a discovery.</div>
+
+<h2 id="found">What we found, one experiment at a time</h2>
+
+<div class="card">
+  <span class="tag t-pos">EXP-001</span><span class="tag t-done">done</span>
+  <h3>You can redraw space from entanglement alone</h3>
+  <div class="qa">
+    <b>We asked</b><span>If we shuffle all the pieces of a quantum material and keep only a table of "how entangled is A with B", can a computer work out which pieces were neighbours, and how many dimensions space had?</span>
+    <b>Answer</b><span>Yes. Grids of up to 4,096 pieces were rebuilt exactly, in one, two and three dimensions. A random quantum state, by contrast, contains <b>no space at all</b>: every piece is equally linked to every other.</span>
+    <b>Honestly</b><span>This reproduces known ideas (Cao, Carroll &amp; Michalakis 2017) at larger scale. Not new physics, but the foundation for everything else.</span>
+  </div>
+  <figure><img src="img/exp001_map.png" alt="A 32 by 32 grid of dots redrawn from entanglement data"><figcaption>A 32×32 sheet, redrawn by the computer from shuffled entanglement data. The colours (the true positions) were hidden from it. The corners are squashed, but the sheet is unmistakable.</figcaption></figure>
+</div>
+
+<div class="card">
+  <span class="tag t-neg">EXP-002</span><span class="tag t-done">negative result</span>
+  <h3>That "entanglement space" does not gravitate on its own</h3>
+  <div class="qa">
+    <b>We asked</b><span>Gravity's signature is a gentle pull that fades as 1/distance. If we disturb the material at one point, does entanglement space bend around it like that?</span>
+    <b>Answer</b><span>No. The dent heals much faster: as 1/distance³ or steeper. Ordinary matter makes local dents, not gravity.</span>
+    <b>Honestly</b><span>Theory expected this (theorems by Weinberg &amp; Witten 1980 and Marolf 2015 say plain local matter can't make gravity). We measured it, which sets the baseline.</span>
+  </div>
+  <figure><img src="img/exp002_response.png" alt="Response falling off much faster than 1/r"><figcaption>Every curve falls far below the dashed "what gravity would do" line.</figcaption></figure>
+</div>
+
+<div class="card">
+  <span class="tag t-pos">EXP-004</span><span class="tag t-done">done</span>
+  <h3>Entanglement can <i>carry</i> gravity's shape; matter just can't <i>make</i> it</h3>
+  <div class="qa">
+    <b>We asked</b><span>If we hand the material a ready-made 1/distance field from outside, does entanglement space follow it?</span>
+    <b>Answer</b><span>Yes, faithfully: shell averages follow the field with a correlation of 0.9998. In "stiff" (gapped) materials only the field's slope registers. At one perfectly balanced density the effect cancels exactly, which we only half-predicted.</span>
+    <b>Why it matters</b><span>It splits the gravity puzzle in two. Carrying the shape is easy. The hard part, and the real question, is what <i>generates</i> it.</span>
+  </div>
+  <figure><img src="img/exp004_follows.png" alt="Measured change follows imposed potential"><figcaption>Dots: measured change in entanglement distance. Line: the imposed field. They match, even where the field changes sign.</figcaption></figure>
+</div>
+
+<!--EXP005-->
+
+<!--EXP006-->
+
+<!--CURIOUS-->
+
+<!--MISTAKES-->
+
+<!--UNKNOWN-->
+
+<h2 id="words">Glossary</h2>
+<dl>
+  <dt>Entanglement</dt><dd>A link between quantum objects so strong that they can't be described separately, even far apart.</dd>
+  <dt>Mutual information</dt><dd>A number measuring how much knowing one piece tells you about another. We turn it into a distance: strongly linked means close.</dd>
+  <dt>1/r (Newtonian) response</dt><dd>An effect that halves when you double the distance. Gravity and electricity both do this. Our test calls it "alpha = 2" (see EXP-005).</dd>
+  <dt>Energy gap</dt><dd>A minimum energy needed to disturb a material. Gapped materials (insulators) are stiff; gapless ones (metals) respond to everything.</dd>
+  <dt>Band touching</dt><dd>A point where a material's filled and empty energy levels just meet. How sharply they meet (the "order n") controls how strongly the material responds to slow disturbances.</dd>
+  <dt>Pre-registration</dt><dd>Writing down predictions and pass/fail rules, and committing them publicly, before running the experiment. It stops us moving the goalposts.</dd>
+</dl>
+
+<footer>
+  Full details, code and data: the repository's <code>EXPERIMENTS.md</code>, <code>HYPOTHESES.md</code>, <code>RESEARCH_LOG.md</code> and <code>experiments/</code> folder. Every experiment can be re-run with one command. References are listed, with how far each was checked, in <code>SOURCES.md</code>.<br>
+  Written by the project's AI research lead for the creative director. Pilot results on simplified model systems; not peer reviewed.
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,72 @@
+Minimal escape routes: 4 of size 5, 10 of size 6. Unoccupied: 8.
+
+Programmes that escape ALL 14 on their own: none
+
+Programmes with contradictions IN THEIR OWN SCOPE left standing:
+  bohm               ['colbeck_renner']
+  superdeterminism   ['pbr', 'frauchiger_renner']
+  retrocausal        ['pbr', 'frauchiger_renner']
+  penrose_or         ['cc_problem', 'problem_of_time', 'entropy_bounds', 'discreteness_lorentz']
+  it_from_qubit      ['problem_of_time']
+  asymptotic_safety  ['firewall', 'cc_problem', 'problem_of_time', 'entropy_bounds']
+  horava             ['firewall', 'cc_problem', 'entropy_bounds']
+  dsr                ['firewall', 'marolf', 'cc_problem', 'problem_of_time', 'must_quantise', 'entropy_bounds']
+  verlinde           ['problem_of_time']
+  oppenheim          ['bell', 'ks', 'pbr', 'colbeck_renner', 'weinberg_witten', 'marolf', 'cc_problem', 'problem_of_time', 'entropy_bounds', 'discreteness_lorentz']
+  analogue           ['firewall', 'marolf', 'cc_problem', 'problem_of_time', 'must_quantise', 'entropy_bounds']
+  unimodular         ['firewall', 'weinberg_witten', 'marolf', 'problem_of_time', 'must_quantise', 'entropy_bounds', 'discreteness_lorentz']
+  mond               ['firewall', 'weinberg_witten', 'marolf', 'problem_of_time', 'must_quantise', 'entropy_bounds', 'discreteness_lorentz']
+  landscape          ['firewall', 'weinberg_witten', 'marolf', 'problem_of_time', 'must_quantise', 'entropy_bounds', 'discreteness_lorentz']
+  shape_dynamics     ['weinberg_witten', 'marolf', 'cc_problem', 'must_quantise', 'entropy_bounds', 'discreteness_lorentz']
+
+Family: in how many minimal routes / dropped by how many programmes
+  EFT        14 /  6
+  REAL       10 /  7
+  LOC         8 /  8
+  ABS         8 /  5
+  UNI         8 /  4
+  GEOM        7 /  3
+  BGI         7 /  4
+  FREE        6 /  2
+  SAMEDIM     6 /  7
+  NC          4 /  3
+  CLASSG      2 /  7
+  LOR         0 /  3
+  GRIR        0 /  3
+  BHS         0 /  0
+  UNIQUE      0 /  2
+  EPI         0 /  0
+  DISCRETE    0 /  6
+
+Robustness (2000 random re-encodings, each entry flipped with p=0.1):
+  some single programme escapes all 14 in 10.0% of trials
+  ABS+EFT+GEOM+LOC+REAL                  unoccupied in 4.8%
+  ABS+BGI+EFT+LOC+REAL                   unoccupied in 3.2%
+  EFT+GEOM+LOC+REAL+UNI                  unoccupied in 1.1%
+  BGI+EFT+LOC+REAL+UNI                   unoccupied in 1.2%
+  ABS+EFT+FREE+GEOM+LOC+NC               unoccupied in 48.5%
+  ABS+BGI+EFT+FREE+LOC+NC                unoccupied in 47.8%
+  EFT+FREE+GEOM+LOC+NC+UNI               unoccupied in 56.5%
+  BGI+EFT+FREE+LOC+NC+UNI                unoccupied in 56.0%
+  ABS+EFT+GEOM+REAL+SAMEDIM+UNI          unoccupied in 31.1%
+  ABS+BGI+EFT+REAL+SAMEDIM+UNI           unoccupied in 28.9%
+  ABS+CLASSG+EFT+GEOM+REAL+SAMEDIM       unoccupied in 3.8%
+  ABS+BGI+CLASSG+EFT+REAL+SAMEDIM        unoccupied in 3.0%
+  EFT+FREE+GEOM+REAL+SAMEDIM+UNI         unoccupied in 47.7%
+  BGI+EFT+FREE+REAL+SAMEDIM+UNI          unoccupied in 45.8%
+
+Routes, with nearest occupants:
+  ABS+BGI+EFT+LOC+REAL                   4 pairs, e.g. [['everett', 'string_adscft'], ['qbism', 'string_adscft']]
+  ABS+EFT+GEOM+LOC+REAL                  4 pairs, e.g. [['everett', 'causal_sets'], ['qbism', 'causal_sets']]
+  BGI+EFT+LOC+REAL+UNI                   6 pairs, e.g. [['copenhagen', 'string_adscft'], ['copenhagen', 'cdt']]
+  EFT+GEOM+LOC+REAL+UNI                  6 pairs, e.g. [['copenhagen', 'lqg'], ['copenhagen', 'causal_sets']]
+  ABS+BGI+CLASSG+EFT+REAL+SAMEDIM        8 pairs, e.g. [['everett', 'string_adscft'], ['everett', 'cdt']]
+  ABS+BGI+EFT+FREE+LOC+NC                UNOCCUPIED (missing ['ABS', 'FREE'] from 4 near occupants, e.g. ['bohm + cdt', 'bohm + string_adscft', 'retrocausal + string_adscft'])
+  ABS+BGI+EFT+REAL+SAMEDIM+UNI           UNOCCUPIED (missing ['ABS', 'UNI'] from 14 near occupants, e.g. ['copenhagen + cdt', 'copenhagen + string_adscft', 'everett + cdt'])
+  ABS+CLASSG+EFT+GEOM+REAL+SAMEDIM       8 pairs, e.g. [['everett', 'lqg'], ['everett', 'causal_sets']]
+  ABS+EFT+FREE+GEOM+LOC+NC               UNOCCUPIED (missing ['ABS', 'FREE'] from 4 near occupants, e.g. ['bohm + causal_sets', 'bohm + lqg', 'retrocausal + causal_sets'])
+  ABS+EFT+GEOM+REAL+SAMEDIM+UNI          UNOCCUPIED (missing ['ABS', 'UNI'] from 14 near occupants, e.g. ['copenhagen + causal_sets', 'copenhagen + lqg', 'everett + causal_sets'])
+  BGI+EFT+FREE+LOC+NC+UNI                UNOCCUPIED (missing ['UNI'] from 2 near occupants, e.g. ['retrocausal + string_adscft', 'superdeterminism + string_adscft'])
+  BGI+EFT+FREE+REAL+SAMEDIM+UNI          UNOCCUPIED (missing ['FREE'] from 6 near occupants, e.g. ['copenhagen + cdt', 'copenhagen + string_adscft', 'grw + cdt'])
+  EFT+FREE+GEOM+LOC+NC+UNI               UNOCCUPIED (missing ['UNI'] from 2 near occupants, e.g. ['retrocausal + causal_sets', 'superdeterminism + causal_sets'])
+  EFT+FREE+GEOM+REAL+SAMEDIM+UNI         UNOCCUPIED (missing ['FREE'] from 6 near occupants, e.g. ['copenhagen + causal_sets', 'copenhagen + lqg', 'grw + causal_sets'])

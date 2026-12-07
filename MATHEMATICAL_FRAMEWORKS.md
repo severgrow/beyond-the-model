@@ -90,6 +90,46 @@ None of these is deep; they are recorded so that results can be checked. Each ha
 
 *Reason.* Makes cross-field comparison of no-go results computable and every encoding judgement inspectable (`experiments/exp003_assumption_atlas/atlas.json`).
 
+### 2.4 The Newtonian score (EXP-005)
+
+*In words.* EXP-002's test looked at one point disturbance in a finite box, which made power laws hard to read. The score used from EXP-005 on looks at the problem one wavelength at a time instead. We disturb the material with a gentle ripple of wavelength 2*pi/q and measure how much the entanglement distances of links running *across* the ripple change. Then we ask how that change grows as the wavelength gets longer. For Newtonian gravity, a ripple in mass produces a ripple in the potential that is larger by 1/q². Doubling the wavelength makes the response four times bigger.
+
+*Why links across the ripple.* A wave along x can stretch links along x for trivial reasons: the disturbance itself varies along x. Links along y and z only change if "space" as a whole is responding. In linearised general relativity the combination we measure is the gauge-invariant one tied to the spatial curvature, which is the quantity that defines a body's mass as seen from far away (the ADM mass). This is an analogy at the level of linear response, not a derivation.
+
+*Definition.*
+- A(q) = sum over transverse links of the relative change −δI/I₀ in mutual information, per unit amplitude of the source cos(qx)·V. Here I is mutual information and I₀ its undisturbed value.
+- "Mass function": M(q) = A(q)·(2 − 2cos q), the response divided by the lattice Poisson kernel.
+- Exponent: α = 2 − d ln|M| / d ln q, fitted over the four longest wavelengths that fit in the box (q = 2πm/L, m = 1..4).
+- α = 2 means A ∝ 1/q², i.e. a 1/r profile around a point source: Newtonian.
+
+*Acceptance rule (fixed before any search, see `experiments/exp005_gravity_search/PREREGISTRATION.md`).* All of the following:
+- |α − 2| ≤ 0.3 at both L = 32 and L = 48;
+- one sign at all four wavelengths;
+- out-of-phase part at most 20% of the in-phase part;
+- M at L = 48 within a factor 0.7-1.4 of M at L = 32, so the answer has converged and is not growing with the box;
+- amplitude above 10⁻⁸.
+
+*Test.* 14 control cases with known answers (metals and insulators, with and without an imposed 1/r field); all classified correctly after one documented relabelling (`validate.py`).
+
+### 2.5 Why a band touching of order n gives α = n − 3 (scaling argument)
+
+*In words.* How strongly a material responds to a slow ripple depends on how many low-energy ways it has to rearrange itself, and how cheap they are. If the energy of an excitation grows as (momentum)^z, then in D dimensions a static response scales as q^(D − z). For ordinary metals and insulators the dominant part is a constant, so α ≈ 0. For a material whose two bands touch at the Fermi level with energy ∝ |k|^n we have z = n. The singular part then scales as q^(3 − n). That gives α = n − 3, which is 2 when n = 5 = D + 2.
+
+*Caveats.*
+- For n < 3 the singular part is weaker than the constant regular part, so the measured α stays near 0.
+- This is a dimensional-analysis argument. It is the standard one for susceptibilities of scale-invariant systems, not something proved here for the entanglement observable. EXP-005 tests it.
+- Touchings with n > 3 are not protected by crystal symmetry (Fang et al. 2012), so they require fine tuning. They are also known to be destabilised by interactions (Zhang, Jian & Yao 2017; Wang 2023 for z = 2 in 1D).
+
+### 2.6 Back-reaction in the random-phase approximation (EXP-005, family F4)
+
+*In words.* Let the medium's own induced charge feed back into the field acting on it, but keep only the simplest, linear, "mean-field" version of the feedback.
+
+*Formulas.*
+- R_QQ(q) is the medium's charge response to a field coupled to its charge Q. It is ≤ 0 for a stable medium.
+- U(q) is the interaction: U = g/(2 − 2cos q) for a field obeying a Gauss law (Poisson equation), or U = g for a contact interaction.
+- The total field from a unit external source is then φ = U/(1 − U·R_QQ), the geometric series of "source → field → induced charge → field → ...".
+- The medium is stable only if 1 − U·R_QQ > 0 at every wavelength. g > 0 means like charges repel; g < 0 means attraction, as in gravity.
+
 ---
 
 ## Part 3. Larger structures we may need (survey; none yet used)

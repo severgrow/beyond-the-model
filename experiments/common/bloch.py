@@ -91,7 +91,24 @@ def solve(model, L, filling, window_frac=0.03, offset=0.5):
     allE = np.sort(E.ravel())
     Ns = allE.size
     target = int(round(filling * Ns))
-    w = max(3, int(window_frac * Ns))
+    w = int(window_frac * Ns)
+    if w == 0:                                        # exact filling requested
+        j = max(1, min(Ns - 1, target))
+        # Never split a degenerate level (that would put dE ~ 1e-16 in F_nm): if the
+        # requested filling lands inside a degenerate multiplet, move to the nearest
+        # filling that does not. Band-touching models are unaffected (their gap at
+        # the node is finite on the shifted grid); metals move by a few states.
+        tol = 1e-11 * max(1.0, allE[-1] - allE[0])
+        if allE[j] - allE[j - 1] <= tol:
+            for dj in range(1, Ns):
+                cand = [x for x in (j - dj, j + dj) if 1 <= x <= Ns - 1 and allE[x] - allE[x - 1] > tol]
+                if cand:
+                    j = cand[0]; break
+        mu = 0.5 * (allE[j] + allE[j - 1])
+        return {"K": K, "E": E - mu, "U": U, "f": (E < mu).astype(float), "L": L,
+                "n": model.n, "mu": float(mu), "gap": float(allE[j] - allE[j - 1]),
+                "filling": j / Ns, "bandwidth": float(allE[-1] - allE[0])}
+    w = max(3, w)
     lo, hi = max(1, target - w), min(Ns - 1, target + w)
     gaps = allE[lo:hi + 1] - allE[lo - 1:hi]
     j = lo + int(np.argmax(gaps))

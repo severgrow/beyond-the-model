@@ -90,6 +90,15 @@ def touching(n, tilt=0.0, lower=0.0):
             higher order than |k|^n so the touching exponent is unchanged)
     lower:  adds lower * (sin kx, sin ky, sin kz)  (a LOWER-order term that
             spoils the fine tuning; Weyl-like below k ~ lower^(1/(n-1)))."""
+    # KNOWN FLAW (found 2026-12-07, after the first F2 runs): the "mass term" does
+    # not gap every doubler. For odd n, d = 0 also at k = (0, 0, -pi/2); for even
+    # n there are extra zeros where all w_i are equal (cos k_i ~ 0.41). These are
+    # linear (Weyl-like) nodes. At tilt = 0 they sit at the Fermi level and add only
+    # a subleading regular response; at tilt != 0 they are shifted off the Fermi
+    # level and become metallic pockets, so every tilt != 0 result from this
+    # function is invalid. A 2-band lattice model cannot avoid this (Nielsen-
+    # Ninomiya: an isolated node of nonzero charge needs a partner). See
+    # touching4() for a 4-band version whose ONLY node is k = 0.
     if n % 2 == 1:
         p = (n - 1) // 2
 
@@ -115,6 +124,25 @@ def touching(n, tilt=0.0, lower=0.0):
             h = d[..., 0, None, None] * SX + d[..., 1, None, None] * SY + d[..., 2, None, None] * SZ
             return h + (tilt * W ** (p + 2))[..., None, None] * I2
     return FuncModel(2, f, f"touching n={n} tilt={tilt} lower={lower}")
+
+
+def touching4(n, tilt=0.0, lower=0.0):
+    """Clean odd-n touching, 4 bands (each doubly degenerate):
+        h = W^p (sin k . Gamma_123) + W^(p+1) Gamma_4 + tilt * W^(p+1) * 1,  p = (n-1)/2,
+    plus lower * (sin k . Gamma_123). |d|^2 = W^2p |sin k|^2 + W^(2p+2) vanishes ONLY
+    at k = 0, and for |tilt| < 1 the lower bands stay below 0 and the upper above,
+    so at half filling the Fermi level sits exactly at the single node."""
+    assert n % 2 == 1
+    p = (n - 1) // 2
+
+    def f(K):
+        W = _W(K)
+        s = np.sin(K)
+        c = (W ** p)[..., None] * s + lower * s
+        h = (c[..., 0, None, None] * G1 + c[..., 1, None, None] * G2 + c[..., 2, None, None] * G3
+             + (W ** (p + 1))[..., None, None] * G4)
+        return h + (tilt * W ** (p + 1))[..., None, None] * I4
+    return FuncModel(4, f, f"touching4 n={n} tilt={tilt} lower={lower}")
 
 
 # ---------------------------------------------------------------------------

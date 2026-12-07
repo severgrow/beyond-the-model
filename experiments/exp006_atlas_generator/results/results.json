@@ -1,0 +1,867 @@
+{
+ "k_min": 5,
+ "n_routes_size_kmin": 4,
+ "n_routes_size_kmin_plus_1": 10,
+ "n_unoccupied": 8,
+ "family_frequency_in_routes": {
+  "LOC": 8,
+  "ABS": 8,
+  "UNI": 8,
+  "REAL": 10,
+  "FREE": 6,
+  "NC": 4,
+  "GEOM": 7,
+  "EFT": 14,
+  "LOR": 0,
+  "GRIR": 0,
+  "BGI": 7,
+  "BHS": 0,
+  "UNIQUE": 0,
+  "EPI": 0,
+  "CLASSG": 2,
+  "SAMEDIM": 6,
+  "DISCRETE": 0
+ },
+ "family_dropped_by_n_programmes": {
+  "LOC": 8,
+  "ABS": 5,
+  "UNI": 4,
+  "REAL": 7,
+  "FREE": 2,
+  "NC": 3,
+  "GEOM": 3,
+  "EFT": 6,
+  "LOR": 3,
+  "GRIR": 3,
+  "BGI": 4,
+  "BHS": 0,
+  "UNIQUE": 2,
+  "EPI": 0,
+  "CLASSG": 7,
+  "SAMEDIM": 7,
+  "DISCRETE": 6
+ },
+ "programmes": [
+  {
+   "id": "copenhagen",
+   "scope": "F",
+   "escapes": 10,
+   "unsolved_in_scope": [],
+   "silent": 4,
+   "escapes_all": false
+  },
+  {
+   "id": "everett",
+   "scope": "F",
+   "escapes": 7,
+   "unsolved_in_scope": [],
+   "silent": 7,
+   "escapes_all": false
+  },
+  {
+   "id": "bohm",
+   "scope": "F",
+   "escapes": 9,
+   "unsolved_in_scope": [
+    "colbeck_renner"
+   ],
+   "silent": 4,
+   "escapes_all": false
+  },
+  {
+   "id": "grw",
+   "scope": "F",
+   "escapes": 10,
+   "unsolved_in_scope": [],
+   "silent": 4,
+   "escapes_all": false
+  },
+  {
+   "id": "qbism",
+   "scope": "F",
+   "escapes": 7,
+   "unsolved_in_scope": [],
+   "silent": 7,
+   "escapes_all": false
+  },
+  {
+   "id": "relational",
+   "scope": "F",
+   "escapes": 7,
+   "unsolved_in_scope": [],
+   "silent": 7,
+   "escapes_all": false
+  },
+  {
+   "id": "histories",
+   "scope": "F",
+   "escapes": 7,
+   "unsolved_in_scope": [],
+   "silent": 7,
+   "escapes_all": false
+  },
+  {
+   "id": "superdeterminism",
+   "scope": "F",
+   "escapes": 4,
+   "unsolved_in_scope": [
+    "pbr",
+    "frauchiger_renner"
+   ],
+   "silent": 8,
+   "escapes_all": false
+  },
+  {
+   "id": "retrocausal",
+   "scope": "F",
+   "escapes": 4,
+   "unsolved_in_scope": [
+    "pbr",
+    "frauchiger_renner"
+   ],
+   "silent": 8,
+   "escapes_all": false
+  },
+  {
+   "id": "penrose_or",
+   "scope": "B",
+   "escapes": 10,
+   "unsolved_in_scope": [
+    "cc_problem",
+    "problem_of_time",
+    "entropy_bounds",
+    "discreteness_lorentz"
+   ],
+   "silent": 0,
+   "escapes_all": false
+  },
+  {
+   "id": "string_adscft",
+   "scope": "G",
+   "escapes": 11,
+   "unsolved_in_scope": [],
+   "silent": 3,
+   "escapes_all": false
+  },
+  {
+   "id": "it_from_qubit",
+   "scope": "G",
+   "escapes": 10,
+   "unsolved_in_scope": [
+    "problem_of_time"
+   ],
+   "silent": 3,
+   "escapes_all": false
+  },
+  {
+   "id": "lqg",
+   "scope": "G",
+   "escapes": 8,
+   "unsolved_in_scope": [],
+   "silent": 6,
+   "escapes_all": false
+  },
+  {
+   "id": "causal_sets",
+   "scope": "G",
+   "escapes": 11,
+   "unsolved_in_scope": [],
+   "silent": 3,
+   "escapes_all": false
+  },
+  {
+   "id": "cdt",
+   "scope": "G",
+   "escapes": 8,
+   "unsolved_in_scope": [],
+   "silent": 6,
+   "escapes_all": false
+  },
+  {
+   "id": "asymptotic_safety",
+   "scope": "G",
+   "escapes": 4,
+   "unsolved_in_scope": [
+    "firewall",
+    "cc_problem",
+    "problem_of_time",
+    "entropy_bounds"
+   ],
+   "silent": 6,
+   "escapes_all": false
+  },
+  {
+   "id": "horava",
+   "scope": "G",
+   "escapes": 5,
+   "unsolved_in_scope": [
+    "firewall",
+    "cc_problem",
+    "entropy_bounds"
+   ],
+   "silent": 6,
+   "escapes_all": false
+  },
+  {
+   "id": "dsr",
+   "scope": "G",
+   "escapes": 2,
+   "unsolved_in_scope": [
+    "firewall",
+    "marolf",
+    "cc_problem",
+    "problem_of_time",
+    "must_quantise",
+    "entropy_bounds"
+   ],
+   "silent": 6,
+   "escapes_all": false
+  },
+  {
+   "id": "verlinde",
+   "scope": "G",
+   "escapes": 10,
+   "unsolved_in_scope": [
+    "problem_of_time"
+   ],
+   "silent": 3,
+   "escapes_all": false
+  },
+  {
+   "id": "oppenheim",
+   "scope": "B",
+   "escapes": 4,
+   "unsolved_in_scope": [
+    "bell",
+    "ks",
+    "pbr",
+    "colbeck_renner",
+    "weinberg_witten",
+    "marolf",
+    "cc_problem",
+    "problem_of_time",
+    "entropy_bounds",
+    "discreteness_lorentz"
+   ],
+   "silent": 0,
+   "escapes_all": false
+  },
+  {
+   "id": "analogue",
+   "scope": "G",
+   "escapes": 2,
+   "unsolved_in_scope": [
+    "firewall",
+    "marolf",
+    "cc_problem",
+    "problem_of_time",
+    "must_quantise",
+    "entropy_bounds"
+   ],
+   "silent": 6,
+   "escapes_all": false
+  },
+  {
+   "id": "unimodular",
+   "scope": "G",
+   "escapes": 1,
+   "unsolved_in_scope": [
+    "firewall",
+    "weinberg_witten",
+    "marolf",
+    "problem_of_time",
+    "must_quantise",
+    "entropy_bounds",
+    "discreteness_lorentz"
+   ],
+   "silent": 6,
+   "escapes_all": false
+  },
+  {
+   "id": "mond",
+   "scope": "G",
+   "escapes": 1,
+   "unsolved_in_scope": [
+    "firewall",
+    "weinberg_witten",
+    "marolf",
+    "problem_of_time",
+    "must_quantise",
+    "entropy_bounds",
+    "discreteness_lorentz"
+   ],
+   "silent": 6,
+   "escapes_all": false
+  },
+  {
+   "id": "landscape",
+   "scope": "G",
+   "escapes": 1,
+   "unsolved_in_scope": [
+    "firewall",
+    "weinberg_witten",
+    "marolf",
+    "problem_of_time",
+    "must_quantise",
+    "entropy_bounds",
+    "discreteness_lorentz"
+   ],
+   "silent": 6,
+   "escapes_all": false
+  },
+  {
+   "id": "shape_dynamics",
+   "scope": "G",
+   "escapes": 2,
+   "unsolved_in_scope": [
+    "weinberg_witten",
+    "marolf",
+    "cc_problem",
+    "must_quantise",
+    "entropy_bounds",
+    "discreteness_lorentz"
+   ],
+   "silent": 6,
+   "escapes_all": false
+  }
+ ],
+ "routes": [
+  {
+   "route": [
+    "ABS",
+    "BGI",
+    "EFT",
+    "LOC",
+    "REAL"
+   ],
+   "size": 5,
+   "principles_only": true,
+   "occupied_by_single": [],
+   "occupied_by_pairs": 4,
+   "example_pairs": [
+    [
+     "everett",
+     "string_adscft"
+    ],
+    [
+     "qbism",
+     "string_adscft"
+    ],
+    [
+     "relational",
+     "string_adscft"
+    ],
+    [
+     "histories",
+     "string_adscft"
+    ]
+   ],
+   "distance_to_nearest": 0,
+   "nearest_occupants": [
+    "everett + string_adscft",
+    "histories + string_adscft",
+    "qbism + string_adscft",
+    "relational + string_adscft"
+   ],
+   "n_nearest": 4,
+   "assumptions_nobody_drops_here": [],
+   "empirical_price": {}
+  },
+  {
+   "route": [
+    "ABS",
+    "EFT",
+    "GEOM",
+    "LOC",
+    "REAL"
+   ],
+   "size": 5,
+   "principles_only": true,
+   "occupied_by_single": [],
+   "occupied_by_pairs": 4,
+   "example_pairs": [
+    [
+     "everett",
+     "causal_sets"
+    ],
+    [
+     "qbism",
+     "causal_sets"
+    ],
+    [
+     "relational",
+     "causal_sets"
+    ],
+    [
+     "histories",
+     "causal_sets"
+    ]
+   ],
+   "distance_to_nearest": 0,
+   "nearest_occupants": [
+    "everett + causal_sets",
+    "histories + causal_sets",
+    "qbism + causal_sets",
+    "relational + causal_sets"
+   ],
+   "n_nearest": 4,
+   "assumptions_nobody_drops_here": [],
+   "empirical_price": {}
+  },
+  {
+   "route": [
+    "BGI",
+    "EFT",
+    "LOC",
+    "REAL",
+    "UNI"
+   ],
+   "size": 5,
+   "principles_only": true,
+   "occupied_by_single": [],
+   "occupied_by_pairs": 6,
+   "example_pairs": [
+    [
+     "copenhagen",
+     "string_adscft"
+    ],
+    [
+     "copenhagen",
+     "cdt"
+    ],
+    [
+     "grw",
+     "string_adscft"
+    ],
+    [
+     "grw",
+     "cdt"
+    ],
+    [
+     "penrose_or",
+     "string_adscft"
+    ]
+   ],
+   "distance_to_nearest": 0,
+   "nearest_occupants": [
+    "copenhagen + cdt",
+    "copenhagen + string_adscft",
+    "grw + cdt",
+    "grw + string_adscft",
+    "penrose_or + cdt",
+    "penrose_or + string_adscft"
+   ],
+   "n_nearest": 6,
+   "assumptions_nobody_drops_here": [],
+   "empirical_price": {}
+  },
+  {
+   "route": [
+    "EFT",
+    "GEOM",
+    "LOC",
+    "REAL",
+    "UNI"
+   ],
+   "size": 5,
+   "principles_only": true,
+   "occupied_by_single": [],
+   "occupied_by_pairs": 6,
+   "example_pairs": [
+    [
+     "copenhagen",
+     "lqg"
+    ],
+    [
+     "copenhagen",
+     "causal_sets"
+    ],
+    [
+     "grw",
+     "lqg"
+    ],
+    [
+     "grw",
+     "causal_sets"
+    ],
+    [
+     "penrose_or",
+     "lqg"
+    ]
+   ],
+   "distance_to_nearest": 0,
+   "nearest_occupants": [
+    "copenhagen + causal_sets",
+    "copenhagen + lqg",
+    "grw + causal_sets",
+    "grw + lqg",
+    "penrose_or + causal_sets",
+    "penrose_or + lqg"
+   ],
+   "n_nearest": 6,
+   "assumptions_nobody_drops_here": [],
+   "empirical_price": {}
+  },
+  {
+   "route": [
+    "ABS",
+    "BGI",
+    "CLASSG",
+    "EFT",
+    "REAL",
+    "SAMEDIM"
+   ],
+   "size": 6,
+   "principles_only": false,
+   "occupied_by_single": [],
+   "occupied_by_pairs": 8,
+   "example_pairs": [
+    [
+     "everett",
+     "string_adscft"
+    ],
+    [
+     "everett",
+     "cdt"
+    ],
+    [
+     "qbism",
+     "string_adscft"
+    ],
+    [
+     "qbism",
+     "cdt"
+    ],
+    [
+     "relational",
+     "string_adscft"
+    ]
+   ],
+   "distance_to_nearest": 0,
+   "nearest_occupants": [
+    "everett + cdt",
+    "everett + string_adscft",
+    "histories + cdt",
+    "histories + string_adscft",
+    "qbism + cdt",
+    "qbism + string_adscft",
+    "relational + cdt",
+    "relational + string_adscft"
+   ],
+   "n_nearest": 8,
+   "assumptions_nobody_drops_here": [],
+   "empirical_price": {}
+  },
+  {
+   "route": [
+    "ABS",
+    "BGI",
+    "EFT",
+    "FREE",
+    "LOC",
+    "NC"
+   ],
+   "size": 6,
+   "principles_only": true,
+   "occupied_by_single": [],
+   "occupied_by_pairs": 0,
+   "example_pairs": [],
+   "distance_to_nearest": 1,
+   "nearest_occupants": [
+    "bohm + cdt",
+    "bohm + string_adscft",
+    "retrocausal + string_adscft",
+    "superdeterminism + string_adscft"
+   ],
+   "n_nearest": 4,
+   "assumptions_nobody_drops_here": [
+    "ABS",
+    "FREE"
+   ],
+   "empirical_price": {
+    "FREE": "Not excluded by experiment, but makes most of science's inferences suspect; widely regarded as costly."
+   }
+  },
+  {
+   "route": [
+    "ABS",
+    "BGI",
+    "EFT",
+    "REAL",
+    "SAMEDIM",
+    "UNI"
+   ],
+   "size": 6,
+   "principles_only": false,
+   "occupied_by_single": [],
+   "occupied_by_pairs": 0,
+   "example_pairs": [],
+   "distance_to_nearest": 1,
+   "nearest_occupants": [
+    "copenhagen + cdt",
+    "copenhagen + string_adscft",
+    "everett + cdt",
+    "everett + string_adscft",
+    "grw + cdt",
+    "grw + string_adscft",
+    "histories + cdt",
+    "histories + string_adscft"
+   ],
+   "n_nearest": 14,
+   "assumptions_nobody_drops_here": [
+    "ABS",
+    "UNI"
+   ],
+   "empirical_price": {}
+  },
+  {
+   "route": [
+    "ABS",
+    "CLASSG",
+    "EFT",
+    "GEOM",
+    "REAL",
+    "SAMEDIM"
+   ],
+   "size": 6,
+   "principles_only": false,
+   "occupied_by_single": [],
+   "occupied_by_pairs": 8,
+   "example_pairs": [
+    [
+     "everett",
+     "lqg"
+    ],
+    [
+     "everett",
+     "causal_sets"
+    ],
+    [
+     "qbism",
+     "lqg"
+    ],
+    [
+     "qbism",
+     "causal_sets"
+    ],
+    [
+     "relational",
+     "lqg"
+    ]
+   ],
+   "distance_to_nearest": 0,
+   "nearest_occupants": [
+    "everett + causal_sets",
+    "everett + lqg",
+    "histories + causal_sets",
+    "histories + lqg",
+    "qbism + causal_sets",
+    "qbism + lqg",
+    "relational + causal_sets",
+    "relational + lqg"
+   ],
+   "n_nearest": 8,
+   "assumptions_nobody_drops_here": [],
+   "empirical_price": {}
+  },
+  {
+   "route": [
+    "ABS",
+    "EFT",
+    "FREE",
+    "GEOM",
+    "LOC",
+    "NC"
+   ],
+   "size": 6,
+   "principles_only": true,
+   "occupied_by_single": [],
+   "occupied_by_pairs": 0,
+   "example_pairs": [],
+   "distance_to_nearest": 1,
+   "nearest_occupants": [
+    "bohm + causal_sets",
+    "bohm + lqg",
+    "retrocausal + causal_sets",
+    "superdeterminism + causal_sets"
+   ],
+   "n_nearest": 4,
+   "assumptions_nobody_drops_here": [
+    "ABS",
+    "FREE"
+   ],
+   "empirical_price": {
+    "FREE": "Not excluded by experiment, but makes most of science's inferences suspect; widely regarded as costly."
+   }
+  },
+  {
+   "route": [
+    "ABS",
+    "EFT",
+    "GEOM",
+    "REAL",
+    "SAMEDIM",
+    "UNI"
+   ],
+   "size": 6,
+   "principles_only": false,
+   "occupied_by_single": [],
+   "occupied_by_pairs": 0,
+   "example_pairs": [],
+   "distance_to_nearest": 1,
+   "nearest_occupants": [
+    "copenhagen + causal_sets",
+    "copenhagen + lqg",
+    "everett + causal_sets",
+    "everett + lqg",
+    "grw + causal_sets",
+    "grw + lqg",
+    "histories + causal_sets",
+    "histories + lqg"
+   ],
+   "n_nearest": 14,
+   "assumptions_nobody_drops_here": [
+    "ABS",
+    "UNI"
+   ],
+   "empirical_price": {}
+  },
+  {
+   "route": [
+    "BGI",
+    "EFT",
+    "FREE",
+    "LOC",
+    "NC",
+    "UNI"
+   ],
+   "size": 6,
+   "principles_only": true,
+   "occupied_by_single": [],
+   "occupied_by_pairs": 0,
+   "example_pairs": [],
+   "distance_to_nearest": 1,
+   "nearest_occupants": [
+    "retrocausal + string_adscft",
+    "superdeterminism + string_adscft"
+   ],
+   "n_nearest": 2,
+   "assumptions_nobody_drops_here": [
+    "UNI"
+   ],
+   "empirical_price": {
+    "FREE": "Not excluded by experiment, but makes most of science's inferences suspect; widely regarded as costly."
+   }
+  },
+  {
+   "route": [
+    "BGI",
+    "EFT",
+    "FREE",
+    "REAL",
+    "SAMEDIM",
+    "UNI"
+   ],
+   "size": 6,
+   "principles_only": false,
+   "occupied_by_single": [],
+   "occupied_by_pairs": 0,
+   "example_pairs": [],
+   "distance_to_nearest": 1,
+   "nearest_occupants": [
+    "copenhagen + cdt",
+    "copenhagen + string_adscft",
+    "grw + cdt",
+    "grw + string_adscft",
+    "penrose_or + cdt",
+    "penrose_or + string_adscft"
+   ],
+   "n_nearest": 6,
+   "assumptions_nobody_drops_here": [
+    "FREE"
+   ],
+   "empirical_price": {
+    "FREE": "Not excluded by experiment, but makes most of science's inferences suspect; widely regarded as costly."
+   }
+  },
+  {
+   "route": [
+    "EFT",
+    "FREE",
+    "GEOM",
+    "LOC",
+    "NC",
+    "UNI"
+   ],
+   "size": 6,
+   "principles_only": true,
+   "occupied_by_single": [],
+   "occupied_by_pairs": 0,
+   "example_pairs": [],
+   "distance_to_nearest": 1,
+   "nearest_occupants": [
+    "retrocausal + causal_sets",
+    "superdeterminism + causal_sets"
+   ],
+   "n_nearest": 2,
+   "assumptions_nobody_drops_here": [
+    "UNI"
+   ],
+   "empirical_price": {
+    "FREE": "Not excluded by experiment, but makes most of science's inferences suspect; widely regarded as costly."
+   }
+  },
+  {
+   "route": [
+    "EFT",
+    "FREE",
+    "GEOM",
+    "REAL",
+    "SAMEDIM",
+    "UNI"
+   ],
+   "size": 6,
+   "principles_only": false,
+   "occupied_by_single": [],
+   "occupied_by_pairs": 0,
+   "example_pairs": [],
+   "distance_to_nearest": 1,
+   "nearest_occupants": [
+    "copenhagen + causal_sets",
+    "copenhagen + lqg",
+    "grw + causal_sets",
+    "grw + lqg",
+    "penrose_or + causal_sets",
+    "penrose_or + lqg"
+   ],
+   "n_nearest": 6,
+   "assumptions_nobody_drops_here": [
+    "FREE"
+   ],
+   "empirical_price": {
+    "FREE": "Not excluded by experiment, but makes most of science's inferences suspect; widely regarded as costly."
+   }
+  }
+ ],
+ "robustness": {
+  "trials": 2000,
+  "flip_probability": 0.1,
+  "frac_trials_some_single_programme_escapes_all": 0.0995,
+  "frac_trials_route_unoccupied": {
+   "ABS+EFT+GEOM+LOC+REAL": 0.048,
+   "ABS+BGI+EFT+LOC+REAL": 0.032,
+   "EFT+GEOM+LOC+REAL+UNI": 0.0115,
+   "BGI+EFT+LOC+REAL+UNI": 0.012,
+   "ABS+EFT+FREE+GEOM+LOC+NC": 0.4855,
+   "ABS+BGI+EFT+FREE+LOC+NC": 0.4775,
+   "EFT+FREE+GEOM+LOC+NC+UNI": 0.5655,
+   "BGI+EFT+FREE+LOC+NC+UNI": 0.5605,
+   "ABS+EFT+GEOM+REAL+SAMEDIM+UNI": 0.3115,
+   "ABS+BGI+EFT+REAL+SAMEDIM+UNI": 0.2895,
+   "ABS+CLASSG+EFT+GEOM+REAL+SAMEDIM": 0.038,
+   "ABS+BGI+CLASSG+EFT+REAL+SAMEDIM": 0.03,
+   "EFT+FREE+GEOM+REAL+SAMEDIM+UNI": 0.477,
+   "BGI+EFT+FREE+REAL+SAMEDIM+UNI": 0.4575
+  }
+ }
+}

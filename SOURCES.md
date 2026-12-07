@@ -93,6 +93,22 @@ Prior work found by the novelty search for our Direction 1 (abstract-level readi
 - [S] Pretko, "Emergent gravity of fractons", Phys. Rev. D 96, 024051 (2017), arXiv:1702.07613.
 - Critiques: [S] Stoica, arXiv:2102.08620; [A] Soulas, Franzmann & Di Biagio, arXiv:2512.07468; [A] Stoica, arXiv:2603.07674; [S] Franzmann, Jovancic & Lawson, Phys. Rev. D 107, 066008, arXiv:2210.14875; [A] Jaksland, arXiv:2607.09823.
 
+## 2b. Band touchings, Lifshitz scaling and impurity responses (added 2026-12-07 for EXP-005)
+
+All checked on 2026-12-07 by opening the arXiv or APS abstract page (titles, authors and journal references confirmed; content from abstracts only).
+
+- [A] Hořava, "Quantum gravity at a Lifshitz point", Phys. Rev. D 79, 084008 (2009), arXiv:0901.3775. Anisotropic (z = 3) scaling in the ultraviolet.
+- [A] Volovik, "z=3 Lifshitz-Horava model and Fermi-point scenario of emergent gravity", JETP Lett. 89, 525 (2009), arXiv:0904.4113.
+- [A] Fang, Gilbert, Dai & Bernevig, "Multi-Weyl topological semimetals stabilized by point group symmetry", Phys. Rev. Lett. 108, 266802 (2012), arXiv:1111.7309. Crystal symmetry protects touchings only up to cubic (triple-Weyl) order.
+- [A] Moon, Xu, Kim & Balents, "Non-Fermi liquid and topological states with strong spin-orbit coupling", Phys. Rev. Lett. 111, 206401 (2013), arXiv:1212.1168. Quadratic band touching with Coulomb interactions.
+- [A] Zhang, Jian & Yao, "Correlated triple-Weyl semimetals with Coulomb interactions", Phys. Rev. B 96, 241111 (2017), arXiv:1610.08975. The non-interacting higher-order touching is unstable to interactions.
+- [A] Wang, "Quantum z=2 Lifshitz criticality in one-dimensional interacting fermions", arXiv:2302.13243 (2023); published version Phys. Rev. B 108, L081112. Interactions make z flow back to 1.
+- [A] Godbout, Tchoumakov & Witczak-Krempa, "Impurities in 3D quadratic band-touching Luttinger semimetals: Friedel and RKKY oscillations", Phys. Rev. B 102, 205202 (2020), arXiv:2007.02046.
+- [A] Pouranvari, Yang & Seidel, "Effect of single impurity on free fermion entanglement entropy", Phys. Rev. B 91, 075115 (2015), arXiv:1412.6246.
+- [A] Rosenhaus & Smolkin, "Entanglement entropy: a perturbative calculation", arXiv:1403.3733 (2014); published version JHEP 12 (2014) 179.
+- [A] Carney, Karydas, Scharnhorst, Singh & Taylor, "On the quantum mechanics of entropic forces", Phys. Rev. X 15, 031038 (2025), arXiv:2502.17575. Newtonian 1/r from engineered microscopic models.
+- [A] Hohenberg, "Existence of long-range order in one and two dimensions", Phys. Rev. 158, 383 (1967).
+
 ## 3. Other approaches to quantum gravity and discrete / computational physics
 
 - [V] Bombelli, Lee, Meyer & Sorkin, "Space-time as a causal set", Phys. Rev. Lett. 59, 521 (1987).
