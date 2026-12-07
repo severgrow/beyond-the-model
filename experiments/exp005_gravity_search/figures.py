@@ -79,10 +79,11 @@ def fig_optimiser():
     for i, run in enumerate(d["runs"]):
         g = [h["gen"] for h in run["history"]]
         a = [h.get("alpha32", np.nan) for h in run["history"]]
-        ax.plot(g, a, color=SERIES[i % 4], label=f"run {run['seed']}  (node exponent {run['nodes']['splitting_exponent_median']:.1f})")
+        ax.plot(g, a, color=SERIES[i % 4], label=f"run {run['seed']}: final alpha at L=32/48/64 = " + "/".join(f"{run['alpha'][k]:.2f}" for k in ("32", "48", "64")))
     ax.set_xlabel("generation"); ax.set_ylabel("alpha of the best material (L = 32)")
-    ax.set_title("A blind optimiser pushing materials towards a 1/r response")
-    ax.legend(fontsize=8)
+    ax.set_title("A blind optimiser never settled on a 1/r material")
+    ax.legend(fontsize=8, loc="upper left")
+    ax.text(0.99, 0.02, "all four winners are metals with no band touching", transform=ax.transAxes, ha="right", color=TEXT2, fontsize=9)
     fig.tight_layout(); fig.savefig(RES / "fig4_optimiser.png"); plt.close(fig)
 
 
