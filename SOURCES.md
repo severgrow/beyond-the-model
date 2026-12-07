@@ -159,6 +159,26 @@ All checked on 2026-12-07 by opening the arXiv or APS abstract page (titles, aut
 - Is gravity quantum? [V] Eppley & Hannah, Found. Phys. 7, 51 (1977); [V] Bose et al., Phys. Rev. Lett. 119, 240401 (2017), arXiv:1707.06050; [V] Marletto & Vedral, Phys. Rev. Lett. 119, 240402 (2017), arXiv:1707.06036; [V] Oppenheim, Phys. Rev. X 13, 041040 (2023), arXiv:1811.03116; [V] Oppenheim, Sparaciari, Šoda & Weller-Davies, Nature Communications 14, 7910 (2023), arXiv:2203.01982; [A] Fuchs et al., arXiv:2303.03545; [A] Aziz & Howl, Nature 646, 813 (2025); [S] replies arXiv:2510.19969, arXiv:2511.07348, arXiv:2511.00852, arXiv:2604.19696.
 - Prior work for Direction 2: [S] Cabello, arXiv:1509.04711; [S] Cavalcanti & Wiseman, Entropy 23, 925 (2021), arXiv:2106.04065; [S] Nurgalieva & Renner, arXiv:2106.05314; [S] Schmid, Yīng & Leifer, arXiv:2308.16220; [A] Del Santo & Gisin, arXiv:2610.37854; [S] Nurgalieva & del Rio, arXiv:1804.01106; [S] Walleghem, arXiv:2507.05369; [A] Adlam, arXiv:2604.17839; [S] Okon & Sudarsky, arXiv:1607.01255; [S] Galley, Giacomini & Selby, arXiv:2012.01441.
 
+## 4b. Gauss's law, superselection, gauge-theory entanglement (added 2026-12-07 for EXP-007)
+
+Found by a literature-search subagent on 2026-12-07. Items marked [A] had their arXiv abstract page opened by that agent. [S] means confirmed only from search metadata. The lead AI has not yet read any of these in full.
+
+- [A] Giulini, Kiefer & Zeh, "Symmetries, superselection rules, and decoherence", arXiv:gr-qc/9410029 (1994). **States EXP-007's core qualitative point:** Gauss's law makes Coulomb fields carry charge information to any distance, decohering charge superpositions in any bounded subsystem.
+- [A] Giulini, "Decoherence, a dynamical approach to superselection rules?", arXiv:quant-ph/0010090 (2000).
+- [A] Belenchia, Wald, Giacomini, Castro-Ruiz, Brukner & Aspelmeyer, "Quantum superposition of massive objects and the quantization of gravity", Phys. Rev. D 98, 126009 (2018), arXiv:1807.07015.
+- [A] Mari, De Palma & Giovannetti, "Experiments testing macroscopic quantum superpositions must be slow", Sci. Rep. 6, 22777 (2016), arXiv:1509.02408.
+- [A] Baym & Ozawa, "Two-slit diffraction with highly charged particles: Niels Bohr's consistency argument that the electromagnetic field must be quantized", PNAS 106, 3035 (2009), arXiv:0902.2615.
+- [A] Danielson, Satishchandran & Wald, arXiv:2112.10798, 2205.06279, 2301.00026, 2407.02567 (2022-2024): field-mediated entanglement, and decoherence of superpositions by horizons.
+- [A] Hidaka, Iso & Shimada, arXiv:2205.08403 (2022).
+- [A] Carney, "Newton, entanglement, and the graviton", arXiv:2108.06320 (2021).
+- [A] Donnelly & Giddings, arXiv:1607.01025 (2016) and 1706.03104 (2017); Giddings, arXiv:1903.06160 (2019) and 1503.08207 (2015). Gravitational dressing; localisation of information in gauge theory and gravity.
+- [A] Bartlett, Rudolph & Spekkens, "Reference frames, superselection rules, and quantum information", Rev. Mod. Phys. 79, 555 (2007), arXiv:quant-ph/0610030.
+- [A] Raju, "Failure of the split property in gravity and the information paradox", arXiv:2110.05470 (2021).
+- [A] Campiglia, Freidel, Hopfmueller & Soni, arXiv:1810.04213 (2018). Massless scalars also have asymptotic charges.
+- [S] Buividovich & Polikarpov, arXiv:0806.3376 (2008); [A] Donnelly, arXiv:1109.0036 (2011); [A] Casini, Huerta & Rosabal, arXiv:1312.1183 (2013); [S] Ghosh, Soni & Trivedi, arXiv:1501.02593 (2015); [A] Soni & Trivedi, arXiv:1510.07455 (2015); [A] Van Acoleyen et al., arXiv:1511.04369 (2015); [S] Donnelly & Wall, arXiv:1412.1895 and 1506.05792; [A] Lin & Radicevic, arXiv:1808.05939 (2018); [S] Pretko & Senthil, arXiv:1510.03863 (2015); [A] Casini, Huerta, Magán & Pontello, arXiv:1905.10487 (2019). Entanglement in gauge theories: electric centre, edge modes, distillable versus classical parts.
+- [A] Cao, Carroll & Michalakis, arXiv:1606.08444; [A] Pollack & Singh, arXiv:1801.10168 (2018). The latter notes the tension between "space from Hilbert space" and gauge symmetry.
+- [A] Casini, Grillo & Pontello, arXiv:1903.00109 (2019); [S] Longo, arXiv:1901.02366 (2019). Exact relative entropy of coherent states.
+
 ## 5. Cosmology, particles, observations (status as of December 2026)
 
 - [V] Weinberg, "The cosmological constant problem", Rev. Mod. Phys. 61, 1 (1989).

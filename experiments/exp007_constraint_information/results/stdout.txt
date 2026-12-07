@@ -21,3 +21,4 @@ L=32 G  m=0      R= 3 n= 1164 D_finite=4.7917e-03 null_modes=219 delta_in_null=9
 L=32 G  m=0      R= 4 n= 1884 D_finite=1.4261e-03 null_modes=399 delta_in_null=9.56e-01 INFINITE=True
 L=32 G  m=0      R= 5 n= 2772 D_finite=1.3988e-03 null_modes=571 delta_in_null=9.48e-01 INFINITE=True
 L=32 G  m=0      R= 6 n= 3660 D_finite=1.3297e-03 null_modes=723 delta_in_null=9.52e-01 INFINITE=True
+L=32 G  m=0      R= 7 n= 4812 D_finite=1.2509e-03 null_modes=867 delta_in_null=9.33e-01 INFINITE=True

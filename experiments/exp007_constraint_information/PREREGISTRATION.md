@@ -44,3 +44,10 @@ If V_R is singular along a direction in which δ has a component, D = ∞ exactl
 ## 6. Honest framing before running
 
 Q1 and Q3 are close to textbook (superselection of charge; Yukawa screening). The value of the experiment is in Q2, Q4 and Q5, and in putting all four in one controlled comparison tied to this project's earlier negative results. No novelty is claimed until the literature search is assessed.
+
+## 7. Addendum (2026-12-07, after the literature search; the first Maxwell rows had already printed, matching Q1)
+
+- **Prior art.** Q1's qualitative content is published: Giulini, Kiefer & Zeh (1994) state that Gauss's law makes Coulomb fields carry charge information to any distance. Q4 (charge information sits in the electric centre) follows from Casini-Huerta-Rosabal (2013) and Donnelly (2011). No paper found does the matched lattice comparison of Maxwell, scalar and Proca. None found takes the "most novel angle" below.
+- **Correction to my framing of P.** Proca does have a constraint, div E = rho − m² A₀. So G versus P is "a constraint without a bulk term" versus "a constraint with one", not "constraint versus none". S is the genuinely unconstrained case.
+- **Added robustness check (not a new prediction).** The scalar's *average* flux through a sphere also equals the source (from the static field equation); only its fluctuations differ from Maxwell. So the scalar result may depend on shell thickness and on R measured in lattice units. A width scan (w = 1 to 4) is added.
+- **Next step suggested by the search (EXP-007b, to be pre-registered separately).** Build a mutual-information distance in the style of Cao, Carroll & Michalakis with and without the electric centre. Test whether a charged region becomes "adjacent" to every enclosing shell once the centre is included.
