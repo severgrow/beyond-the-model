@@ -1,2 +1,4 @@
 __pycache__/
 *.pyc
+animation/out/soundtrack.wav
+animation/out/*_master.mp4

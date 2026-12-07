@@ -2,6 +2,21 @@
 
 Prioritised roadmap. Updated at the end of every work session. Last update: 2026-12-07.
 
+## Status: wrapping up (decided 2026-12-07)
+
+The creative director chose to wrap the project up. The literature search found that our best candidate result follows from a 2018 paper, so there is no scientific note to write. What exists as finished, presentable work:
+
+- **The film** (`animation/`): the whole project in two minutes, in 16:9 and 9:16, plus a live web version.
+- **The findings page** (`docs/index.html`): plain-English summary, corrected to say the order-5 result is not new.
+
+Still open, for the creative director to decide:
+
+1. Feedback on the film (pacing, wording of captions, look, sound). The sound is a synthesised placeholder; real music would lift it.
+2. A final written report of about five pages (not yet written).
+3. Whether to make the repository, the page and the film public, and how to word the credits.
+
+The roadmap below is kept as a record of where the research stood. Nothing in it is scheduled.
+
 ## Now: Direction 1, narrowed to "constraint-carried information"
 
 **Where we are (2026-12-07).**

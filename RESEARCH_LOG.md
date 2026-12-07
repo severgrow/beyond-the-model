@@ -151,3 +151,20 @@ The creative director chose to wrap up the project (option 1): finish the one po
 A search agent also flagged a likely error in our *explanation* of why a plain potential gives no response. The measurement stands; the explanation is marked as doubtful in EXPERIMENTS.md.
 
 **Consequence for the wrap-up.** There is no new result to write up as a scientific note. The planned extra checks in other dimensions are moot, because the published law already covers every dimension. The finished piece becomes the final report: an honest record of what was tried, what was learned, and where the method's limits are.
+
+---
+
+## 2026-12-07 (film). The project told as a two-minute animation
+
+The creative director asked for the whole project as a visual animation: YouTube first, easy to reuse on social media, two minutes at most, no voice, tone between poetic and explanatory. Built in `animation/`.
+
+**What it is.** One continuous shot of 4,096 points of light that keep rearranging: dust, the rebuilt sheet of space, the 3,000 tested materials, the touching energy surface, the closed wall of 1,350 tiles, the 2018 formula, the scorecard. Eight scenes, 120 seconds. Two renders: 1920 x 1080 for YouTube and 1080 x 1920 for phones. Also a live web version.
+
+**Data rule.** Every scene is driven by experiment output (`animation/build_data.py`), and each carries an on-screen label saying which experiment it shows. The first scene needed the EXP-001 method re-run at 64 x 64 so that all 4,096 pieces could be shown: all 8,064 links recovered, none wrong; mean position error of the redrawn map 2.8 lattice spacings (the squashed sides are visible in the film and were left in). Three things are illustrations and are labelled or documented as such: the depth scale of the dent, the motion of the fading rings, and the screening/clumping motion. `animation/README.md` lists scene by scene what is measured and what is drawn.
+
+**Changes to the plan made while building.** Cut from about 6.5 minutes to 2: the random-state contrast, EXP-004, the blind optimiser and the discovery engine are not shown. EXP-007 and 007b were merged into one wall scene. The comparison with gravity is shown by letting the sheet itself take the 1/distance shape and spring back, which reads better than a wireframe overlay.
+
+**Limits, stated to the creative director.** The sound is a synthesised ambient bed that its author cannot hear; it is a placeholder. Visual polish was judged from still frames, not from watching motion.
+
+**Also corrected.** The findings page still called the order-5 observation "our best candidate" for a new result. It now says it follows from Park et al. 2018.
+

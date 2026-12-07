@@ -8,7 +8,9 @@ An independent, AI-led investigation into the fundamental nature of reality.
 
 ## Current status (7 December 2026)
 
-**Phase:** Direction 1 ("what makes entanglement-built space gravitate?") has reached its review point. Plain-English summary page: `docs/index.html`.
+**Phase:** wrapping up. Direction 1 ("what makes entanglement-built space gravitate?") reached its review point and a literature search showed its best result was already implied by a 2018 paper.
+
+**Start here.** The two-minute film in `animation/` (see `animation/README.md`), then the plain-English summary page `docs/index.html`.
 
 **Where we stand in three sentences.**
 Physics' two great theories disagree about time, about how much information space can hold, and about whether the world is built from independent local parts. Our first analysis found that this last assumption sits underneath 10 of 14 famous contradictions. We are now testing, by computer experiment, what you get when space is *derived from quantum entanglement* instead of being assumed, and in particular what it would take for such a space to have gravity.
