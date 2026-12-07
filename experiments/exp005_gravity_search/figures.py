@@ -16,23 +16,23 @@ BAND = dict(color=SERIES[2], alpha=0.12, lw=0)
 
 def fig_exponent_vs_n():
     d = json.loads((RES / "f2b_clean_touchings.json").read_text())
-    fig, ax = plt.subplots(figsize=(7.2, 4.4))
+    fig, ax = plt.subplots(figsize=(7.2, 4.6))
     ax.axhspan(1.7, 2.3, **BAND)
     ns = np.array([1, 3, 5, 7])
-    ax.plot(ns, ns - 3, color=REF, lw=1.2, ls="--", label="scaling prediction  alpha = n - 3")
-    for i, (src, lab) in enumerate((("random", "random disturbance"), ("Gamma4", "disturbance on the band-splitting term"))):
-        for tilt, mk in ((0.0, "o"), (0.5, "s")):
-            pts = [(r["n"], r["L64"]["alpha"]) for r in d["touchings"] if r["source"] == src and r["tilt"] == tilt]
-            pts = [(n, a) for n, a in pts if np.isfinite(a)]
-            if pts:
-                x, y = zip(*pts)
-                ax.plot(np.array(x) + (0.08 if tilt else -0.08) + 0.04 * i, y, mk, ms=8, color=SERIES[i], mec="white",
-                        mew=1.2, label=f"{lab}, {'tilted' if tilt else 'symmetric'}")
-    ax.text(0.9, 2.0, "Newtonian\n(1/r) band", color=SERIES[2], va="center", fontsize=9)
-    ax.set_xticks(ns); ax.set_xlabel("n: energy near the touching point grows as (distance in k)^n")
+    ax.plot(ns, ns - 3, color=REF, lw=1.2, ls="--", label="scaling prediction: alpha = n - 3")
+    series = (("Gamma4", "disturbance on the band-splitting term", "o", SERIES[1], -0.1),
+              ("random", "random disturbance", "s", SERIES[0], 0.0),
+              ("identity", "plain potential (couples to particle number)", "D", SERIES[3], 0.1))
+    for src, lab, mk, col, dx in series:
+        pts = [(r["n"], r["L64"]["alpha"]) for r in d["touchings"] if r["source"] == src and r["tilt"] == 0.5]
+        x, y = zip(*pts)
+        ax.plot(np.array(x) + dx, y, mk, ms=8, color=col, mec="white", mew=1.2, label=lab)
+    ax.text(7.35, 2.0, "Newtonian\n(1/r)", color=SERIES[2], va="center", ha="right", fontsize=9)
+    ax.set_xticks(ns); ax.set_xlim(0.5, 7.5)
+    ax.set_xlabel("n: energy near the touching point grows as (distance in k)^n")
     ax.set_ylabel("measured exponent alpha  (L = 64)")
-    ax.set_title("Only the n = 5 band touching gives a 1/r entanglement response")
-    ax.legend(fontsize=8, loc="upper left")
+    ax.set_title("A 1/r entanglement response appears at n = 5")
+    ax.legend(fontsize=8.5, loc="upper left")
     fig.tight_layout(); fig.savefig(RES / "fig1_exponent_vs_touching_order.png"); plt.close(fig)
 
 
