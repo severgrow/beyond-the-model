@@ -24,7 +24,7 @@ ytop = 1.0
 Rg = [r["R"] for r in d[L]["G"]["rows"]]
 ax.plot(Rg, [ytop] * len(Rg), "^", color=SERIES[2], ms=9, label="Maxwell (Gauss's law): perfect, D = infinity")
 R = np.array([2, 12.0]); ax.plot(R, 0.17 * R ** -2.0, color=REF, lw=1, ls=":")
-ax.text(10.5, 0.17 * 10.5 ** -2 * 1.6, "1/R^2", color=TEXT2, fontsize=9)
+ax.text(9.0, 0.17 * 9.0 ** -2 * 0.45, "slope 1/R^2", color=TEXT2, fontsize=9)
 ax.set_xscale("log"); ax.set_yscale("log")
 ax.set_xticks([2, 3, 4, 6, 8, 12]); ax.set_xticklabels(["2", "3", "4", "6", "8", "12"])
 ax.set_xlabel("radius R of the distant shell (lattice spacings)")
