@@ -22,3 +22,47 @@ L=32 G  m=0      R= 4 n= 1884 D_finite=1.4261e-03 null_modes=399 delta_in_null=9
 L=32 G  m=0      R= 5 n= 2772 D_finite=1.3988e-03 null_modes=571 delta_in_null=9.48e-01 INFINITE=True
 L=32 G  m=0      R= 6 n= 3660 D_finite=1.3297e-03 null_modes=723 delta_in_null=9.52e-01 INFINITE=True
 L=32 G  m=0      R= 7 n= 4812 D_finite=1.2509e-03 null_modes=867 delta_in_null=9.33e-01 INFINITE=True
+L=32 G  m=0      R= 8 n= 6108 D_finite=8.2263e-04 null_modes=1227 delta_in_null=9.47e-01 INFINITE=True
+L=32 P  m=0.5    R= 2 n=  684 D_finite=6.4085e-02 null_modes=  0 delta_in_null=0.00e+00 INFINITE=False
+L=32 P  m=0.5    R= 3 n= 1164 D_finite=1.5764e-02 null_modes=  0 delta_in_null=0.00e+00 INFINITE=False
+L=32 P  m=0.5    R= 4 n= 1884 D_finite=5.3321e-03 null_modes=  0 delta_in_null=0.00e+00 INFINITE=False
+L=32 P  m=0.5    R= 5 n= 2772 D_finite=1.6710e-03 null_modes=  0 delta_in_null=0.00e+00 INFINITE=False
+L=32 P  m=0.5    R= 6 n= 3660 D_finite=5.4714e-04 null_modes=  0 delta_in_null=0.00e+00 INFINITE=False
+L=32 P  m=0.5    R= 7 n= 4812 D_finite=1.7977e-04 null_modes=  0 delta_in_null=0.00e+00 INFINITE=False
+L=32 P  m=0.5    R= 8 n= 6108 D_finite=6.6637e-05 null_modes=  0 delta_in_null=0.00e+00 INFINITE=False
+L=32 S  m=0.001  R= 2 n=  224 D_finite=4.3170e-02 null_modes=  0 delta_in_null=0.00e+00 INFINITE=False
+L=32 S  m=0.001  R= 3 n=  392 D_finite=2.4283e-02 null_modes=  0 delta_in_null=0.00e+00 INFINITE=False
+L=32 S  m=0.001  R= 4 n=  644 D_finite=1.3922e-02 null_modes=  0 delta_in_null=0.00e+00 INFINITE=False
+L=32 S  m=0.001  R= 5 n=  880 D_finite=8.9779e-03 null_modes=  0 delta_in_null=0.00e+00 INFINITE=False
+L=32 S  m=0.001  R= 6 n= 1208 D_finite=5.8499e-03 null_modes=  0 delta_in_null=0.00e+00 INFINITE=False
+L=32 S  m=0.001  R= 7 n= 1604 D_finite=4.3862e-03 null_modes=  0 delta_in_null=0.00e+00 INFINITE=False
+L=32 S  m=0.001  R= 8 n= 2036 D_finite=3.1516e-03 null_modes=  0 delta_in_null=0.00e+00 INFINITE=False
+L=32 Sm m=0.5    R= 2 n=  224 D_finite=2.1322e-02 null_modes=  0 delta_in_null=0.00e+00 INFINITE=False
+L=32 Sm m=0.5    R= 3 n=  392 D_finite=7.9404e-03 null_modes=  0 delta_in_null=0.00e+00 INFINITE=False
+L=32 Sm m=0.5    R= 4 n=  644 D_finite=2.6068e-03 null_modes=  0 delta_in_null=0.00e+00 INFINITE=False
+L=32 Sm m=0.5    R= 5 n=  880 D_finite=1.0029e-03 null_modes=  0 delta_in_null=0.00e+00 INFINITE=False
+L=32 Sm m=0.5    R= 6 n= 1208 D_finite=3.3871e-04 null_modes=  0 delta_in_null=0.00e+00 INFINITE=False
+L=32 Sm m=0.5    R= 7 n= 1604 D_finite=1.3642e-04 null_modes=  0 delta_in_null=0.00e+00 INFINITE=False
+L=32 Sm m=0.5    R= 8 n= 2036 D_finite=4.7476e-05 null_modes=  0 delta_in_null=0.00e+00 INFINITE=False
+L=48 G  m=0      R= 2 n=  684 D_finite=1.3930e-02 null_modes=123 delta_in_null=9.17e-01 INFINITE=True
+L=48 G  m=0      R= 3 n= 1164 D_finite=4.7861e-03 null_modes=219 delta_in_null=9.44e-01 INFINITE=True
+L=48 G  m=0      R= 4 n= 1884 D_finite=1.4265e-03 null_modes=399 delta_in_null=9.55e-01 INFINITE=True
+L=48 G  m=0      R= 5 n= 2772 D_finite=1.3872e-03 null_modes=571 delta_in_null=9.48e-01 INFINITE=True
+L=48 G  m=0      R= 6 n= 3660 D_finite=1.2894e-03 null_modes=723 delta_in_null=9.52e-01 INFINITE=True
+L=48 G  m=0      R= 7 n= 4812 D_finite=1.1976e-03 null_modes=867 delta_in_null=9.34e-01 INFINITE=True
+L=48 G  m=0      R= 8 n= 6108 D_finite=7.6482e-04 null_modes=1227 delta_in_null=9.47e-01 INFINITE=True
+L=48 P  m=0.5    R= 2 n=  684 D_finite=6.4085e-02 null_modes=  0 delta_in_null=0.00e+00 INFINITE=False
+L=48 P  m=0.5    R= 3 n= 1164 D_finite=1.5764e-02 null_modes=  0 delta_in_null=0.00e+00 INFINITE=False
+L=48 P  m=0.5    R= 4 n= 1884 D_finite=5.3320e-03 null_modes=  0 delta_in_null=0.00e+00 INFINITE=False
+L=48 P  m=0.5    R= 5 n= 2772 D_finite=1.6709e-03 null_modes=  0 delta_in_null=0.00e+00 INFINITE=False
+L=48 P  m=0.5    R= 6 n= 3660 D_finite=5.4702e-04 null_modes=  0 delta_in_null=0.00e+00 INFINITE=False
+L=48 P  m=0.5    R= 7 n= 4812 D_finite=1.7965e-04 null_modes=  0 delta_in_null=0.00e+00 INFINITE=False
+L=48 P  m=0.5    R= 8 n= 6108 D_finite=6.6511e-05 null_modes=  0 delta_in_null=0.00e+00 INFINITE=False
+L=48 S  m=0.001  R= 2 n=  224 D_finite=8.0372e-02 null_modes=  0 delta_in_null=0.00e+00 INFINITE=False
+L=48 S  m=0.001  R= 3 n=  392 D_finite=5.0789e-02 null_modes=  0 delta_in_null=0.00e+00 INFINITE=False
+L=48 S  m=0.001  R= 4 n=  644 D_finite=3.1747e-02 null_modes=  0 delta_in_null=0.00e+00 INFINITE=False
+L=48 S  m=0.001  R= 5 n=  880 D_finite=2.1962e-02 null_modes=  0 delta_in_null=0.00e+00 INFINITE=False
+L=48 S  m=0.001  R= 6 n= 1208 D_finite=1.4943e-02 null_modes=  0 delta_in_null=0.00e+00 INFINITE=False
+L=48 S  m=0.001  R= 7 n= 1604 D_finite=1.1129e-02 null_modes=  0 delta_in_null=0.00e+00 INFINITE=False
+L=48 S  m=0.001  R= 8 n= 2036 D_finite=8.0085e-03 null_modes=  0 delta_in_null=0.00e+00 INFINITE=False
+L=48 S  m=0.001  R=10 n= 2984 D_finite=4.4557e-03 null_modes=  0 delta_in_null=0.00e+00 INFINITE=False

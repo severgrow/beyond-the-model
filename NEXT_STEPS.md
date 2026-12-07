@@ -1,22 +1,25 @@
 # NEXT STEPS
 
-Prioritised roadmap. Updated at the end of every work session. Last update: 2026-12-06.
+Prioritised roadmap. Updated at the end of every work session. Last update: 2026-12-07.
 
-## Now: Direction 1, "the gravitating ingredient"
+## Now: Direction 1, narrowed to "constraint-carried information"
 
-**Goal.** Find out which added ingredient, if any, makes entanglement-defined space respond to a disturbance like gravity (slowly, as 1/r, with one sign). See `HYPOTHESES.md`, H-002b.
+**Where we are (2026-12-07).**
+- EXP-005 showed that a gravity-shaped 1/r entanglement response *can* come from plain local matter, but only fine-tuned, and the medium then screens or destabilises it.
+- The property of gravity that ordinary matter lacks is that a source is readable from arbitrarily far away. That comes from a constraint (Gauss's law).
+- EXP-007 tests this directly.
 
-| Step | What | Why | Pass / fail criterion |
+| Step | What | Why | Pass / fail |
 |---|---|---|---|
-| ~~EXP-004~~ **done** | Same fermion model, but disturbed by a fixed external potential that itself falls as 1/r (no feedback). | Cheapest test of whether a long-range field can imprint itself on entanglement distances at all. | Predicted in advance: fall-off near r^-2 for gapped matter, near r^-1 for gapless. **Outcome:** held, except at one special symmetric density. See `EXPERIMENTS.md`. |
-| **EXP-005** (next) | Let the matter react back on the potential (self-consistent calculation), with (a) two charge signs, (b) one sign. | Tests the claim that screening kills the long-range response unless "charge" has one sign, as mass does. | (a) short-range, (b) long-range predicted. |
-| **EXP-006** | An exactly solvable model with a built-in constraint (a lattice gauge theory or error-correcting code), using a definition of entanglement that respects the constraint. | First test of H-002b in a genuinely constrained quantum state rather than an imposed field. | Long-range, single-sign response or not. |
-| **EXP-007** | A small tensor network with an extra emergent dimension. | Compare the "extra dimension" ingredient under the same protocol. | Same. |
-| Supporting | Larger 3D systems (up to about 30 sites per side) using lattice symmetry, to tell power laws from exponentials. | Fixes the main limitation of EXP-002. | |
-| Supporting | A curvature-based version of the response test that does not depend on coordinates. | Fixes the weakest link in the comparison with general relativity. | |
-| Reading | Study in full: Cao, Carroll & Michalakis 2017; Cao & Carroll 2018; Jacobson 2016; Marolf 2015; Pretko 2017; Sahay, Lukin & Cotler 2024; Cao et al. 2024; Franzmann et al. 2023. | We have so far worked from abstracts and prior knowledge. | Notes added to `KNOWLEDGE_BASE.md`; any correction to our claims logged. |
+| ~~EXP-004~~ done | Imposed 1/r field | Can entanglement carry the shape? | Yes |
+| ~~EXP-005~~ done | Search for a gravitating material (4 families, pre-registered) | Can matter generate it? | Only fine-tuned and self-screening |
+| **EXP-007** (running) | Superposed source; Maxwell versus scalar versus Proca; how well a distant shell tells the branches apart | Constraint versus shape | Pre-registered Q1-Q5 |
+| **EXP-007b** (next; pre-register first) | Mutual-information geometry (Cao-Carroll-Michalakis style) with and without the electric centre (boundary flux) | No prior work found. Would show concretely how ignoring gauge constraints distorts "space from entanglement" | Does a charged region become "adjacent" to every enclosing shell once the centre is included? |
+| EXP-007c | Same with linearised gravity on a lattice (energy as the charge) | Gravity's constraint couples to energy, of one sign | Same as EXP-007 |
+| Theory | Try to prove H-008 (self-screening no-go) | Would turn EXP-005's negative pattern into a theorem | A proof, or a counterexample |
+| Write-up | Short note: z = D + 2 entanglement response plus self-screening, with the validated score | Modest but real | Internal review first |
 
-**Review point.** After EXP-005, report to the creative director with a recommendation: continue in depth, or open Direction 2.
+**Review point.** After EXP-007b, report to the creative director. Continue if the centre-inclusive geometry shows a qualitatively new effect; otherwise open Direction 2.
 
 ## Next: Direction 2, random cosmological constant versus DESI
 
@@ -26,7 +29,7 @@ Prioritised roadmap. Updated at the end of every work session. Last update: 2026
 
 ## Background threads
 
-- **Assumption Atlas.** Split "absolute facts" into its two parts; add Leggett-Garg, Sorkin's impossible measurements, the singularity theorems and the Coleman-Mandula theorem; study Hausmann & Renner 2025 in full; then look for combinations of assumptions that no existing approach gives up together.
+- **Assumption Atlas.** Generator built (EXP-006). Next: a literature check of the "relative facts + non-unitary dynamics" combination; expert review of `programmes.json`; add Leggett-Garg, Sorkin's impossible measurements, the singularity theorems and the Coleman-Mandula theorem.
 - **Sources.** Upgrade every [S] entry in `SOURCES.md` before any claim depends on it.
 
 ## Parked (with reasons)
@@ -44,3 +47,6 @@ Prioritised roadmap. Updated at the end of every work session. Last update: 2026
 5. Is there a definition of "distance from entanglement" that avoids the known objections and still works in practice?
 6. (From EXP-004) What accounts for the 21% of link-to-link variation not explained by the local potential in gapless matter?
 7. (From EXP-004) Gapped matter feels only the slope of a potential, never its value. Is that related to the fact that in gravity a uniform potential is unobservable and only its variation matters? At present this is only a resemblance.
+8. (From EXP-005) Does the z = D + 2 rule hold in D = 1 and 2 (z = 3, 4)? It would be cheap to check.
+9. (From EXP-005) Why does a plain potential (conserved charge) miss the 1/r response that a band-splitting disturbance shows? Our tentative answer is two extra powers of q from the interband matrix element; not yet derived.
+10. (From EXP-005 F4) A fair test of attraction must allow the Jeans instability, as real gravity does. What is the right criterion?

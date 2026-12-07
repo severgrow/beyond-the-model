@@ -141,9 +141,8 @@ def scalar_case(L, m, R, w, C=None, phi=None):
         C = scalar_cov(L, m)
     if phi is None:
         phi, _ = potential(L, m, a, b)
-    idx = shell_sites(L, R, w)
-    diff = (idx[:, None, :] - idx[None, :, :]) % L
-    V = C[diff[..., 0], diff[..., 1], diff[..., 2]]
+    idx = shell_sites(L, R, w).astype(np.int32)
+    V = C[tuple((idx[:, None, c] - idx[None, :, c]) % L for c in range(3))]
     delta = phi[idx[:, 0], idx[:, 1], idx[:, 2]]
     return {"n": len(idx), **distinguish(V, delta), "signal_rms": float(np.sqrt(np.mean(delta ** 2)))}
 
@@ -155,9 +154,9 @@ def vector_case(L, m, R, w, C=None, E=None, drop_flux=False):
     if E is None:
         phi, _ = potential(L, m, a, b); E = efield(phi)
     lk = shell_links(L, R, w)
+    lk = lk.astype(np.int32)
     mu, xyz = lk[:, 0], lk[:, 1:]
-    diff = (xyz[:, None, :] - xyz[None, :, :]) % L
-    V = C[mu[:, None], mu[None, :], diff[..., 0], diff[..., 1], diff[..., 2]]
+    V = C[(mu[:, None], mu[None, :]) + tuple((xyz[:, None, c] - xyz[None, :, c]) % L for c in range(3))]
     delta = E[mu, xyz[:, 0], xyz[:, 1], xyz[:, 2]]
     out = {"n": len(lk), **distinguish(V, delta), "signal_rms": float(np.sqrt(np.mean(delta ** 2)))}
     if drop_flux:

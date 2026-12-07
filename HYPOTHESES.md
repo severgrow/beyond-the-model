@@ -8,11 +8,14 @@ Original ideas of this project and where each stands. A hypothesis is only liste
 |---|---|---|
 | H-001 | The layout and dimension of space can be read from the entanglement pattern of low-energy or thermal states, and from nothing else. | Supported (pilot). Not original. |
 | H-002a | In ordinary local matter, entanglement-defined space does **not** respond to a disturbance like gravity. | Supported (pilot). Expected by theory. |
-| H-002b | A gravity-like (slow, 1/r, non-oscillating) response appears only when the system contains a long-range constraint of the kind found in gauge theories. | First step supported (EXP-004): an *imposed* long-range field is registered. Whether a system can *generate* one is untested. **Top priority.** |
+| H-002b | A gravity-like (slow, 1/r, non-oscillating) response appears only when the system contains a long-range constraint of the kind found in gauge theories. | **Weakened as stated, sharpened in spirit** (EXP-005): a local, unconstrained material *can* produce a 1/r entanglement response, but only fine-tuned and self-screening. Its robust form is now H-009. |
 | H-003 | Most of the standing contradictions of fundamental physics share one root: the assumption of independent local parts. | Suggestive only; depends on our encoding. |
 | H-004 | A randomly fluctuating cosmological constant fits the 2025 dark-energy measurements at least as well as a constant one. | Untested. |
 | H-005 | The famous numerical coincidences among particle masses are not statistically surprising once every comparable formula is counted. | Untested. |
 | H-006 | No regular-lattice computational model gives exact relativity for several particle types without fine-tuning. | Untested (expected true from existing theory). |
+| H-007 | In D space dimensions, a band touching with energy ~ k^z at the Fermi level gives an entanglement response with exponent alpha = z − D (for z > D); z = D + 2 is Newtonian. | **Supported (pilot)** for D = 3, z = 5 and 7 (EXP-005). Not robust: needs fine tuning. |
+| H-008 | (Conjecture) No stable, local medium can sustain its *own* Newtonian entanglement response under linear back-reaction through the channel that carries it: whatever makes the 1/r also screens it (repulsion) or collapses (attraction). | Supported by every case in EXP-005 F4; not proven. |
+| H-009 | "Readable from arbitrarily far away" is created by a constraint (Gauss's law), not by a field's 1/r shape. An unconstrained field with the same 1/r profile carries decaying information about the source. | Qualitative half published (Giulini, Kiefer & Zeh 1994). Quantitative comparison: EXP-007, running. |
 
 ---
 
@@ -54,6 +57,40 @@ These are quick analytic expectations by the lead AI, not established results. T
 *Could be falsified by.* A constrained system with unscreened single-sign charge showing only short-range response; or an unconstrained system showing a clean 1/r response.
 
 *Originality.* The ingredients are each in the literature. The controlled comparison was not found (search confidence about 60%).
+
+## EXP-005 scorecard (pre-registered in `experiments/exp005_gravity_search/PREREGISTRATION.md`)
+
+| Prediction | Confidence | Outcome |
+|---|---|---|
+| P1: no random material passes | 95% | **Held** (0 of 3000). |
+| P2: alpha ≈ n − 3; n = 5 passes | 60% | **Held for n = 5** (alpha 2.10-2.13, converged to L = 96) and n = 7 (4.1). **Wrong for n = 1, 3** (alpha ≈ 0, 0.4: the regular response dominates). |
+| P2b: spoiling term destroys 1/r at long wavelength | 85% | **Held**, at the predicted crossover scale. The detail "falls towards −2" was wrong (it falls towards 0). |
+| P3: optimiser reaches alpha ≥ 1.5 by flattening a touching | 50% | **Failed.** It gamed the small box sizes with metals; no touching found. |
+| P4: back-reaction never gives a stable Newtonian response | 70% | **Failed as written** (41 of 800 weak-coupling cases passed at L = 32/48). Attributed to the pre-registered box-size loophole; larger-box follow-up in `EXPERIMENTS.md`. Also, the "unstable = not gravity" logic was flawed: Newtonian gravity is itself unstable in a uniform medium (Jeans). |
+
+## H-007. Newtonian response from a z = D + 2 band touching
+
+**Statement.** See the table. *Reason:* static susceptibilities of a scale-invariant system go as q^(D − z); the transverse entanglement response inherits this when the disturbance couples to the band-splitting term.
+
+**Supports it.** EXP-005 F2: n = 5 gives alpha 2.10-2.13; n = 7 gives 4.1; one clean single-node model and one with extra nodes agree.
+
+**Limits.** Needs fine tuning (F2b); not protected by any crystal symmetry (Fang et al. 2012); a plain potential (conserved charge) does not show it; self-screens under feedback (F4).
+
+**Originality.** The scaling ingredients are textbook condensed matter. Its use as an emergent-gravity criterion for entanglement geometry was not found in the literature (search confidence about 70-80%). It is a curiosity, not a route to gravity.
+
+## H-008. Self-screening no-go (conjecture)
+
+**Statement.** See the table.
+
+**Why it might be provable.** In linear response with feedback, the dressed response is A = R/(1 − Uχ). If R ~ 1/q² requires χ ~ 1/q² in the same channel, then A → R/(Uχ) → constant, so alpha → 0. A proof would need to show that a 1/q² transverse entanglement response forces a 1/q² susceptibility in the coupled channel (plausible from positivity of response functions, not shown).
+
+**Could be falsified by.** A local medium whose 1/q² entanglement response comes from a channel with a regular susceptibility.
+
+## H-009. Constraints, not shapes, carry information to infinity
+
+**Statement.** See the table. Tested by EXP-007: Maxwell (Gauss's law), Proca (constraint plus bulk term) and scalars, with matched 1/r or Yukawa profiles.
+
+**Prior art.** Giulini, Kiefer & Zeh (1994) state the qualitative point. The matched quantitative comparison, and its consequence for building geometry from mutual information (EXP-007b), were not found.
 
 ## H-003. One root under many contradictions
 

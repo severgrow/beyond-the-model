@@ -65,3 +65,39 @@ It splits the gravity question in two. *Carrying* a long-range, single-signed ge
 ### Decision
 
 Next: EXP-005 (let matter react back on the field; test screening and the role of single-signed charge).
+
+---
+
+## 2026-12-07. Session 2: the search programme (EXP-005, EXP-006) and a pivot (EXP-007)
+
+### What was investigated
+
+The creative director asked for a more ambitious, search-based approach. The approved programme:
+1. A computable "responds like gravity" score, validated on controls before use.
+2. Searches over large families of materials: random, designed (band touchings), blind optimisation, and back-reaction.
+3. Only experiments whose outcome I could not predict with more than about 80% confidence, with predictions committed first (`b0ca4f3`).
+4. The Assumption Atlas turned into a generator of unexplored combinations (EXP-006).
+
+### What was found
+
+- **A local, non-interacting material can show a 1/r (Newtonian) entanglement response:** a band touching with energy ~ k^5 (5 = D + 2) at the Fermi level, alpha = 2.10-2.13, converged to L = 96.
+- **It is fragile.** It needs fine tuning; a plain potential does not trigger it; and once the medium reacts to itself it screens or destabilises the very field it makes.
+- 3000 random materials: none passes. The blind optimiser: none, and it learned to game small box sizes.
+- EXP-006: no research programme escapes all 14 contradictions alone. Every cheapest escape drops "local counting" and needs a stance in both quantum foundations and gravity. Lorentz violation, modified gravity and the multiverse never appear in a cheapest escape. The "unexplored combinations" it flagged are not robust to encoding errors.
+
+### What changed in our thinking
+
+The "gravitating ingredient" question has narrowed. Producing a 1/r *shape* is possible but cheap and fragile. The robust property of gravity that matter lacks is that a source is *readable from arbitrarily far away*, which comes from a constraint (Gauss's law). The project pivots to that (EXP-007), on the lead AI's recommendation and with the creative director's approval.
+
+### Mistakes, surprises and things that did not work
+
+1. **Fermi-level bug.** It invalidated the first F2 run, which seemed to refute P2. Kept as `f2_touchings_INVALID_wrong_filling.json`. Found by checking the reported fillings.
+2. **Hidden extra nodes** in the two-band touching models (Nielsen-Ninomiya). They invalidated all tilted two-band results. Rebuilt with a four-band, single-node model.
+3. **P4's logic was flawed.** Real gravity is Jeans-unstable in a uniform medium, so "unstable under attraction" cannot count against gravity-likeness.
+4. **The optimiser gamed the box size.** All four winners were metals tuned to L = 24-32.
+5. **Container out of memory** when three heavy jobs ran at once. No committed data was lost; the jobs were rerun one at a time with lower memory use.
+6. **Prior art for EXP-007.** Its qualitative core is in Giulini, Kiefer & Zeh (1994). Recorded in a dated addendum to its pre-registration, written before most results.
+
+### Decision
+
+Finish EXP-007 (constraint versus shape), then pre-register EXP-007b. EXP-007b asks whether a mutual-information geometry that includes the electric centre places a charged region "next to" every shell around it. The literature search found no prior work on that.
