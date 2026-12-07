@@ -124,3 +124,15 @@ Scorecard: 4 held, 3 partly, 1 failed. The failures:
 **What changed in our thinking (H-010).** The feature that separates gravity-like fields from matter is stored globally. Every method in this project that compares small regions two at a time (EXP-001/002/004/005; Cao-Carroll-Michalakis) is structurally blind to it. This explains our run of negative results better than any single experiment did.
 
 **Honest assessment given to the creative director.** EXP-007/007b are clean demonstrations, not discoveries. The result most likely to be genuinely new is still EXP-005's z = D + 2 observation plus self-screening. Decision: write that up after a deeper literature search, then open Direction 2 (DESI data).
+
+---
+
+## 2026-12-07 (engine mode)
+
+The creative director approved "engine mode": terse technical records; plain English only for candidates that survive every filter. Built `experiments/engine/`, a discovery engine:
+- exactly solvable model families;
+- automatic exponent extraction with strict cleanliness filters;
+- an integer-relation search;
+- a novelty filter (`known.py`).
+
+Protocol and filters were committed before the code. Calibration (v0) took six runs. It found and fixed four engine bugs, each recorded as a dated amendment in `PROTOCOL.md`: an over-cautious noise floor, a precision-losing running sum, a judging hole, and an offset from the k = 0 treatment. The final v0 run rediscovered the known laws blind, with zero unexplained anomalies. Next (v1): point the engine at our own hypothesis H-007 (entanglement response exponent α = z − D) in dimensions other than 3, where we have no data.

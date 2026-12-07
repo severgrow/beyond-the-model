@@ -1,0 +1,164 @@
+A D=1 z=1 s=1 m=0.0: Gq|axis:1.944/1.944 Gp|axis:4.000/4.000 MI|axis:3.888/3.888
+A D=1 z=1 s=1 m=0.3: Gq|axis:fast(17.81)/fast(17.81) Gp|axis:fast(14.86)/fast(14.86) MI|axis:fast(38.47)/fast(38.47)
+A D=1 z=1 s=2 m=0.0: Gq|axis:4.000/4.000 Gp|axis:6.030/6.030 MI|axis:8.001/8.000
+A D=1 z=1 s=2 m=0.3: Gq|axis:fast(15.78)/fast(15.78) Gp|axis:fast(13.48)/fast(13.48) MI|axis:fast(35.27)/fast(35.27)
+A D=1 z=2 s=1 m=0.0: Gq|axis:stric/stric Gp|axis:stric/stric MI|axis:stric/stric
+A D=1 z=2 s=1 m=0.3: Gq|axis:fast(19.81)/fast(19.81) Gp|axis:fast(16.13)/fast(16.13) MI|axis:fast(40.88)/fast(40.88)
+A D=1 z=2 s=2 m=0.0: Gq|axis:stric/stric Gp|axis:stric/stric MI|axis:stric/stric
+A D=1 z=2 s=2 m=0.3: Gq|axis:fast(19.01)/fast(19.01) Gp|axis:fast(14.42)/fast(14.42) MI|axis:fast(38.68)/fast(38.68)
+A D=1 z=3 s=2 m=0.0: Gq|axis:1.944/1.944 Gp|axis:unste(8.27)/unste(8.27) MI|axis:3.888/3.888
+A D=1 z=3 s=2 m=0.3: Gq|axis:fast(19.25)/fast(19.25) Gp|axis:fast(14.71)/fast(14.71) MI|axis:fast(39.59)/fast(39.59)
+A D=1 z=3 s=3 m=0.0: Gq|axis:4.000/4.000 Gp|axis:unste(10.83)/unste(10.83) MI|axis:8.002/8.000
+A D=1 z=3 s=3 m=0.3: Gq|axis:fast(18.18)/fast(18.18) Gp|axis:fast(13.54)/fast(13.54) MI|axis:fast(38.45)/fast(38.45)
+A D=1 z=4 s=2 m=0.0: Gq|axis:stric/stric Gp|axis:stric/stric MI|axis:stric/stric
+A D=1 z=4 s=2 m=0.3: Gq|axis:fast(19.35)/fast(19.35) Gp|axis:fast(13.65)/fast(13.65) MI|axis:fast(41.09)/fast(41.09)
+A D=1 z=4 s=3 m=0.0: Gq|axis:stric/stric Gp|axis:stric/stric MI|axis:stric/stric
+A D=1 z=4 s=3 m=0.3: Gq|axis:fast(18.47)/fast(18.47) Gp|axis:fast(12.98)/fast(12.98) MI|axis:fast(39.55)/fast(39.55)
+A D=2 z=1 s=1 m=0.0: Gq|axis:3.002/2.996 Gp|axis:5.021/5.007 MI|axis:unste(6.02)/5.995 Gq|diag:2.945/2.939 Gp|diag:5.019/5.020 MI|diag:unste(5.90)/5.882
+A D=2 z=1 s=1 m=0.3: Gq|axis:fast(16.24)/fast(16.24) Gp|axis:fast(13.32)/fast(13.32) MI|axis:fast(35.34)/fast(35.34) Gq|diag:fast(15.88)/fast(15.88) Gp|diag:fast(13.07)/fast(13.07) MI|diag:fast(34.60)/fast(34.60)
+A D=2 z=1 s=2 m=0.0: Gq|axis:5.020/5.005 Gp|axis:unste(7.14)/unste(7.14) MI|axis:unste(10.07)/10.019 Gq|diag:5.020/5.012 Gp|diag:unste(7.36)/unste(7.36) MI|diag:unste(10.07)/10.021
+A D=2 z=1 s=2 m=0.3: Gq|axis:fast(14.36)/fast(14.36) Gp|axis:fast(12.42)/fast(12.42) MI|axis:fast(32.13)/fast(32.13) Gq|diag:fast(12.11)/fast(12.11) Gp|diag:fast(10.27)/fast(10.27) MI|diag:fast(28.44)/fast(28.44)
+A D=2 z=2 s=1 m=0.0: Gq|axis:2.001/1.998 Gp|axis:stric/stric MI|axis:4.007/3.997 Gq|diag:stric/stric Gp|diag:stric/stric MI|diag:stric/stric
+A D=2 z=2 s=1 m=0.3: Gq|axis:fast(18.41)/fast(18.41) Gp|axis:fast(13.88)/fast(13.88) MI|axis:fast(37.38)/fast(37.38) Gq|diag:fast(18.53)/fast(18.53) Gp|diag:fast(14.32)/fast(14.32) MI|diag:fast(37.63)/fast(37.63)
+A D=2 z=2 s=2 m=0.0: Gq|axis:4.013/4.002 Gp|axis:stric/stric MI|axis:8.047/8.011 Gq|diag:4.016/4.007 Gp|diag:stric/stric MI|diag:unste(8.05)/8.019
+A D=2 z=2 s=2 m=0.3: Gq|axis:fast(16.94)/fast(16.94) Gp|axis:fast(14.10)/fast(14.10) MI|axis:fast(36.17)/fast(36.17) Gq|diag:fast(15.77)/fast(15.77) Gp|diag:fast(9.28)/fast(9.28) MI|diag:fast(35.56)/fast(35.56)
+A D=2 z=3 s=1 m=0.0: Gq|axis:nonde(-0.01)/nonde(-0.01) Gp|axis:unste(7.18)/unste(7.18) MI|axis:nonde(-0.02)/nonde(-0.02) Gq|diag:unste(2.01)/unste(2.01) Gp|diag:unste(7.37)/unste(7.37) MI|diag:fast(4.03)/fast(4.02)
+A D=2 z=3 s=1 m=0.3: Gq|axis:fast(18.68)/fast(18.68) Gp|axis:fast(13.38)/fast(13.38) MI|axis:fast(38.41)/fast(38.41) Gq|diag:fast(17.90)/fast(17.90) Gp|diag:fast(13.37)/fast(13.37) MI|diag:fast(38.54)/fast(38.54)
+A D=2 z=3 s=2 m=0.0: Gq|axis:unste(1.49)/unste(0.77) Gp|axis:unste(9.70)/unste(9.70) MI|axis:unste(3.00)/unste(1.54) Gq|diag:3.011/3.006 Gp|diag:below/below MI|diag:6.034/6.015
+A D=2 z=3 s=2 m=0.3: Gq|axis:fast(17.83)/fast(17.83) Gp|axis:fast(12.86)/fast(12.86) MI|axis:fast(37.86)/fast(37.86) Gq|diag:fast(16.48)/fast(16.48) Gp|diag:fast(11.01)/fast(11.01) MI|diag:fast(36.39)/fast(36.39)
+A D=2 z=4 s=2 m=0.0: Gq|axis:2.068/2.064 Gp|axis:stric/stric MI|axis:4.141/4.130 Gq|diag:2.139/2.135 Gp|diag:stric/stric MI|diag:4.283/4.272
+A D=2 z=4 s=2 m=0.3: Gq|axis:fast(18.31)/fast(18.31) Gp|axis:fast(12.19)/fast(12.19) MI|axis:fast(38.63)/fast(38.63) Gq|diag:fast(17.45)/fast(17.45) Gp|diag:fast(11.02)/fast(11.02) MI|diag:fast(36.83)/fast(36.83)
+A D=2 z=4 s=3 m=0.0: Gq|axis:4.009/4.001 Gp|axis:stric/stric MI|axis:8.040/8.007 Gq|diag:4.016/4.007 Gp|diag:stric/stric MI|diag:8.053/8.019
+A D=2 z=4 s=3 m=0.3: Gq|axis:fast(17.27)/fast(17.27) Gp|axis:fast(11.09)/fast(11.09) MI|axis:fast(36.92)/fast(36.92) Gq|diag:fast(15.87)/fast(15.87) Gp|diag:unste(9.58)/unste(9.58) MI|diag:fast(34.87)/fast(34.87)
+A D=3 z=1 s=1 m=0.0: Gq|axis:unste(4.34)/unste(4.20) Gp|axis:unste(6.71)/unste(6.42) MI|axis:unste(9.01)/unste(8.63) Gq|diag:unste(4.28)/unste(4.14) Gp|diag:unste(6.64)/unste(6.38) MI|diag:unste(8.91)/unste(8.53)
+A D=3 z=1 s=1 m=0.3: Gq|axis:unste(7.89)/fast(9.38) Gp|axis:short(9.73)/fast(11.00) MI|axis:fast(15.93)/fast(18.88) Gq|diag:fast(11.14)/fast(14.04) Gp|diag:fast(12.16)/fast(12.16) MI|diag:fast(22.36)/fast(28.14)
+A D=3 z=1 s=2 m=0.0: Gq|axis:unste(6.68)/unste(6.41) Gp|axis:unste(9.12)/unste(8.68) MI|axis:unste(13.78)/unste(13.16) Gq|diag:unste(6.59)/unste(6.36) Gp|diag:unste(9.20)/unste(9.20) MI|diag:unste(13.61)/unste(13.08)
+A D=3 z=1 s=2 m=0.3: Gq|axis:short(9.00)/fast(10.22) Gp|axis:short(11.24)/unste(12.16) MI|axis:unste(18.21)/fast(20.59) Gq|diag:fast(15.21)/fast(15.21) Gp|diag:below/below MI|diag:fast(34.24)/fast(36.57)
+A D=3 z=2 s=1 m=0.0: Gq|axis:unste(3.21)/unste(3.12) Gp|axis:stric/stric MI|axis:unste(6.65)/unste(6.39) Gq|diag:stric/stric Gp|diag:stric/stric MI|diag:stric/stric
+A D=3 z=2 s=1 m=0.3: Gq|axis:fast(12.46)/fast(11.01) Gp|axis:fast(10.24)/fast(13.60) MI|axis:fast(25.21)/fast(22.06) Gq|diag:fast(13.77)/fast(15.60) Gp|diag:fast(14.88)/fast(14.88) MI|diag:fast(27.28)/fast(34.79)
+A D=3 z=2 s=2 m=0.0: Gq|axis:unste(5.50)/unste(5.29) Gp|axis:stric/stric MI|axis:unste(11.40)/unste(10.89) Gq|diag:unste(5.44)/unste(5.27) Gp|diag:stric/stric MI|diag:unste(11.28)/unste(10.84)
+A D=3 z=2 s=2 m=0.3: Gq|axis:unste(5.83)/fast(11.68) Gp|axis:fast(16.97)/short(10.10) MI|axis:unste(9.93)/fast(24.04) Gq|diag:fast(14.99)/fast(13.97) Gp|diag:below/below MI|diag:fast(29.93)/fast(28.05)
+A D=3 z=3 s=1 m=0.0: Gq|axis:unste(2.05)/unste(2.00) Gp|axis:unste(9.18)/unste(8.71) MI|axis:unste(4.23)/unste(4.08) Gq|diag:short(2.67)/2.633 Gp|diag:unste(9.48)/unste(9.48) MI|diag:short(5.43)/5.322
+A D=3 z=3 s=1 m=0.3: Gq|axis:fast(7.68)/fast(10.19) Gp|axis:unste(10.83)/fast(10.83) MI|axis:fast(15.35)/fast(20.72) Gq|diag:fast(12.14)/fast(15.95) Gp|diag:fast(11.94)/fast(11.94) MI|diag:fast(24.13)/fast(31.85)
+A D=3 z=3 s=2 m=0.0: Gq|axis:unste(4.35)/unste(4.20) Gp|axis:unste(11.66)/unste(11.45) MI|axis:unste(9.03)/unste(8.64) Gq|diag:unste(4.31)/unste(4.19) Gp|diag:below/below MI|diag:unste(8.95)/unste(8.61)
+A D=3 z=3 s=2 m=0.3: Gq|axis:fast(9.66)/fast(10.40) Gp|axis:unste(8.25)/unste(11.73) MI|axis:fast(20.63)/fast(20.35) Gq|diag:fast(12.24)/fast(15.68) Gp|diag:below/below MI|diag:fast(24.55)/fast(31.75)
+A D=3 z=4 s=1 m=0.0: Gq|axis:nonde(0.01)/nonde(-0.00) Gp|axis:stric/stric MI|axis:nonde(0.02)/nonde(-0.01) Gq|diag:unste(1.81)/unste(1.80) Gp|diag:stric/stric MI|diag:unste(3.66)/unste(3.62)
+A D=3 z=4 s=1 m=0.3: Gq|axis:fast(7.13)/fast(8.92) Gp|axis:fast(8.51)/fast(10.08) MI|axis:fast(14.28)/fast(17.87) Gq|diag:fast(10.39)/fast(13.49) Gp|diag:fast(10.69)/fast(10.69) MI|diag:fast(20.47)/fast(26.97)
+A D=3 z=4 s=2 m=0.0: Gq|axis:unste(3.71)/unste(2.82) Gp|axis:stric/stric MI|axis:unste(8.12)/unste(6.03) Gq|diag:short(3.30)/short(3.22) Gp|diag:stric/stric MI|diag:unste(6.82)/unste(6.59)
+A D=3 z=4 s=2 m=0.3: Gq|axis:fast(6.77)/fast(9.11) Gp|axis:unste(10.05)/fast(10.67) MI|axis:unste(13.17)/fast(18.42) Gq|diag:fast(10.92)/fast(13.55) Gp|diag:unste(10.36)/unste(10.36) MI|diag:fast(21.88)/fast(27.02)
+F D=1 n=0.100: G|axis:unste(0.98)/1.057 MI|axis:unste(1.97)/2.115
+F D=1 n=0.250: G|axis:1.058/1.058 MI|axis:2.118/2.116
+F D=1 n=0.400: G|axis:1.058/0.972 MI|axis:2.116/1.944
+F D=1 n=0.500: G|axis:1.058/1.058 MI|axis:2.117/2.116
+F D=2 n=0.100: G|axis:1.627/1.481 MI|axis:unste(3.24)/unste(2.93) G|diag:unste(1.50)/1.487 MI|diag:unste(2.91)/3.315
+F D=2 n=0.250: G|axis:unste(1.43)/1.491 MI|axis:unste(2.82)/unste(2.92) G|diag:unste(1.33)/1.416 MI|diag:unste(2.61)/unste(2.83)
+F D=2 n=0.400: G|axis:unste(1.33)/1.561 MI|axis:unste(2.85)/3.046 G|diag:1.424/1.561 MI|diag:2.960/3.110
+F D=2 n=0.500: G|axis:2.044/2.032 MI|axis:4.091/4.064 G|diag:stric/stric MI|diag:stric/stric
+F D=3 n=0.100: G|axis:unste(2.49)/unste(2.40) MI|axis:fast(4.56)/unste(5.27) G|diag:unste(1.59)/unste(0.92) MI|diag:unste(5.37)/unste(1.29)
+F D=3 n=0.250: G|axis:unste(0.77)/unste(2.01) MI|axis:unste(0.81)/unste(4.67) G|diag:short(2.41)/fast(5.41) MI|diag:unste(4.17)/fast(10.82)
+F D=3 n=0.400: G|axis:unste(2.51)/unste(1.95) MI|axis:unste(5.57)/unste(3.94) G|diag:unste(1.79)/unste(1.73) MI|diag:unste(3.53)/unste(3.53)
+F D=3 n=0.500: G|axis:short(1.91)/unste(1.69) MI|axis:unste(3.69)/unste(3.51) G|diag:short(1.77)/unste(1.63) MI|diag:unste(3.64)/unste(3.34)
+
+RELATIONS
+  A:Gq|axis {'n_points': 10, 'best': 'p = +1*D -1*z +2*s +0', 'inlier_frac': 1.0, 'outliers': []}
+  A:Gq|diag {'n_points': 6, 'best': 'p = +1*D -1*z +2*s +0', 'inlier_frac': 1.0, 'outliers': []}
+  A:MI|axis {'n_points': 8, 'best': 'p = +2*D -2*z +4*s +0', 'inlier_frac': 1.0, 'outliers': []}
+SUMMARY {'KNOWN': 178, 'UNCLEAN': 93, 'UNCLEAN_DIRECTIONAL': 8, 'ANOMALY_DIRECTIONAL': 1}
+ANOMALIES / NO_FORMULA / UNCLEAN:
+   {'family': 'A', 'D': 1, 'z': 3, 's': 2, 'm': 0.0, 'quantity': 'Gp', 'direction': 'axis', 'class': 'unsteady', 'p': 8.26696166781019, 'known': 8, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 1, 'z': 3, 's': 3, 'm': 0.0, 'quantity': 'Gp', 'direction': 'axis', 'class': 'unsteady', 'p': 10.82949191797072, 'known': 10, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 2, 'z': 1, 's': 1, 'm': 0.0, 'quantity': 'MI', 'direction': 'axis', 'class': 'size_unverified', 'p': 5.994819256476594, 'known': 6, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 2, 'z': 1, 's': 1, 'm': 0.0, 'quantity': 'MI', 'direction': 'diag', 'class': 'size_unverified', 'p': 5.881602155917418, 'known': 6, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 2, 'z': 1, 's': 2, 'm': 0.0, 'quantity': 'Gp', 'direction': 'axis', 'class': 'unsteady', 'p': 7.1408832068035135, 'known': 7, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 2, 'z': 1, 's': 2, 'm': 0.0, 'quantity': 'MI', 'direction': 'axis', 'class': 'size_unverified', 'p': 10.018714418999235, 'known': 10, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 2, 'z': 1, 's': 2, 'm': 0.0, 'quantity': 'Gp', 'direction': 'diag', 'class': 'unsteady', 'p': 7.359494949705113, 'known': 7, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 2, 'z': 1, 's': 2, 'm': 0.0, 'quantity': 'MI', 'direction': 'diag', 'class': 'size_unverified', 'p': 10.021375778179973, 'known': 10, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 2, 'z': 3, 's': 1, 'm': 0.0, 'quantity': 'Gq', 'direction': 'axis', 'class': 'nondecaying', 'p': -0.007969264018676026, 'known': 1, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 2, 'z': 3, 's': 1, 'm': 0.0, 'quantity': 'Gp', 'direction': 'axis', 'class': 'unsteady', 'p': 7.181213650202518, 'known': 7, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 2, 'z': 3, 's': 1, 'm': 0.0, 'quantity': 'MI', 'direction': 'axis', 'class': 'nondecaying', 'p': -0.015938547660955614, 'known': 2, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 2, 'z': 3, 's': 1, 'm': 0.0, 'quantity': 'Gq', 'direction': 'diag', 'class': 'unsteady', 'p': 2.011588793776754, 'known': 1, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 2, 'z': 3, 's': 1, 'm': 0.0, 'quantity': 'Gp', 'direction': 'diag', 'class': 'unsteady', 'p': 7.372699014868024, 'known': 7, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 2, 'z': 3, 's': 1, 'm': 0.0, 'quantity': 'MI', 'direction': 'diag', 'class': 'fast', 'p': None, 'known': 2, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 2, 'z': 3, 's': 2, 'm': 0.0, 'quantity': 'Gp', 'direction': 'axis', 'class': 'unsteady', 'p': 9.69919693598796, 'known': 9, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 2, 'z': 3, 's': 2, 'm': 0.0, 'quantity': 'Gp', 'direction': 'diag', 'class': 'below_noise', 'p': None, 'known': 9, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 2, 'z': 4, 's': 3, 'm': 0.3, 'quantity': 'Gp', 'direction': 'diag', 'class': 'unsteady', 'p': 9.584996960818952, 'known': 'fast', 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 3, 'z': 1, 's': 1, 'm': 0.0, 'quantity': 'Gq', 'direction': 'axis', 'class': 'unsteady', 'p': 4.198765845676583, 'known': 4, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 3, 'z': 1, 's': 1, 'm': 0.0, 'quantity': 'Gp', 'direction': 'axis', 'class': 'unsteady', 'p': 6.419879367183471, 'known': 6, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 3, 'z': 1, 's': 1, 'm': 0.0, 'quantity': 'MI', 'direction': 'axis', 'class': 'unsteady', 'p': 8.6270581085412, 'known': 8, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 3, 'z': 1, 's': 1, 'm': 0.0, 'quantity': 'Gq', 'direction': 'diag', 'class': 'unsteady', 'p': 4.144195629179153, 'known': 4, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 3, 'z': 1, 's': 1, 'm': 0.0, 'quantity': 'Gp', 'direction': 'diag', 'class': 'unsteady', 'p': 6.383746849257747, 'known': 6, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 3, 'z': 1, 's': 1, 'm': 0.0, 'quantity': 'MI', 'direction': 'diag', 'class': 'unsteady', 'p': 8.53252868437339, 'known': 8, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 3, 'z': 1, 's': 2, 'm': 0.0, 'quantity': 'Gq', 'direction': 'axis', 'class': 'unsteady', 'p': 6.405598860178458, 'known': 6, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 3, 'z': 1, 's': 2, 'm': 0.0, 'quantity': 'Gp', 'direction': 'axis', 'class': 'unsteady', 'p': 8.681185022198962, 'known': 8, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 3, 'z': 1, 's': 2, 'm': 0.0, 'quantity': 'MI', 'direction': 'axis', 'class': 'unsteady', 'p': 13.156411586276542, 'known': 12, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 3, 'z': 1, 's': 2, 'm': 0.0, 'quantity': 'Gq', 'direction': 'diag', 'class': 'unsteady', 'p': 6.3611216411883635, 'known': 6, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 3, 'z': 1, 's': 2, 'm': 0.0, 'quantity': 'Gp', 'direction': 'diag', 'class': 'unsteady', 'p': 9.200439733901106, 'known': 8, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 3, 'z': 1, 's': 2, 'm': 0.0, 'quantity': 'MI', 'direction': 'diag', 'class': 'unsteady', 'p': 13.07932272144985, 'known': 12, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 3, 'z': 1, 's': 2, 'm': 0.3, 'quantity': 'Gp', 'direction': 'axis', 'class': 'unsteady', 'p': 12.16089812105189, 'known': 'fast', 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 3, 'z': 1, 's': 2, 'm': 0.3, 'quantity': 'Gp', 'direction': 'diag', 'class': 'below_noise', 'p': None, 'known': 'fast', 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 3, 'z': 2, 's': 1, 'm': 0.0, 'quantity': 'Gq', 'direction': 'axis', 'class': 'unsteady', 'p': 3.1177339844946554, 'known': 3, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 3, 'z': 2, 's': 1, 'm': 0.0, 'quantity': 'MI', 'direction': 'axis', 'class': 'unsteady', 'p': 6.391678167755031, 'known': 6, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 3, 'z': 2, 's': 1, 'm': 0.0, 'quantity': 'Gq', 'direction': 'diag', 'class': 'strictly_local', 'p': None, 'known': 3, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 3, 'z': 2, 's': 1, 'm': 0.0, 'quantity': 'MI', 'direction': 'diag', 'class': 'strictly_local', 'p': None, 'known': 6, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 3, 'z': 2, 's': 2, 'm': 0.0, 'quantity': 'Gq', 'direction': 'axis', 'class': 'unsteady', 'p': 5.293437438028748, 'known': 5, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 3, 'z': 2, 's': 2, 'm': 0.0, 'quantity': 'MI', 'direction': 'axis', 'class': 'unsteady', 'p': 10.88991122692925, 'known': 10, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 3, 'z': 2, 's': 2, 'm': 0.0, 'quantity': 'Gq', 'direction': 'diag', 'class': 'unsteady', 'p': 5.266868176952174, 'known': 5, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 3, 'z': 2, 's': 2, 'm': 0.0, 'quantity': 'MI', 'direction': 'diag', 'class': 'unsteady', 'p': 10.836885349824641, 'known': 10, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 3, 'z': 2, 's': 2, 'm': 0.3, 'quantity': 'Gp', 'direction': 'axis', 'class': 'short_range', 'p': 10.102358529500451, 'known': 'fast', 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 3, 'z': 2, 's': 2, 'm': 0.3, 'quantity': 'Gp', 'direction': 'diag', 'class': 'below_noise', 'p': None, 'known': 'fast', 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 3, 'z': 3, 's': 1, 'm': 0.0, 'quantity': 'Gq', 'direction': 'axis', 'class': 'unsteady', 'p': 2.00298944846357, 'known': 2, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 3, 'z': 3, 's': 1, 'm': 0.0, 'quantity': 'Gp', 'direction': 'axis', 'class': 'unsteady', 'p': 8.70981012791118, 'known': 8, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 3, 'z': 3, 's': 1, 'm': 0.0, 'quantity': 'MI', 'direction': 'axis', 'class': 'unsteady', 'p': 4.084820246056846, 'known': 4, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 3, 'z': 3, 's': 1, 'm': 0.0, 'quantity': 'Gq', 'direction': 'diag', 'class': 'size_unverified', 'p': 2.6325488838611517, 'known': 2, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 3, 'z': 3, 's': 1, 'm': 0.0, 'quantity': 'Gp', 'direction': 'diag', 'class': 'unsteady', 'p': 9.481830857228646, 'known': 8, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 3, 'z': 3, 's': 1, 'm': 0.0, 'quantity': 'MI', 'direction': 'diag', 'class': 'size_unverified', 'p': 5.321680430871587, 'known': 4, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 3, 'z': 3, 's': 2, 'm': 0.0, 'quantity': 'Gq', 'direction': 'axis', 'class': 'unsteady', 'p': 4.2019167085866425, 'known': 4, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 3, 'z': 3, 's': 2, 'm': 0.0, 'quantity': 'Gp', 'direction': 'axis', 'class': 'unsteady', 'p': 11.448620684440916, 'known': 10, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 3, 'z': 3, 's': 2, 'm': 0.0, 'quantity': 'MI', 'direction': 'axis', 'class': 'unsteady', 'p': 8.63563777493266, 'known': 8, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 3, 'z': 3, 's': 2, 'm': 0.0, 'quantity': 'Gq', 'direction': 'diag', 'class': 'unsteady', 'p': 4.190283740846456, 'known': 4, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 3, 'z': 3, 's': 2, 'm': 0.0, 'quantity': 'Gp', 'direction': 'diag', 'class': 'below_noise', 'p': None, 'known': 10, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 3, 'z': 3, 's': 2, 'm': 0.0, 'quantity': 'MI', 'direction': 'diag', 'class': 'unsteady', 'p': 8.612291539196447, 'known': 8, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 3, 'z': 3, 's': 2, 'm': 0.3, 'quantity': 'Gp', 'direction': 'axis', 'class': 'unsteady', 'p': 11.725712927107882, 'known': 'fast', 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 3, 'z': 3, 's': 2, 'm': 0.3, 'quantity': 'Gp', 'direction': 'diag', 'class': 'below_noise', 'p': None, 'known': 'fast', 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 3, 'z': 4, 's': 1, 'm': 0.0, 'quantity': 'Gq', 'direction': 'axis', 'class': 'nondecaying', 'p': -0.002802942654677184, 'known': 1, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 3, 'z': 4, 's': 1, 'm': 0.0, 'quantity': 'MI', 'direction': 'axis', 'class': 'nondecaying', 'p': -0.005604518599595168, 'known': 2, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 3, 'z': 4, 's': 1, 'm': 0.0, 'quantity': 'Gq', 'direction': 'diag', 'class': 'unsteady', 'p': 1.7992440869305417, 'known': 1, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 3, 'z': 4, 's': 1, 'm': 0.0, 'quantity': 'MI', 'direction': 'diag', 'class': 'unsteady', 'p': 3.6166727700331736, 'known': 2, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 3, 'z': 4, 's': 2, 'm': 0.0, 'quantity': 'Gq', 'direction': 'axis', 'class': 'unsteady', 'p': 2.820329530414606, 'known': 3, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 3, 'z': 4, 's': 2, 'm': 0.0, 'quantity': 'MI', 'direction': 'axis', 'class': 'unsteady', 'p': 6.034869411507094, 'known': 6, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 3, 'z': 4, 's': 2, 'm': 0.0, 'quantity': 'Gq', 'direction': 'diag', 'class': 'short_range', 'p': 3.221208004710121, 'known': 3, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 3, 'z': 4, 's': 2, 'm': 0.0, 'quantity': 'MI', 'direction': 'diag', 'class': 'unsteady', 'p': 6.588867052622061, 'known': 6, 'verdict': 'UNCLEAN'}
+   {'family': 'A', 'D': 3, 'z': 4, 's': 2, 'm': 0.3, 'quantity': 'Gp', 'direction': 'diag', 'class': 'unsteady', 'p': 10.355813800384638, 'known': 'fast', 'verdict': 'UNCLEAN'}
+   {'family': 'F', 'D': 1, 'n': 0.1, 'quantity': 'G', 'direction': 'axis', 'class': 'size_unverified', 'p': 1.0573918657977348, 'known': 1.0, 'verdict': 'UNCLEAN'}
+   {'family': 'F', 'D': 1, 'n': 0.1, 'quantity': 'MI', 'direction': 'axis', 'class': 'size_unverified', 'p': 2.1154905154724255, 'known': 2, 'verdict': 'UNCLEAN'}
+   {'family': 'F', 'D': 1, 'n': 0.4, 'quantity': 'MI', 'direction': 'axis', 'class': 'size_dependent', 'p': 1.9442246162336954, 'known': 2, 'verdict': 'UNCLEAN'}
+   {'family': 'F', 'D': 2, 'n': 0.1, 'quantity': 'G', 'direction': 'axis', 'class': 'size_dependent', 'p': 1.4805703684141076, 'known': 1.5, 'verdict': 'UNCLEAN'}
+   {'family': 'F', 'D': 2, 'n': 0.1, 'quantity': 'MI', 'direction': 'axis', 'class': 'unsteady', 'p': 2.9268024992498325, 'known': 3, 'verdict': 'UNCLEAN'}
+   {'family': 'F', 'D': 2, 'n': 0.1, 'quantity': 'G', 'direction': 'diag', 'class': 'size_unverified', 'p': 1.4873103076258753, 'known': 1.5, 'verdict': 'UNCLEAN'}
+   {'family': 'F', 'D': 2, 'n': 0.1, 'quantity': 'MI', 'direction': 'diag', 'class': 'size_unverified', 'p': 3.3149972175291724, 'known': 3, 'verdict': 'UNCLEAN'}
+   {'family': 'F', 'D': 2, 'n': 0.25, 'quantity': 'G', 'direction': 'axis', 'class': 'size_unverified', 'p': 1.49118579571075, 'known': 1.5, 'verdict': 'UNCLEAN'}
+   {'family': 'F', 'D': 2, 'n': 0.25, 'quantity': 'MI', 'direction': 'axis', 'class': 'unsteady', 'p': 2.922961469671638, 'known': 3, 'verdict': 'UNCLEAN'}
+   {'family': 'F', 'D': 2, 'n': 0.25, 'quantity': 'G', 'direction': 'diag', 'class': 'size_unverified', 'p': 1.4156779329064393, 'known': 1.5, 'verdict': 'UNCLEAN'}
+   {'family': 'F', 'D': 2, 'n': 0.25, 'quantity': 'MI', 'direction': 'diag', 'class': 'unsteady', 'p': 2.831007167544069, 'known': 3, 'verdict': 'UNCLEAN'}
+   {'family': 'F', 'D': 2, 'n': 0.4, 'quantity': 'G', 'direction': 'axis', 'class': 'size_unverified', 'p': 1.5606242207075345, 'known': 1.5, 'verdict': 'UNCLEAN'}
+   {'family': 'F', 'D': 2, 'n': 0.4, 'quantity': 'G', 'direction': 'diag', 'class': 'size_dependent', 'p': 1.560885555937065, 'known': 1.5, 'verdict': 'UNCLEAN'}
+   {'family': 'F', 'D': 3, 'n': 0.1, 'quantity': 'G', 'direction': 'axis', 'class': 'unsteady', 'p': 2.398804374130069, 'known': 2.0, 'verdict': 'UNCLEAN'}
+   {'family': 'F', 'D': 3, 'n': 0.1, 'quantity': 'MI', 'direction': 'axis', 'class': 'unsteady', 'p': 5.270094672245179, 'known': 4, 'verdict': 'UNCLEAN'}
+   {'family': 'F', 'D': 3, 'n': 0.1, 'quantity': 'G', 'direction': 'diag', 'class': 'unsteady', 'p': 0.9243704990799408, 'known': 2.0, 'verdict': 'UNCLEAN'}
+   {'family': 'F', 'D': 3, 'n': 0.1, 'quantity': 'MI', 'direction': 'diag', 'class': 'unsteady', 'p': 1.2935399061838466, 'known': 4, 'verdict': 'UNCLEAN'}
+   {'family': 'F', 'D': 3, 'n': 0.25, 'quantity': 'G', 'direction': 'axis', 'class': 'unsteady', 'p': 2.005652381945937, 'known': 2.0, 'verdict': 'UNCLEAN'}
+   {'family': 'F', 'D': 3, 'n': 0.25, 'quantity': 'MI', 'direction': 'axis', 'class': 'unsteady', 'p': 4.673967547391936, 'known': 4, 'verdict': 'UNCLEAN'}
+   {'family': 'F', 'D': 3, 'n': 0.25, 'quantity': 'G', 'direction': 'diag', 'class': 'fast', 'p': 5.414030317732325, 'known': 2.0, 'verdict': 'UNCLEAN'}
+   {'family': 'F', 'D': 3, 'n': 0.25, 'quantity': 'MI', 'direction': 'diag', 'class': 'fast', 'p': 10.818134138552841, 'known': 4, 'verdict': 'UNCLEAN'}
+   {'family': 'F', 'D': 3, 'n': 0.4, 'quantity': 'G', 'direction': 'axis', 'class': 'unsteady', 'p': 1.9519774105689143, 'known': 2.0, 'verdict': 'UNCLEAN'}
+   {'family': 'F', 'D': 3, 'n': 0.4, 'quantity': 'MI', 'direction': 'axis', 'class': 'unsteady', 'p': 3.93609542732626, 'known': 4, 'verdict': 'UNCLEAN'}
+   {'family': 'F', 'D': 3, 'n': 0.4, 'quantity': 'G', 'direction': 'diag', 'class': 'unsteady', 'p': 1.727075872105401, 'known': 2.0, 'verdict': 'UNCLEAN'}
+   {'family': 'F', 'D': 3, 'n': 0.4, 'quantity': 'MI', 'direction': 'diag', 'class': 'unsteady', 'p': 3.5287789617811685, 'known': 4, 'verdict': 'UNCLEAN'}
+   {'family': 'F', 'D': 3, 'n': 0.5, 'quantity': 'G', 'direction': 'axis', 'class': 'unsteady', 'p': 1.687421175263239, 'known': None, 'verdict': 'UNCLEAN'}
+   {'family': 'F', 'D': 3, 'n': 0.5, 'quantity': 'MI', 'direction': 'axis', 'class': 'unsteady', 'p': 3.506214691587671, 'known': None, 'verdict': 'UNCLEAN'}
+   {'family': 'F', 'D': 3, 'n': 0.5, 'quantity': 'G', 'direction': 'diag', 'class': 'unsteady', 'p': 1.6254726169723093, 'known': None, 'verdict': 'UNCLEAN'}
+   {'family': 'F', 'D': 3, 'n': 0.5, 'quantity': 'MI', 'direction': 'diag', 'class': 'unsteady', 'p': 3.3395362726706774, 'known': None, 'verdict': 'UNCLEAN'}
+
+real	1m28.947s
+user	1m7.958s
+sys	0m20.774s
