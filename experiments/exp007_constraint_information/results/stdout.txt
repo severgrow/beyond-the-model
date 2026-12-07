@@ -66,3 +66,17 @@ L=48 S  m=0.001  R= 6 n= 1208 D_finite=1.4943e-02 null_modes=  0 delta_in_null=0
 L=48 S  m=0.001  R= 7 n= 1604 D_finite=1.1129e-02 null_modes=  0 delta_in_null=0.00e+00 INFINITE=False
 L=48 S  m=0.001  R= 8 n= 2036 D_finite=8.0085e-03 null_modes=  0 delta_in_null=0.00e+00 INFINITE=False
 L=48 S  m=0.001  R=10 n= 2984 D_finite=4.4557e-03 null_modes=  0 delta_in_null=0.00e+00 INFINITE=False
+L=48 S  m=0.001  R=12 n= 4336 D_finite=2.6846e-03 null_modes=  0 delta_in_null=0.00e+00 INFINITE=False
+L=48 Sm m=0.5    R= 2 n=  224 D_finite=2.1322e-02 null_modes=  0 delta_in_null=0.00e+00 INFINITE=False
+L=48 Sm m=0.5    R= 3 n=  392 D_finite=7.9406e-03 null_modes=  0 delta_in_null=0.00e+00 INFINITE=False
+L=48 Sm m=0.5    R= 4 n=  644 D_finite=2.6069e-03 null_modes=  0 delta_in_null=0.00e+00 INFINITE=False
+L=48 Sm m=0.5    R= 5 n=  880 D_finite=1.0031e-03 null_modes=  0 delta_in_null=0.00e+00 INFINITE=False
+L=48 Sm m=0.5    R= 6 n= 1208 D_finite=3.3885e-04 null_modes=  0 delta_in_null=0.00e+00 INFINITE=False
+L=48 Sm m=0.5    R= 7 n= 1604 D_finite=1.3656e-04 null_modes=  0 delta_in_null=0.00e+00 INFINITE=False
+L=48 Sm m=0.5    R= 8 n= 2036 D_finite=4.7611e-05 null_modes=  0 delta_in_null=0.00e+00 INFINITE=False
+L=48 Sm m=0.5    R=10 n= 2984 D_finite=6.4815e-06 null_modes=  0 delta_in_null=0.00e+00 INFINITE=False
+L=48 Sm m=0.5    R=12 n= 4336 D_finite=9.0272e-07 null_modes=  0 delta_in_null=0.00e+00 INFINITE=False
+regulator m0=0.01: D_finite = 1.395e-01 8.290e-02 5.158e-02 3.265e-02 2.004e-02 1.198e-02
+regulator m0=0.0001: D_finite = 3.124e-02 1.054e-02 4.798e-03 2.858e-03 1.755e-03 1.289e-03
+32 {'G': -1.9007416941600328, 'P': -4.9267086785676035, 'S': -1.910053471643166, 'Sm': -4.3833763549977665}
+48 {'G': -1.9479190926483063, 'P': -4.927688639404993, 'S': -1.903668075655821, 'Sm': -5.53163759696387}
