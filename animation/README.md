@@ -6,7 +6,11 @@ honest ending (our best result was already implied by a 2018 paper).
 
 - `out/beyond-the-model_16x9.mp4`: 1920 x 1080, 30 frames per second, for YouTube.
 - `out/beyond-the-model_9x16.mp4`: 1080 x 1920, the same film laid out for phones (Shorts, Reels, TikTok).
-- `index.html`: the same film as a live web page (open it in a browser; it plays at any window shape).
+- `index.html`: the same film as a live web page (open it in a browser; it plays at any window shape and has
+  a sound on/off button).
+
+The two files in `out/` are about 53 MB each. `make_video.sh` also writes `*_master.mp4` files of about
+113 MB at higher quality; those are the ones to upload to YouTube, but they are too large to store on GitHub.
 
 No voice. Captions carry the story. The sound is a simple synthesised ambient bed (`make_sound.py`); the AI
 that wrote it cannot hear it, so treat it as a placeholder. To use your own music, encode without
