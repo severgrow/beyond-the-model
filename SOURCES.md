@@ -109,6 +109,32 @@ All checked on 2026-12-07 by opening the arXiv or APS abstract page (titles, aut
 - [A] Carney, Karydas, Scharnhorst, Singh & Taylor, "On the quantum mechanics of entropic forces", Phys. Rev. X 15, 031038 (2025), arXiv:2502.17575. Newtonian 1/r from engineered microscopic models.
 - [A] Hohenberg, "Existence of long-range order in one and two dimensions", Phys. Rev. 158, 383 (1967).
 
+## 2c. Prior-art search for EXP-005 and H-007/H-008 (2026-12-07, three independent searches + own check)
+
+**Decisive prior art (verified by opening the full text, arXiv HTML v2, about 80% read):**
+- [A] Park, Min, Hwang & Das Sarma, "Diluted magnetic Dirac-Weyl materials: Susceptibility and ferromagnetism in three-dimensional chiral gapless semimetals", Phys. Rev. B 98, 064425 (2018), arXiv:1804.10867.
+  - Model: H = ε0 (|k|/k0)^N k̂·σ, isotropic, 3D, any positive integer N.
+  - States χ⁺(q, T=0) ∝ q^(3−N), "diverges for N≥4 as q→0". Appendix: χ ∝ q^(d−N) in d dimensions.
+  - RKKY range function: χ(r) ≈ A cos(q_c r)/r² + B/r^(6−N), i.e. r^−(2D−N). Plots and discussion cover N = 1-4 only.
+  - **N = 5 therefore gives a 1/r response directly from their published formula.** They do not mention it, nor any Newtonian or Coulomb reading.
+- [A] Min, Hwang & Das Sarma, "Ferromagnetism in chiral multilayer 2D semimetals", Phys. Rev. B 95, 155414 (2017), arXiv:1702.01859. 2D version: χ ∝ q^(2−J). (Abstract opened by a search agent.)
+
+**Related (abstracts opened by search agents unless marked [S]):**
+- Sun & Wang, arXiv:1706.09837 (2017): RKKY in multi-Weyl semimetals.
+- Hosseini & Askari, PRB 92, 224435 (2015), arXiv:1510.03020: RKKY in Weyl semimetals.
+- Duan et al., arXiv:2009.00775: RKKY in semi-Dirac semimetals.
+- Spiegel, "Gravitational screening", astro-ph/9801014 (1998): Debye screening and Jeans instability as one feedback theory with opposite signs.
+- Girelli, Liberati & Sindoni, PRD 78, 084013 (2008), arXiv:0807.4910: emergent Newtonian gravity in a BEC is short-ranged.
+- Sindoni, PRD 83, 024022 (2011), arXiv:1011.4411: long range requires strong constraints or a symmetry.
+- Pretko, PRD 96, 024051 (2017), arXiv:1702.07613: emergent fracton attraction is generically short-ranged.
+- Berezhiani & Khoury, PRD 99, 076003 (2019), arXiv:1812.09332: emergent force range set by self-interaction.
+- Marolf, PRL 114, 031104 (2015), arXiv:1409.2509.
+- Swingle & Van Raamsdonk, arXiv:1405.2933 (2014).
+- Cao & Carroll, arXiv:1712.02803 (2017).
+- Leighton-Trudel, arXiv:2507.09749 (2025).
+- Mohammadi Mozaffar & Mollabashi, arXiv:1705.00483 (2017).
+- [S] Xu & Hořava, arXiv:1003.0009 (2010); Sahay, Lukin & Cotler, arXiv:2401.13595 (2024); Cheraghi, Moghaddam & Ojanen, arXiv:2511.19415 (2025).
+
 ## 3. Other approaches to quantum gravity and discrete / computational physics
 
 - [V] Bombelli, Lee, Meyer & Sorkin, "Space-time as a causal set", Phys. Rev. Lett. 59, 521 (1987).

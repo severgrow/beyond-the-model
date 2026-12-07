@@ -351,6 +351,12 @@ By the letter of the pre-registered rule, **41 cases passed, so P4 failed as wri
 - **Conclusion: the loophole explains the passes.** There is no evidence for a random material whose Newtonian response survives its own feedback. Strictly, P4 "failed as written" on the pre-registered box sizes, but the failure is a finite-size artefact, now demonstrated rather than argued.
 
 
+### Prior art found later (2026-12-07)
+
+A dedicated literature search found that the scaling law behind the positive result is already published. Park, Min, Hwang & Das Sarma (2018) give χ ∝ q^(3−N) and an impurity-mediated interaction ∝ r^−(6−N) for exactly this kind of isotropic order-N touching. Substituting N = 5 gives 1/r. They study N = 1-4 and do not remark on N = 5. **The statement below that this observation "has not been presented before" is therefore withdrawn in substance:** the physics is published, and only the entanglement framing, the fine-tuning crossover and the back-reaction analysis are ours. See SOURCES §2c.
+
+**Open doubt about one of our explanations.** We wrote that a conserved-charge (plain potential) disturbance fails because moving charge between bands "costs two extra powers of q". This is probably wrong as a general statement: in the Luttinger semimetal the charge polarisation scales as |q| (no extra suppression). The *measurement* stands: our transverse-link entanglement observable did not respond to a plain potential. The likely reason is a symmetry-suppressed cross-response between the link observable and the density, not suppression of the density response itself. Not yet checked.
+
 ### What EXP-005 does and does not show
 
 - **Shows:** a local, non-interacting lattice material can produce an entanglement-geometry response with the Newtonian long-distance law, if its bands touch with order n = D + 2 = 5 exactly at the Fermi level. As far as our literature search found, this specific observation (z = D + 2 giving a 1/r entanglement response) has not been presented before (search confidence about 70%). Its ingredients are standard condensed-matter scaling.

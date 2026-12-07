@@ -136,3 +136,18 @@ The creative director approved "engine mode": terse technical records; plain Eng
 - a novelty filter (`known.py`).
 
 Protocol and filters were committed before the code. Calibration (v0) took six runs. It found and fixed four engine bugs, each recorded as a dated amendment in `PROTOCOL.md`: an over-cautious noise floor, a precision-losing running sum, a judging hole, and an offset from the k = 0 treatment. The final v0 run rediscovered the known laws blind, with zero unexplained anomalies. Next (v1): point the engine at our own hypothesis H-007 (entanglement response exponent α = z − D) in dimensions other than 3, where we have no data.
+
+---
+
+## 2026-12-07 (wrap-up begins). Literature search on our best candidate
+
+The creative director chose to wrap up the project (option 1): finish the one possibly-new result and write a final summary. First step: a dedicated prior-art search. Three independent searches ran (materials physics, entanglement/emergent gravity, screening no-go), and the decisive paper was checked by reading its full text.
+
+**Result: the "order 5 = D + 2" law is not new.** Park, Min, Hwang & Das Sarma (PRB 98, 064425, 2018) publish χ ∝ q^(d−N) and an interaction ∝ r^−(6−N) for isotropic order-N touchings. N = 5 gives 1/r by substitution. They do not mention it, but a referee would rightly call our version a corollary.
+- H-007 is now marked KNOWN.
+- H-008 (self-screening) is partly known: its two branches are Debye screening and the Jeans instability, and published emergent-gravity models come out screened. Its general formulation was not found, but its ingredients are standard many-body physics.
+- The "entanglement does not give Newtonian behaviour in ordinary matter" finding was not found stated anywhere. It is, however, close to a direct consequence of standard susceptibility scaling.
+
+A search agent also flagged a likely error in our *explanation* of why a plain potential gives no response. The measurement stands; the explanation is marked as doubtful in EXPERIMENTS.md.
+
+**Consequence for the wrap-up.** There is no new result to write up as a scientific note. The planned extra checks in other dimensions are moot, because the published law already covers every dimension. The finished piece becomes the final report: an honest record of what was tried, what was learned, and where the method's limits are.
